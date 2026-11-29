@@ -1,0 +1,6 @@
+exchange_id,source_industry,receiving_industry,material_stream,annual_volume_tons,documented_distance_km,annual_co2_abatement_tons,verified_cost_savings_usd,verification_source
+IS-KB-001,Thermal Power Station,Cement & Plasterboard,Fly Ash & Synthetic Gypsum,210000,12.0,84000,3200000,Kalundborg Symbiosis Institute
+IS-KB-002,Pharmaceutical Fermentation,Agriculture / Animal Feed,Inactivated Yeast Slurry / Biosolids,150000,35.0,18500,1450000,Kalundborg Symbiosis Institute
+IS-KB-003,Oil Refinery,Sulfuric Acid Plant,Desulfurization Flare Offgas / Elemental Sulfur,28000,8.0,42000,2800000,ISDATA Open Repository
+IS-IN-004,Integrated Steel Plant,Portland Slag Cement Plant,Granulated Blast Furnace Slag (GGBS),450000,42.0,315000,12500000,Indian Green Building Council / ISDATA
+IS-IN-005,Automotive Stamping Unit,Secondary Electric Arc Foundry,Deep-draw Clean Sheet Scrap (Bushling),65000,28.0,88000,4800000,Automotive Component Manufacturers Association

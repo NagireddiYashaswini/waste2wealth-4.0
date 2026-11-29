@@ -1,0 +1,151 @@
+factory_id,factory_name,industry_sector,cluster_location,latitude,longitude,state_region,annual_production_capacity_tons,power_demand_mw,grid_reliability_pct,iso14001_certified,primary_waste_stream,primary_input_stream,operating_shifts_per_day,workforce_size
+FACT-001,Automobile Corp Plant 1,Automobile Manufacturing,North Industrial Corridor,28.8064,77.2453,NCR-Haryana,186700.0,41.53,97.7,True,PP,"Steel sheets, Aluminium billets, Polymer parts",3,145
+FACT-002,Steel Corp Plant 2,Steel Manufacturing,North Industrial Corridor,28.3903,77.2804,NCR-Haryana,58600.0,20.67,96.4,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,2,1634
+FACT-003,Food Corp Plant 3,Food Processing,Gujarat Coastal Chemical Complex,21.6338,71.8261,Gujarat,108500.0,25.92,99.5,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,815
+FACT-004,Paper Corp Plant 4,Paper Manufacturing,Central Mineral & Power Belt,21.6299,81.5324,Chhattisgarh,69800.0,8.5,96.2,False,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,1778
+FACT-005,Paper Corp Plant 5,Paper Manufacturing,Central Mineral & Power Belt,21.6396,81.9139,Chhattisgarh,52100.0,7.02,98.0,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,858
+FACT-006,Plastic Corp Plant 6,Plastic Manufacturing,Eastern Steel & Metallurgical Arc,22.6182,86.5522,Jharkhand,160700.0,45.38,94.8,True,PP,Virgin polymer granules,2,1327
+FACT-007,Food Corp Plant 7,Food Processing,Central Mineral & Power Belt,21.5917,81.78009999999999,Chhattisgarh,183600.0,33.36,94.1,False,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,1482
+FACT-008,Paper Corp Plant 8,Paper Manufacturing,North Industrial Corridor,28.2669,77.5395,NCR-Haryana,61100.0,7.09,95.1,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,515
+FACT-009,Chemical Corp Plant 9,Chemical Manufacturing,Eastern Steel & Metallurgical Arc,22.6019,86.252,Jharkhand,221700.0,93.43,94.1,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,1609
+FACT-010,Electronics Corp Plant 10,Electronics Manufacturing,Central Mineral & Power Belt,21.456,81.9185,Chhattisgarh,102900.0,21.57,96.0,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",2,1365
+FACT-011,Food Corp Plant 11,Food Processing,Gujarat Coastal Chemical Complex,21.7389,71.953,Gujarat,108400.0,14.28,96.6,False,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,1473
+FACT-012,Automobile Corp Plant 12,Automobile Manufacturing,Gujarat Coastal Chemical Complex,21.491000000000003,71.7545,Gujarat,221800.0,105.45,92.9,True,Aluminium Scrap,"Steel sheets, Aluminium billets, Polymer parts",3,1105
+FACT-013,Food Corp Plant 13,Food Processing,Central Mineral & Power Belt,21.2575,81.3887,Chhattisgarh,228600.0,122.36,98.6,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,1641
+FACT-014,Food Corp Plant 14,Food Processing,Central Mineral & Power Belt,21.2423,81.31909999999999,Chhattisgarh,238600.0,133.91,96.7,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,1783
+FACT-015,Plastic Corp Plant 15,Plastic Manufacturing,Western Automotive & Chem Belt,18.7732,74.23910000000001,Maharashtra,19200.0,10.35,92.7,True,PET,Virgin polymer granules,2,342
+FACT-016,Chemical Corp Plant 16,Chemical Manufacturing,Central Mineral & Power Belt,21.5945,81.8338,Chhattisgarh,45500.0,16.55,99.5,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,1540
+FACT-017,Plastic Corp Plant 17,Plastic Manufacturing,Eastern Steel & Metallurgical Arc,22.5014,85.9827,Jharkhand,248800.0,105.72,99.0,False,PET,Virgin polymer granules,3,123
+FACT-018,Cement Corp Plant 18,Cement Manufacturing,Western Automotive & Chem Belt,18.8447,74.1444,Maharashtra,149200.0,15.46,93.8,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1132
+FACT-019,Textile Corp Plant 19,Textile Manufacturing,Southern Tech & Manufacturing Hub,13.2775,77.6556,Karnataka,168900.0,34.98,97.6,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,1686
+FACT-020,Chemical Corp Plant 20,Chemical Manufacturing,Eastern Steel & Metallurgical Arc,22.7335,86.494,Jharkhand,51700.0,7.68,94.8,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,1459
+FACT-021,Automobile Corp Plant 21,Automobile Manufacturing,North Industrial Corridor,28.6429,76.92110000000001,NCR-Haryana,103600.0,27.94,93.9,True,Heavy Melting Steel Scrap,"Steel sheets, Aluminium billets, Polymer parts",2,650
+FACT-022,Chemical Corp Plant 22,Chemical Manufacturing,Western Automotive & Chem Belt,18.9198,74.1255,Maharashtra,219200.0,30.18,92.4,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,1623
+FACT-023,Textile Corp Plant 23,Textile Manufacturing,Western Automotive & Chem Belt,18.2521,73.4584,Maharashtra,104600.0,35.64,99.0,False,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",3,623
+FACT-024,Chemical Corp Plant 24,Chemical Manufacturing,Southern Tech & Manufacturing Hub,12.809,77.9696,Karnataka,108600.0,62.84,93.2,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,1611
+FACT-025,Paper Corp Plant 25,Paper Manufacturing,North Industrial Corridor,28.6202,77.4901,NCR-Haryana,17300.0,5.85,92.4,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,1298
+FACT-026,Automobile Corp Plant 26,Automobile Manufacturing,Gujarat Coastal Chemical Complex,21.860000000000003,72.0873,Gujarat,216100.0,65.24,96.5,True,Heavy Melting Steel Scrap,"Steel sheets, Aluminium billets, Polymer parts",3,614
+FACT-027,Textile Corp Plant 27,Textile Manufacturing,Gujarat Coastal Chemical Complex,21.8809,72.1177,Gujarat,180500.0,39.59,93.0,False,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,99
+FACT-028,Chemical Corp Plant 28,Chemical Manufacturing,Central Mineral & Power Belt,21.2561,81.3356,Chhattisgarh,249600.0,149.27,96.2,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,220
+FACT-029,Textile Corp Plant 29,Textile Manufacturing,Southern Tech & Manufacturing Hub,13.3614,77.7178,Karnataka,74800.0,23.87,96.8,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,1447
+FACT-030,Cement Corp Plant 30,Cement Manufacturing,Southern Tech & Manufacturing Hub,13.2834,77.7885,Karnataka,233300.0,35.41,94.1,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,637
+FACT-031,Plastic Corp Plant 31,Plastic Manufacturing,Central Mineral & Power Belt,21.5757,81.9065,Chhattisgarh,56600.0,15.36,95.9,True,PET,Virgin polymer granules,2,1379
+FACT-032,Electronics Corp Plant 32,Electronics Manufacturing,Southern Tech & Manufacturing Hub,12.7009,77.5481,Karnataka,15800.0,4.22,97.0,True,HDPE,"Silicon wafers, Copper wire, Resins",3,1228
+FACT-033,Steel Corp Plant 33,Steel Manufacturing,North Industrial Corridor,28.6799,76.92750000000001,NCR-Haryana,23400.0,12.67,96.3,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,2,165
+FACT-034,Plastic Corp Plant 34,Plastic Manufacturing,Southern Tech & Manufacturing Hub,13.1173,77.7281,Karnataka,225300.0,112.21,99.0,True,HDPE,Virgin polymer granules,3,1677
+FACT-035,Cement Corp Plant 35,Cement Manufacturing,Eastern Steel & Metallurgical Arc,23.1856,86.4515,Jharkhand,243600.0,115.65,98.7,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,130
+FACT-036,Food Corp Plant 36,Food Processing,Gujarat Coastal Chemical Complex,22.0558,72.4005,Gujarat,231500.0,113.71,98.3,False,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,406
+FACT-037,Automobile Corp Plant 37,Automobile Manufacturing,Eastern Steel & Metallurgical Arc,22.6843,86.4593,Jharkhand,218700.0,115.76,93.6,True,Aluminium Scrap,"Steel sheets, Aluminium billets, Polymer parts",2,536
+FACT-038,Steel Corp Plant 38,Steel Manufacturing,Gujarat Coastal Chemical Complex,21.6454,72.15939999999999,Gujarat,52300.0,13.81,99.5,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,3,136
+FACT-039,Automobile Corp Plant 39,Automobile Manufacturing,Southern Tech & Manufacturing Hub,12.9193,77.7774,Karnataka,48700.0,28.31,92.3,True,PP,"Steel sheets, Aluminium billets, Polymer parts",3,973
+FACT-040,Cement Corp Plant 40,Cement Manufacturing,North Industrial Corridor,28.5627,77.2249,NCR-Haryana,99400.0,38.6,92.3,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,825
+FACT-041,Electronics Corp Plant 41,Electronics Manufacturing,North Industrial Corridor,28.7897,77.0493,NCR-Haryana,237500.0,133.09,97.2,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",3,1445
+FACT-042,Electronics Corp Plant 42,Electronics Manufacturing,Southern Tech & Manufacturing Hub,13.1135,77.9168,Karnataka,103600.0,25.67,93.5,True,HDPE,"Silicon wafers, Copper wire, Resins",3,911
+FACT-043,Cement Corp Plant 43,Cement Manufacturing,North Industrial Corridor,28.5676,76.98,NCR-Haryana,79400.0,16.28,95.6,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,1705
+FACT-044,Food Corp Plant 44,Food Processing,Gujarat Coastal Chemical Complex,22.1261,71.93979999999999,Gujarat,25800.0,9.23,92.7,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,540
+FACT-045,Textile Corp Plant 45,Textile Manufacturing,Western Automotive & Chem Belt,18.7352,73.821,Maharashtra,11000.0,2.45,96.8,False,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,1551
+FACT-046,Electronics Corp Plant 46,Electronics Manufacturing,Eastern Steel & Metallurgical Arc,23.0273,85.978,Jharkhand,102900.0,17.88,99.0,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",3,182
+FACT-047,Cement Corp Plant 47,Cement Manufacturing,Western Automotive & Chem Belt,18.6545,74.247,Maharashtra,229800.0,36.92,98.3,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,1626
+FACT-048,Chemical Corp Plant 48,Chemical Manufacturing,Central Mineral & Power Belt,21.2897,81.9474,Chhattisgarh,204700.0,111.77,98.5,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,1001
+FACT-049,Plastic Corp Plant 49,Plastic Manufacturing,Western Automotive & Chem Belt,18.4723,74.0275,Maharashtra,210800.0,50.31,96.9,False,PET,Virgin polymer granules,2,636
+FACT-050,Paper Corp Plant 50,Paper Manufacturing,Southern Tech & Manufacturing Hub,13.1268,77.7597,Karnataka,223800.0,31.4,93.8,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,929
+FACT-051,Electronics Corp Plant 51,Electronics Manufacturing,Southern Tech & Manufacturing Hub,13.2955,77.6619,Karnataka,137900.0,42.46,98.5,True,HDPE,"Silicon wafers, Copper wire, Resins",2,1647
+FACT-052,Electronics Corp Plant 52,Electronics Manufacturing,Eastern Steel & Metallurgical Arc,22.8352,86.3906,Jharkhand,6400.0,1.77,98.7,False,HDPE,"Silicon wafers, Copper wire, Resins",2,1079
+FACT-053,Textile Corp Plant 53,Textile Manufacturing,Southern Tech & Manufacturing Hub,13.2101,77.7739,Karnataka,111800.0,12.8,97.2,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",3,341
+FACT-054,Cement Corp Plant 54,Cement Manufacturing,North Industrial Corridor,28.556800000000003,77.5025,NCR-Haryana,227200.0,89.96,92.7,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,182
+FACT-055,Plastic Corp Plant 55,Plastic Manufacturing,Eastern Steel & Metallurgical Arc,22.6272,86.5639,Jharkhand,85200.0,27.89,97.9,True,PET,Virgin polymer granules,3,596
+FACT-056,Automobile Corp Plant 56,Automobile Manufacturing,Eastern Steel & Metallurgical Arc,23.0296,86.3243,Jharkhand,9700.0,3.59,93.7,True,Heavy Melting Steel Scrap,"Steel sheets, Aluminium billets, Polymer parts",2,586
+FACT-057,Textile Corp Plant 57,Textile Manufacturing,North Industrial Corridor,28.6651,76.9834,NCR-Haryana,157200.0,34.47,97.2,False,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",3,1650
+FACT-058,Paper Corp Plant 58,Paper Manufacturing,Western Automotive & Chem Belt,18.2514,73.7055,Maharashtra,153400.0,89.26,98.1,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,718
+FACT-059,Electronics Corp Plant 59,Electronics Manufacturing,Eastern Steel & Metallurgical Arc,23.0848,86.2832,Jharkhand,235700.0,46.94,92.8,True,HDPE,"Silicon wafers, Copper wire, Resins",2,1710
+FACT-060,Steel Corp Plant 60,Steel Manufacturing,Southern Tech & Manufacturing Hub,12.5817,77.5306,Karnataka,135500.0,58.37,95.9,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,3,296
+FACT-061,Electronics Corp Plant 61,Electronics Manufacturing,Southern Tech & Manufacturing Hub,13.0643,77.9303,Karnataka,160700.0,82.66,95.4,True,HDPE,"Silicon wafers, Copper wire, Resins",3,1032
+FACT-062,Electronics Corp Plant 62,Electronics Manufacturing,Gujarat Coastal Chemical Complex,21.5876,72.1125,Gujarat,150200.0,39.23,98.5,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",3,1247
+FACT-063,Electronics Corp Plant 63,Electronics Manufacturing,Southern Tech & Manufacturing Hub,13.2099,77.4669,Karnataka,12000.0,6.31,95.8,True,HDPE,"Silicon wafers, Copper wire, Resins",3,1218
+FACT-064,Steel Corp Plant 64,Steel Manufacturing,Central Mineral & Power Belt,21.4039,81.74629999999999,Chhattisgarh,237300.0,33.89,95.8,False,Blast Furnace Slag,Iron Ore / Scrap,3,997
+FACT-065,Steel Corp Plant 65,Steel Manufacturing,North Industrial Corridor,28.5925,77.2337,NCR-Haryana,77100.0,23.3,94.4,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,3,1607
+FACT-066,Cement Corp Plant 66,Cement Manufacturing,Southern Tech & Manufacturing Hub,12.6681,77.3487,Karnataka,91200.0,29.81,94.0,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1601
+FACT-067,Cement Corp Plant 67,Cement Manufacturing,Gujarat Coastal Chemical Complex,21.8362,72.3601,Gujarat,50400.0,10.49,94.2,False,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,285
+FACT-068,Textile Corp Plant 68,Textile Manufacturing,Southern Tech & Manufacturing Hub,12.6729,77.231,Karnataka,60700.0,11.52,97.5,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,1213
+FACT-069,Plastic Corp Plant 69,Plastic Manufacturing,Gujarat Coastal Chemical Complex,21.8238,72.1274,Gujarat,236300.0,98.99,92.8,False,HDPE,Virgin polymer granules,3,777
+FACT-070,Food Corp Plant 70,Food Processing,North Industrial Corridor,28.5345,76.8683,NCR-Haryana,66900.0,35.51,98.4,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,390
+FACT-071,Food Corp Plant 71,Food Processing,Central Mineral & Power Belt,21.463,81.7147,Chhattisgarh,237500.0,33.87,92.9,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,1668
+FACT-072,Cement Corp Plant 72,Cement Manufacturing,Eastern Steel & Metallurgical Arc,22.9014,86.2906,Jharkhand,115400.0,37.09,94.4,False,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1642
+FACT-073,Textile Corp Plant 73,Textile Manufacturing,Gujarat Coastal Chemical Complex,21.8061,71.8771,Gujarat,56700.0,24.39,93.9,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",3,1002
+FACT-074,Chemical Corp Plant 74,Chemical Manufacturing,Southern Tech & Manufacturing Hub,12.9348,77.7445,Karnataka,13000.0,3.17,97.5,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,1693
+FACT-075,Textile Corp Plant 75,Textile Manufacturing,Eastern Steel & Metallurgical Arc,23.0659,85.86,Jharkhand,33100.0,7.03,99.1,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,1703
+FACT-076,Plastic Corp Plant 76,Plastic Manufacturing,Central Mineral & Power Belt,21.4023,81.7894,Chhattisgarh,188500.0,72.5,95.4,True,PET,Virgin polymer granules,3,1104
+FACT-077,Cement Corp Plant 77,Cement Manufacturing,Eastern Steel & Metallurgical Arc,22.8876,85.8236,Jharkhand,112300.0,44.81,97.7,False,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1460
+FACT-078,Steel Corp Plant 78,Steel Manufacturing,Gujarat Coastal Chemical Complex,22.0974,71.8971,Gujarat,206200.0,80.03,95.7,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,3,1380
+FACT-079,Chemical Corp Plant 79,Chemical Manufacturing,North Industrial Corridor,28.9001,77.0728,NCR-Haryana,120200.0,36.56,97.2,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,670
+FACT-080,Electronics Corp Plant 80,Electronics Manufacturing,Central Mineral & Power Belt,21.5433,81.8895,Chhattisgarh,14000.0,2.02,94.5,True,HDPE,"Silicon wafers, Copper wire, Resins",2,1426
+FACT-081,Cement Corp Plant 81,Cement Manufacturing,Eastern Steel & Metallurgical Arc,22.8034,86.1565,Jharkhand,106200.0,20.58,96.9,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,496
+FACT-082,Plastic Corp Plant 82,Plastic Manufacturing,Central Mineral & Power Belt,21.3385,81.42099999999999,Chhattisgarh,37100.0,9.05,92.9,False,PP,Virgin polymer granules,2,716
+FACT-083,Cement Corp Plant 83,Cement Manufacturing,North Industrial Corridor,28.3079,77.4747,NCR-Haryana,140300.0,20.57,95.6,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,1547
+FACT-084,Plastic Corp Plant 84,Plastic Manufacturing,Central Mineral & Power Belt,21.2168,81.3453,Chhattisgarh,177800.0,54.72,99.6,False,HDPE,Virgin polymer granules,2,1307
+FACT-085,Cement Corp Plant 85,Cement Manufacturing,Gujarat Coastal Chemical Complex,22.048,72.0238,Gujarat,220400.0,117.26,98.0,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,1760
+FACT-086,Steel Corp Plant 86,Steel Manufacturing,Southern Tech & Manufacturing Hub,13.0025,77.4707,Karnataka,182900.0,94.88,98.7,False,Heavy Melting Steel Scrap,Iron Ore / Scrap,3,1012
+FACT-087,Paper Corp Plant 87,Paper Manufacturing,Western Automotive & Chem Belt,18.7408,73.4916,Maharashtra,245300.0,53.82,93.8,False,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,1524
+FACT-088,Electronics Corp Plant 88,Electronics Manufacturing,Eastern Steel & Metallurgical Arc,22.5056,86.5752,Jharkhand,247200.0,122.66,95.9,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",3,285
+FACT-089,Chemical Corp Plant 89,Chemical Manufacturing,North Industrial Corridor,28.7377,76.9325,NCR-Haryana,133900.0,43.98,95.2,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,1680
+FACT-090,Plastic Corp Plant 90,Plastic Manufacturing,Southern Tech & Manufacturing Hub,13.2591,77.4986,Karnataka,157700.0,47.11,98.6,True,PP,Virgin polymer granules,3,1363
+FACT-091,Chemical Corp Plant 91,Chemical Manufacturing,Central Mineral & Power Belt,21.4488,81.57679999999999,Chhattisgarh,13800.0,1.85,99.8,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,1637
+FACT-092,Automobile Corp Plant 92,Automobile Manufacturing,Eastern Steel & Metallurgical Arc,22.6393,86.1028,Jharkhand,45800.0,11.44,92.4,True,Heavy Melting Steel Scrap,"Steel sheets, Aluminium billets, Polymer parts",2,580
+FACT-093,Cement Corp Plant 93,Cement Manufacturing,Eastern Steel & Metallurgical Arc,22.8922,86.1089,Jharkhand,143700.0,71.31,93.4,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1099
+FACT-094,Food Corp Plant 94,Food Processing,Western Automotive & Chem Belt,18.8395,73.8289,Maharashtra,118000.0,26.78,97.2,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,1467
+FACT-095,Cement Corp Plant 95,Cement Manufacturing,Western Automotive & Chem Belt,18.4598,73.6568,Maharashtra,23100.0,13.23,97.0,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,487
+FACT-096,Electronics Corp Plant 96,Electronics Manufacturing,Eastern Steel & Metallurgical Arc,22.4222,86.4669,Jharkhand,31100.0,9.04,96.5,True,HDPE,"Silicon wafers, Copper wire, Resins",3,642
+FACT-097,Steel Corp Plant 97,Steel Manufacturing,Central Mineral & Power Belt,21.5177,81.9519,Chhattisgarh,216900.0,106.1,99.1,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,2,1323
+FACT-098,Paper Corp Plant 98,Paper Manufacturing,Western Automotive & Chem Belt,18.8431,73.9738,Maharashtra,161000.0,66.08,96.9,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,1695
+FACT-099,Chemical Corp Plant 99,Chemical Manufacturing,North Industrial Corridor,28.4753,77.1414,NCR-Haryana,147000.0,68.53,99.1,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,350
+FACT-100,Cement Corp Plant 100,Cement Manufacturing,Southern Tech & Manufacturing Hub,13.2314,77.5801,Karnataka,135100.0,75.22,94.0,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,1608
+FACT-101,Paper Corp Plant 101,Paper Manufacturing,North Industrial Corridor,28.7933,77.593,NCR-Haryana,119700.0,16.48,98.7,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,264
+FACT-102,Electronics Corp Plant 102,Electronics Manufacturing,North Industrial Corridor,28.6815,77.46690000000001,NCR-Haryana,69800.0,11.29,97.2,True,HDPE,"Silicon wafers, Copper wire, Resins",3,301
+FACT-103,Textile Corp Plant 103,Textile Manufacturing,Eastern Steel & Metallurgical Arc,22.5817,85.8535,Jharkhand,11100.0,6.02,99.1,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",3,1515
+FACT-104,Plastic Corp Plant 104,Plastic Manufacturing,Gujarat Coastal Chemical Complex,21.457400000000003,71.9397,Gujarat,105000.0,17.84,94.4,True,PET,Virgin polymer granules,2,875
+FACT-105,Chemical Corp Plant 105,Chemical Manufacturing,Southern Tech & Manufacturing Hub,13.1529,77.9029,Karnataka,169300.0,79.84,96.6,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,1787
+FACT-106,Chemical Corp Plant 106,Chemical Manufacturing,Central Mineral & Power Belt,21.0252,81.58539999999999,Chhattisgarh,105000.0,60.45,97.4,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,822
+FACT-107,Automobile Corp Plant 107,Automobile Manufacturing,Gujarat Coastal Chemical Complex,21.5163,71.8496,Gujarat,95000.0,52.33,92.5,True,Aluminium Scrap,"Steel sheets, Aluminium billets, Polymer parts",3,267
+FACT-108,Textile Corp Plant 108,Textile Manufacturing,Gujarat Coastal Chemical Complex,21.5594,71.8526,Gujarat,161700.0,94.68,98.1,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",2,220
+FACT-109,Cement Corp Plant 109,Cement Manufacturing,Western Automotive & Chem Belt,18.2384,74.17710000000001,Maharashtra,148700.0,75.32,94.6,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,647
+FACT-110,Food Corp Plant 110,Food Processing,Western Automotive & Chem Belt,18.141,73.46860000000001,Maharashtra,137400.0,68.6,97.2,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,1285
+FACT-111,Paper Corp Plant 111,Paper Manufacturing,North Industrial Corridor,28.8104,77.19,NCR-Haryana,47700.0,6.02,96.1,False,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,1131
+FACT-112,Automobile Corp Plant 112,Automobile Manufacturing,Eastern Steel & Metallurgical Arc,22.8218,86.16929999999999,Jharkhand,128400.0,73.54,97.7,True,PP,"Steel sheets, Aluminium billets, Polymer parts",2,204
+FACT-113,Chemical Corp Plant 113,Chemical Manufacturing,Eastern Steel & Metallurgical Arc,22.4692,86.2895,Jharkhand,109400.0,16.85,92.6,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",2,338
+FACT-114,Plastic Corp Plant 114,Plastic Manufacturing,Central Mineral & Power Belt,21.2758,81.59259999999999,Chhattisgarh,160100.0,59.91,95.0,True,PP,Virgin polymer granules,3,283
+FACT-115,Automobile Corp Plant 115,Automobile Manufacturing,Gujarat Coastal Chemical Complex,21.6956,72.4138,Gujarat,164500.0,79.7,95.4,True,Heavy Melting Steel Scrap,"Steel sheets, Aluminium billets, Polymer parts",3,931
+FACT-116,Automobile Corp Plant 116,Automobile Manufacturing,Southern Tech & Manufacturing Hub,13.31,77.2483,Karnataka,109600.0,47.41,99.4,True,PP,"Steel sheets, Aluminium billets, Polymer parts",2,270
+FACT-117,Electronics Corp Plant 117,Electronics Manufacturing,North Industrial Corridor,28.7499,77.1376,NCR-Haryana,187400.0,53.66,96.3,True,HDPE,"Silicon wafers, Copper wire, Resins",3,1556
+FACT-118,Steel Corp Plant 118,Steel Manufacturing,Southern Tech & Manufacturing Hub,12.751,77.2812,Karnataka,152100.0,41.95,93.2,True,Heavy Melting Steel Scrap,Iron Ore / Scrap,3,315
+FACT-119,Plastic Corp Plant 119,Plastic Manufacturing,Central Mineral & Power Belt,21.515,81.44359999999999,Chhattisgarh,60400.0,19.0,96.8,True,PP,Virgin polymer granules,2,639
+FACT-120,Plastic Corp Plant 120,Plastic Manufacturing,Southern Tech & Manufacturing Hub,12.6273,77.7874,Karnataka,91000.0,17.35,96.4,True,PET,Virgin polymer granules,2,267
+FACT-121,Cement Corp Plant 121,Cement Manufacturing,Western Automotive & Chem Belt,18.6977,74.07820000000001,Maharashtra,97200.0,31.77,94.9,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,187
+FACT-122,Food Corp Plant 122,Food Processing,Western Automotive & Chem Belt,18.65,73.8452,Maharashtra,189800.0,23.7,94.1,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,928
+FACT-123,Plastic Corp Plant 123,Plastic Manufacturing,Western Automotive & Chem Belt,18.6632,73.846,Maharashtra,190000.0,29.81,92.9,False,PP,Virgin polymer granules,3,173
+FACT-124,Textile Corp Plant 124,Textile Manufacturing,Eastern Steel & Metallurgical Arc,22.5736,85.9127,Jharkhand,246200.0,31.36,94.4,True,Cotton Comber Noil,"Raw cotton, synthetic polyester fibers",3,672
+FACT-125,Paper Corp Plant 125,Paper Manufacturing,North Industrial Corridor,28.64,76.9931,NCR-Haryana,6900.0,3.27,93.0,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",3,227
+FACT-126,Electronics Corp Plant 126,Electronics Manufacturing,Gujarat Coastal Chemical Complex,21.823200000000003,72.31949999999999,Gujarat,15400.0,1.68,98.7,True,HDPE,"Silicon wafers, Copper wire, Resins",3,672
+FACT-127,Automobile Corp Plant 127,Automobile Manufacturing,Eastern Steel & Metallurgical Arc,22.4751,86.4785,Jharkhand,10100.0,2.65,98.5,False,Aluminium Scrap,"Steel sheets, Aluminium billets, Polymer parts",2,972
+FACT-128,Electronics Corp Plant 128,Electronics Manufacturing,Central Mineral & Power Belt,20.9125,81.7362,Chhattisgarh,24300.0,13.01,93.7,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",2,1669
+FACT-129,Paper Corp Plant 129,Paper Manufacturing,Southern Tech & Manufacturing Hub,12.6888,77.3524,Karnataka,183200.0,93.34,93.8,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,1636
+FACT-130,Automobile Corp Plant 130,Automobile Manufacturing,Western Automotive & Chem Belt,18.4795,74.196,Maharashtra,238100.0,98.57,97.9,False,PP,"Steel sheets, Aluminium billets, Polymer parts",3,1364
+FACT-131,Paper Corp Plant 131,Paper Manufacturing,Western Automotive & Chem Belt,18.5935,73.73830000000001,Maharashtra,112700.0,37.69,98.2,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,715
+FACT-132,Chemical Corp Plant 132,Chemical Manufacturing,Eastern Steel & Metallurgical Arc,23.096,86.4871,Jharkhand,14200.0,4.04,92.6,True,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,1027
+FACT-133,Cement Corp Plant 133,Cement Manufacturing,Gujarat Coastal Chemical Complex,21.745,71.87259999999999,Gujarat,224500.0,72.93,94.5,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1002
+FACT-134,Automobile Corp Plant 134,Automobile Manufacturing,Southern Tech & Manufacturing Hub,12.9218,77.5461,Karnataka,245700.0,34.93,92.3,True,PP,"Steel sheets, Aluminium billets, Polymer parts",2,825
+FACT-135,Paper Corp Plant 135,Paper Manufacturing,Southern Tech & Manufacturing Hub,13.0894,77.2473,Karnataka,99900.0,48.67,98.2,True,Corrugated Cardboard OCC,"Wood pulp, recycled OCC",2,1222
+FACT-136,Electronics Corp Plant 136,Electronics Manufacturing,Southern Tech & Manufacturing Hub,13.305,77.4428,Karnataka,66700.0,35.07,94.6,True,Copper Offcuts,"Silicon wafers, Copper wire, Resins",3,344
+FACT-137,Automobile Corp Plant 137,Automobile Manufacturing,Southern Tech & Manufacturing Hub,13.1339,77.9523,Karnataka,141900.0,59.85,98.3,True,PP,"Steel sheets, Aluminium billets, Polymer parts",2,1403
+FACT-138,Electronics Corp Plant 138,Electronics Manufacturing,Central Mineral & Power Belt,21.6095,81.6186,Chhattisgarh,93600.0,26.33,99.4,True,HDPE,"Silicon wafers, Copper wire, Resins",2,361
+FACT-139,Food Corp Plant 139,Food Processing,North Industrial Corridor,28.915000000000003,77.3034,NCR-Haryana,77500.0,38.29,97.2,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,395
+FACT-140,Food Corp Plant 140,Food Processing,Western Automotive & Chem Belt,18.1554,73.74810000000001,Maharashtra,208700.0,101.33,97.6,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,989
+FACT-141,Plastic Corp Plant 141,Plastic Manufacturing,Gujarat Coastal Chemical Complex,22.0877,71.9071,Gujarat,197000.0,42.75,94.4,True,PET,Virgin polymer granules,3,1025
+FACT-142,Plastic Corp Plant 142,Plastic Manufacturing,Eastern Steel & Metallurgical Arc,22.5153,86.0029,Jharkhand,128200.0,39.66,98.4,True,PP,Virgin polymer granules,3,840
+FACT-143,Cement Corp Plant 143,Cement Manufacturing,North Industrial Corridor,28.8244,77.02720000000001,NCR-Haryana,179300.0,64.18,94.2,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",2,1781
+FACT-144,Electronics Corp Plant 144,Electronics Manufacturing,North Industrial Corridor,28.5458,77.1262,NCR-Haryana,236900.0,49.99,98.9,False,Copper Offcuts,"Silicon wafers, Copper wire, Resins",3,562
+FACT-145,Electronics Corp Plant 145,Electronics Manufacturing,North Industrial Corridor,28.847,76.9191,NCR-Haryana,96900.0,11.06,98.5,True,HDPE,"Silicon wafers, Copper wire, Resins",3,1779
+FACT-146,Chemical Corp Plant 146,Chemical Manufacturing,Gujarat Coastal Chemical Complex,21.3687,71.8153,Gujarat,208600.0,100.01,95.5,False,Spent Ethanol Solvents,"Petrochemical feedstock, Solvents",3,521
+FACT-147,Food Corp Plant 147,Food Processing,Central Mineral & Power Belt,21.0819,81.4705,Chhattisgarh,235400.0,95.21,92.9,False,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",2,568
+FACT-148,Electronics Corp Plant 148,Electronics Manufacturing,Gujarat Coastal Chemical Complex,21.841900000000003,71.765,Gujarat,199500.0,65.55,98.5,True,HDPE,"Silicon wafers, Copper wire, Resins",2,1551
+FACT-149,Food Corp Plant 149,Food Processing,Southern Tech & Manufacturing Hub,12.7215,77.7292,Karnataka,110200.0,44.9,96.5,True,Spent Brewers Grain,"Grains, hops, sugar, packaging materials",3,218
+FACT-150,Cement Corp Plant 150,Cement Manufacturing,Central Mineral & Power Belt,21.2275,81.7381,Chhattisgarh,129300.0,76.83,95.0,True,Fly Ash (Class F),"Limestone, Slag, Fly ash, Gypsum",3,599

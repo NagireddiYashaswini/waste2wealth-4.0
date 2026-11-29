@@ -1,0 +1,53 @@
+{
+    "timestamp": "2026-11-29T18:30:00",
+    "champion_valuation_model": "Random Forest Regressor",
+    "regression_benchmarks": {
+        "Random Forest Regressor": {
+            "MAE_usd": 87.71,
+            "RMSE_usd": 249.71,
+            "R2_Score": 0.9677,
+            "CV_R2_Mean": 0.9625,
+            "Test_Sample_Count": 1026
+        },
+        "Gradient Boosting Regressor": {
+            "MAE_usd": 117.1,
+            "RMSE_usd": 250.68,
+            "R2_Score": 0.9675,
+            "CV_R2_Mean": 0.9613,
+            "Test_Sample_Count": 1026
+        },
+        "Linear Regression (Baseline)": {
+            "MAE_usd": 238.34,
+            "RMSE_usd": 443.35,
+            "R2_Score": 0.8983,
+            "CV_R2_Mean": 0.9038,
+            "Test_Sample_Count": 1026
+        }
+    },
+    "top_feature_importances": {
+        "virgin_material_ref_usd_ton": 0.6139,
+        "density_g_cm3": 0.2451,
+        "market_demand_index": 0.0683,
+        "embodied_carbon_kg_co2_kg": 0.0276,
+        "calorific_value_mj_kg": 0.01,
+        "trading_cluster_Central Mineral & Power Belt": 0.0064,
+        "trading_cluster_Southern Tech & Manufacturing Hub": 0.0058,
+        "nominal_purity_pct": 0.0044,
+        "trading_cluster_Eastern Steel & Metallurgical Arc": 0.0044,
+        "material_category_Non-Ferrous Metals": 0.0032
+    },
+    "clustering_evaluation": {
+        "k_clusters": 6,
+        "silhouette_score": 0.4046,
+        "inertia": 158.6,
+        "cluster_distribution": {
+            "2": 28,
+            "0": 28,
+            "3": 27,
+            "1": 25,
+            "4": 24,
+            "5": 18
+        }
+    },
+    "evaluation_notes": "Random Forest provides robust non-linear modeling of scrap discounts vs virgin prices without data leakage. K-Means effectively partitions the multi-dimensional capacity and geographic coordinates into cohesive eco-industrial symbiosis hubs."
+}

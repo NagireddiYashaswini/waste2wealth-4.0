@@ -1,0 +1,1001 @@
+quote_id,date,material_name,standard_material_id,material_category,trading_cluster,scrap_quote_usd_ton,daily_high_usd_ton,daily_low_usd_ton,virgin_material_ref_usd_ton,scrap_discount_pct,market_demand_index,trading_volume_tons_day,reported_grade
+SQ-00001,2024-01-01,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,483.5,504.49,472.25,1200,59.7,0.77,498.4,Baled Standard
+SQ-00002,2024-01-02,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,50.11,51.24,47.31,65,22.9,1.18,879.3,Baled Standard
+SQ-00003,2024-01-03,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,30.53,31.49,29.67,65,53.0,0.84,76.8,Premium Clean Sort
+SQ-00004,2024-01-03,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,317.26,328.93,297.41,680,53.3,0.96,1154.0,Mixed Shredder Scrap
+SQ-00005,2024-01-04,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,175.87,181.77,162.95,320,45.0,0.76,689.5,Mixed Shredder Scrap
+SQ-00006,2024-01-05,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,158.14,164.45,154.72,320,50.6,1.24,751.6,Mixed Shredder Scrap
+SQ-00007,2024-01-05,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,765.59,794.21,733.7,1350,43.3,0.92,324.6,Premium Clean Sort
+SQ-00008,2024-01-06,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,2122.07,2189.25,2019.3,2450,13.4,1.16,412.3,Mixed Shredder Scrap
+SQ-00009,2024-01-07,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,509.47,523.98,471.84,1200,57.5,0.86,868.0,Baled Standard
+SQ-00010,2024-01-08,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,200.02,205.51,184.6,320,37.5,1.19,327.3,Premium Clean Sort
+SQ-00011,2024-01-08,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,86.61,89.04,83.03,140,38.1,1.0,95.1,Baled Standard
+SQ-00012,2024-01-09,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,1059.87,1139.45,1013.99,1350,21.5,1.23,621.2,Baled Standard
+SQ-00013,2024-01-10,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,20.04,21.47,19.37,45,55.5,1.23,1043.6,Premium Clean Sort
+SQ-00014,2024-01-10,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,827.42,845.29,801.47,1350,38.7,0.85,172.8,Baled Standard
+SQ-00015,2024-01-11,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,788.88,829.45,726.39,1200,34.3,1.17,483.9,Baled Standard
+SQ-00016,2024-01-12,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,77.52,80.39,75.87,140,44.6,0.88,1154.4,Baled Standard
+SQ-00017,2024-01-12,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,1042.13,1087.47,996.89,1350,22.8,1.09,204.0,Premium Clean Sort
+SQ-00018,2024-01-13,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,433.18,445.04,412.2,1200,63.9,0.79,379.9,Mixed Shredder Scrap
+SQ-00019,2024-01-14,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,3466.1,3634.69,3363.1,8700,60.2,0.95,210.2,Baled Standard
+SQ-00020,2024-01-15,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1074.38,1156.57,1027.53,2450,56.1,1.11,220.1,Premium Clean Sort
+SQ-00021,2024-01-15,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,275.9,282.69,258.05,680,59.4,0.92,849.7,Mixed Shredder Scrap
+SQ-00022,2024-01-16,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,3347.48,3603.36,3088.29,8700,61.5,1.02,775.0,Baled Standard
+SQ-00023,2024-01-17,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1249.04,1306.65,1208.38,2450,49.0,0.95,647.2,Premium Clean Sort
+SQ-00024,2024-01-17,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,746.95,799.83,729.27,1200,37.8,0.96,1056.1,Premium Clean Sort
+SQ-00025,2024-01-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,211.11,220.37,201.92,320,34.0,0.93,494.2,Mixed Shredder Scrap
+SQ-00026,2024-01-19,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,292.01,301.58,285.34,680,57.1,1.22,342.1,Baled Standard
+SQ-00027,2024-01-19,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,21.4,22.53,20.25,65,67.1,0.96,608.2,Baled Standard
+SQ-00028,2024-01-20,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,31.58,32.48,29.45,45,29.8,1.07,1006.1,Baled Standard
+SQ-00029,2024-01-21,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,692.83,719.32,660.46,1150,39.8,0.81,1182.9,Premium Clean Sort
+SQ-00031,2024-01-22,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,973.82,1035.59,899.03,2450,60.3,0.94,476.1,Mixed Shredder Scrap
+SQ-00030,2024-01-22,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,29.05,30.79,27.69,65,55.3,0.99,207.0,Premium Clean Sort
+SQ-00032,2024-01-23,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,437.48,459.55,428.55,1150,62.0,1.16,863.7,Baled Standard
+SQ-00033,2024-01-24,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,6077.56,6459.71,5756.58,8700,30.1,1.22,720.3,Premium Clean Sort
+SQ-00034,2024-01-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,32.31,34.17,30.94,45,28.2,1.1,708.6,Baled Standard
+SQ-00035,2024-01-25,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,64.95,68.61,62.09,140,53.6,1.03,827.3,Baled Standard
+SQ-00036,2024-01-26,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,768.12,808.15,723.55,1200,36.0,0.9,782.3,Mixed Shredder Scrap
+SQ-00037,2024-01-26,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,970.66,1007.22,937.99,2450,60.4,1.03,704.9,Premium Clean Sort
+SQ-00038,2024-01-27,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,728.92,780.2,705.9,1280,43.1,0.8,388.6,Premium Clean Sort
+SQ-00039,2024-01-28,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,23.07,24.83,21.79,45,48.7,1.03,76.4,Mixed Shredder Scrap
+SQ-00040,2024-01-29,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,282.46,295.86,266.94,680,58.5,1.07,788.2,Premium Clean Sort
+SQ-00041,2024-01-29,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,491.57,530.74,458.97,1150,57.3,1.03,303.5,Mixed Shredder Scrap
+SQ-00042,2024-01-30,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,76.18,78.82,74.43,140,45.6,0.93,805.8,Mixed Shredder Scrap
+SQ-00043,2024-01-31,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,1151.43,1231.66,1121.3,1350,14.7,1.24,1070.4,Premium Clean Sort
+SQ-00044,2024-01-31,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,945.28,988.81,871.36,1280,26.2,1.03,517.2,Baled Standard
+SQ-00045,2024-02-01,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,191.73,198.63,185.41,320,40.1,0.97,708.9,Baled Standard
+SQ-00047,2024-02-02,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,967.48,1005.04,909.64,1280,24.4,1.15,339.7,Premium Clean Sort
+SQ-00046,2024-02-02,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,32.52,33.59,31.01,45,27.7,1.21,163.0,Mixed Shredder Scrap
+SQ-00048,2024-02-03,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,3534.29,3729.58,3415.5,8700,59.4,0.82,362.7,Premium Clean Sort
+SQ-00049,2024-02-04,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,769.01,819.1,707.53,1350,43.0,0.83,1030.0,Baled Standard
+SQ-00050,2024-02-05,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,643.9,659.2,594.52,1100,41.5,1.19,629.5,Premium Clean Sort
+SQ-00051,2024-02-05,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,854.77,889.04,836.11,1200,28.8,1.16,105.1,Premium Clean Sort
+SQ-00052,2024-02-06,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,26.34,27.31,24.7,45,41.5,1.06,134.1,Mixed Shredder Scrap
+SQ-00053,2024-02-07,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,21.23,21.88,20.33,65,67.3,0.95,1052.6,Baled Standard
+SQ-00054,2024-02-07,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,57.51,61.18,53.67,140,58.9,0.82,360.6,Baled Standard
+SQ-00055,2024-02-08,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,311.54,320.8,299.97,680,54.2,0.89,1068.3,Mixed Shredder Scrap
+SQ-00056,2024-02-09,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,28.33,29.12,26.3,45,37.0,0.96,688.8,Premium Clean Sort
+SQ-00057,2024-02-09,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,898.5,961.0,876.37,1150,21.9,1.11,1179.3,Mixed Shredder Scrap
+SQ-00058,2024-02-10,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,655.08,698.75,603.57,1150,43.0,0.78,825.8,Baled Standard
+SQ-00059,2024-02-11,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,761.87,797.85,705.0,1200,36.5,0.85,1147.3,Baled Standard
+SQ-00060,2024-02-12,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,34.65,36.06,33.88,65,46.7,0.84,587.3,Premium Clean Sort
+SQ-00061,2024-02-12,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,258.31,277.41,240.19,680,62.0,1.17,140.4,Premium Clean Sort
+SQ-00062,2024-02-13,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,565.55,591.18,548.31,1350,58.1,0.86,415.4,Baled Standard
+SQ-00063,2024-02-14,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,472.44,492.55,440.04,680,30.5,1.24,135.5,Mixed Shredder Scrap
+SQ-00064,2024-02-14,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,126.88,129.79,124.05,320,60.4,0.88,421.5,Premium Clean Sort
+SQ-00065,2024-02-15,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,15.57,16.65,14.73,45,65.4,0.77,1194.2,Premium Clean Sort
+SQ-00066,2024-02-16,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,245.43,251.83,232.72,680,63.9,0.88,1116.8,Baled Standard
+SQ-00067,2024-02-16,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,829.67,854.74,772.59,1150,27.9,1.08,1009.1,Mixed Shredder Scrap
+SQ-00068,2024-02-17,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,1017.22,1073.51,986.34,1200,15.2,1.2,772.5,Baled Standard
+SQ-00069,2024-02-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,224.09,236.27,210.74,320,30.0,0.96,952.1,Mixed Shredder Scrap
+SQ-00070,2024-02-19,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,637.27,683.15,595.15,1100,42.1,1.13,329.5,Premium Clean Sort
+SQ-00071,2024-02-19,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,138.81,144.24,127.95,320,56.6,1.09,708.3,Baled Standard
+SQ-00072,2024-02-20,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,432.74,456.68,416.79,1150,62.4,1.14,513.2,Premium Clean Sort
+SQ-00073,2024-02-21,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,281.35,301.51,267.22,680,58.6,0.78,646.0,Premium Clean Sort
+SQ-00074,2024-02-21,HDPE,MAT-POLY-HDPE,Polymers,Western Automotive & Chem Belt,486.64,512.16,450.17,1350,64.0,0.75,257.5,Mixed Shredder Scrap
+SQ-00075,2024-02-22,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,25.05,27.04,24.07,65,61.5,0.83,470.9,Baled Standard
+SQ-00076,2024-02-23,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,294.79,312.83,278.37,320,7.9,1.22,892.4,Mixed Shredder Scrap
+SQ-00077,2024-02-23,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,77.48,83.59,71.93,140,44.7,0.84,507.6,Baled Standard
+SQ-00078,2024-02-24,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,838.6,882.25,805.82,1100,23.8,1.03,544.5,Mixed Shredder Scrap
+SQ-00079,2024-02-25,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,145.92,148.98,135.63,320,54.4,1.02,1028.5,Premium Clean Sort
+SQ-00080,2024-02-26,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,590.67,632.32,558.77,1100,46.3,0.86,738.0,Mixed Shredder Scrap
+SQ-00081,2024-02-26,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,4253.56,4371.81,4138.5,8700,51.1,0.9,1023.1,Mixed Shredder Scrap
+SQ-00082,2024-02-27,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,140.67,144.19,132.34,320,56.0,0.78,677.5,Baled Standard
+SQ-00083,2024-02-28,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,819.65,853.6,762.88,1350,39.3,0.97,511.9,Baled Standard
+SQ-00084,2024-02-28,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,312.15,330.69,287.67,680,54.1,1.13,569.8,Baled Standard
+SQ-00085,2024-02-29,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,696.34,736.5,681.3,1200,42.0,0.78,752.0,Baled Standard
+SQ-00086,2024-03-01,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,29.65,31.27,28.05,45,34.1,1.18,876.3,Premium Clean Sort
+SQ-00087,2024-03-01,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,613.49,643.94,592.01,1280,52.1,1.04,662.0,Mixed Shredder Scrap
+SQ-00088,2024-03-02,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,109.66,116.34,106.1,320,65.7,1.07,109.7,Baled Standard
+SQ-00089,2024-03-03,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,974.87,1038.56,919.7,1350,27.8,1.18,762.5,Mixed Shredder Scrap
+SQ-00090,2024-03-03,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,298.68,306.89,279.8,680,56.1,0.77,252.3,Mixed Shredder Scrap
+SQ-00091,2024-03-04,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,39.76,40.99,37.83,65,38.8,0.88,732.6,Premium Clean Sort
+SQ-00092,2024-03-05,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,705.77,732.34,676.34,1280,44.9,1.16,1144.4,Mixed Shredder Scrap
+SQ-00094,2024-03-06,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,287.53,309.4,270.4,320,10.1,1.21,349.8,Mixed Shredder Scrap
+SQ-00093,2024-03-06,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,241.6,257.88,234.31,320,24.5,1.17,1046.2,Premium Clean Sort
+SQ-00095,2024-03-07,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,85.03,90.62,81.91,140,39.3,0.84,254.6,Baled Standard
+SQ-00096,2024-03-08,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,18.43,19.24,17.61,45,59.0,1.04,305.6,Mixed Shredder Scrap
+SQ-00097,2024-03-08,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,686.51,709.45,672.43,1100,37.6,0.94,172.1,Mixed Shredder Scrap
+SQ-00098,2024-03-09,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,16.5,17.47,15.69,45,63.3,0.76,1142.0,Mixed Shredder Scrap
+SQ-00099,2024-03-10,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,19.34,20.29,18.58,65,70.2,0.91,307.8,Premium Clean Sort
+SQ-00100,2024-03-11,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,4202.66,4457.03,3995.63,8700,51.7,0.81,135.7,Premium Clean Sort
+SQ-00101,2024-03-11,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,329.36,339.88,319.47,680,51.6,0.83,719.3,Baled Standard
+SQ-00102,2024-03-12,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,449.27,468.89,415.71,1350,66.7,0.93,571.7,Baled Standard
+SQ-00103,2024-03-13,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,22.87,23.57,21.89,65,64.8,0.86,990.2,Baled Standard
+SQ-00104,2024-03-13,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,803.97,831.54,760.21,1150,30.1,1.01,102.7,Mixed Shredder Scrap
+SQ-00105,2024-03-14,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,5273.46,5652.39,5105.46,8700,39.4,0.82,1142.9,Premium Clean Sort
+SQ-00106,2024-03-15,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,750.24,782.48,714.04,1350,44.4,0.84,850.5,Mixed Shredder Scrap
+SQ-00107,2024-03-15,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,404.88,433.26,390.9,680,40.5,1.05,362.4,Premium Clean Sort
+SQ-00108,2024-03-16,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1711.54,1833.72,1610.39,2450,30.1,1.01,1073.7,Baled Standard
+SQ-00109,2024-03-17,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,248.77,260.14,229.74,320,22.3,1.15,1043.6,Mixed Shredder Scrap
+SQ-00110,2024-03-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,181.82,191.34,170.32,320,43.2,1.13,209.0,Mixed Shredder Scrap
+SQ-00111,2024-03-18,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,43.88,47.11,41.11,65,32.5,1.24,440.5,Mixed Shredder Scrap
+SQ-00112,2024-03-19,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,38.52,40.02,37.09,45,14.4,1.15,381.2,Mixed Shredder Scrap
+SQ-00113,2024-03-20,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,615.99,632.7,569.78,1280,51.9,1.06,542.3,Baled Standard
+SQ-00114,2024-03-20,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,605.17,649.32,558.31,1350,55.2,1.18,478.4,Premium Clean Sort
+SQ-00115,2024-03-21,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,578.82,623.68,537.07,1100,47.4,0.87,969.2,Baled Standard
+SQ-00116,2024-03-22,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,449.55,471.5,427.66,1200,62.5,0.91,778.0,Mixed Shredder Scrap
+SQ-00117,2024-03-22,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,368.14,382.2,357.49,1150,68.0,0.8,759.4,Baled Standard
+SQ-00118,2024-03-23,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,723.79,744.52,707.71,1100,34.2,1.11,1189.0,Premium Clean Sort
+SQ-00119,2024-03-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,24.92,26.08,24.35,45,44.6,1.07,525.3,Mixed Shredder Scrap
+SQ-00120,2024-03-25,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,595.6,642.7,573.1,1350,55.9,1.17,381.1,Premium Clean Sort
+SQ-00121,2024-03-25,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,154.47,164.12,149.6,320,51.7,1.16,897.6,Premium Clean Sort
+SQ-00122,2024-03-26,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,473.21,507.62,453.67,1200,60.6,1.05,400.6,Premium Clean Sort
+SQ-00123,2024-03-27,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,492.02,504.51,459.88,1350,63.6,0.75,613.0,Premium Clean Sort
+SQ-00124,2024-03-27,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,595.87,626.83,575.62,1150,48.2,0.92,646.5,Premium Clean Sort
+SQ-00125,2024-03-28,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,83.09,89.24,78.84,140,40.6,1.14,349.4,Baled Standard
+SQ-00126,2024-03-29,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,188.88,196.95,183.55,320,41.0,0.99,424.2,Mixed Shredder Scrap
+SQ-00127,2024-03-29,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,745.3,790.16,705.96,1200,37.9,1.14,686.9,Mixed Shredder Scrap
+SQ-00128,2024-03-30,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,603.06,621.69,570.72,1200,49.7,1.02,792.2,Premium Clean Sort
+SQ-00129,2024-03-31,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,537.83,562.88,517.95,1200,55.2,0.86,1114.7,Mixed Shredder Scrap
+SQ-00130,2024-04-01,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,1008.4,1084.6,947.44,1100,8.3,1.23,228.5,Mixed Shredder Scrap
+SQ-00131,2024-04-01,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,437.4,450.64,405.05,1100,60.2,0.96,969.3,Mixed Shredder Scrap
+SQ-00132,2024-04-02,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,349.63,368.23,324.68,1100,68.2,0.9,423.9,Baled Standard
+SQ-00133,2024-04-03,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,975.68,1045.29,929.25,1150,15.2,1.14,689.3,Baled Standard
+SQ-00134,2024-04-03,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4339.79,4594.43,4184.54,8700,50.1,0.99,301.7,Baled Standard
+SQ-00135,2024-04-04,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,2834.82,2948.09,2755.24,8700,67.4,0.76,982.4,Baled Standard
+SQ-00136,2024-04-05,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,565.62,607.25,540.86,1100,48.6,0.81,554.6,Premium Clean Sort
+SQ-00137,2024-04-05,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,340.38,348.32,318.18,1100,69.1,0.78,588.8,Mixed Shredder Scrap
+SQ-00138,2024-04-06,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,372.08,395.33,360.56,680,45.3,0.86,716.5,Mixed Shredder Scrap
+SQ-00139,2024-04-07,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,112.03,119.73,108.13,320,65.0,0.82,204.9,Baled Standard
+SQ-00141,2024-04-08,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,198.64,210.79,188.3,320,37.9,1.16,631.8,Mixed Shredder Scrap
+SQ-00140,2024-04-08,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,32.01,32.75,29.81,45,28.9,1.11,1065.9,Baled Standard
+SQ-00142,2024-04-09,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,277.01,294.85,266.57,680,59.3,0.86,817.5,Baled Standard
+SQ-00143,2024-04-10,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,553.82,595.61,536.05,1280,56.7,1.02,282.3,Baled Standard
+SQ-00144,2024-04-10,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,3467.2,3553.6,3308.96,8700,60.1,0.94,418.8,Baled Standard
+SQ-00145,2024-04-11,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,674.92,727.05,656.24,1200,43.8,1.19,1083.3,Premium Clean Sort
+SQ-00146,2024-04-12,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,957.32,986.09,933.97,1350,29.1,1.07,911.7,Mixed Shredder Scrap
+SQ-00147,2024-04-12,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,413.89,429.05,402.33,1350,69.3,0.85,271.8,Mixed Shredder Scrap
+SQ-00148,2024-04-13,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1837.43,1983.56,1699.55,2450,25.0,1.04,732.5,Premium Clean Sort
+SQ-00149,2024-04-14,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,672.59,688.0,624.87,1100,38.9,0.82,182.9,Premium Clean Sort
+SQ-00150,2024-04-15,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,1018.37,1097.4,961.96,1200,15.1,1.21,210.6,Premium Clean Sort
+SQ-00151,2024-04-15,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,790.63,811.94,745.53,1100,28.1,1.09,198.9,Premium Clean Sort
+SQ-00152,2024-04-16,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,559.27,585.44,538.79,1350,58.6,1.11,904.0,Mixed Shredder Scrap
+SQ-00153,2024-04-17,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,422.08,446.3,406.79,680,37.9,0.85,387.7,Premium Clean Sort
+SQ-00154,2024-04-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,18.64,19.03,17.35,45,58.6,0.85,1058.4,Baled Standard
+SQ-00155,2024-04-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,132.2,137.08,122.42,320,58.7,1.13,76.1,Mixed Shredder Scrap
+SQ-00157,2024-04-19,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,700.72,715.45,679.27,1280,45.3,0.94,855.7,Baled Standard
+SQ-00156,2024-04-19,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,69.81,75.07,67.83,140,50.1,1.01,814.7,Premium Clean Sort
+SQ-00158,2024-04-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,48.48,49.64,46.76,65,25.4,1.17,51.4,Premium Clean Sort
+SQ-00159,2024-04-21,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,740.75,761.26,712.36,1150,35.6,1.05,997.0,Premium Clean Sort
+SQ-00160,2024-04-22,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,1481.05,1535.15,1400.23,2450,39.5,0.81,682.1,Mixed Shredder Scrap
+SQ-00161,2024-04-22,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,36.02,37.02,34.97,65,44.6,1.13,1132.7,Mixed Shredder Scrap
+SQ-00162,2024-04-23,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,530.05,570.23,501.08,1280,58.6,1.25,756.4,Baled Standard
+SQ-00163,2024-04-24,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1232.67,1269.63,1179.87,2450,49.7,0.89,876.7,Premium Clean Sort
+SQ-00164,2024-04-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,23.98,25.05,22.25,45,46.7,1.05,660.7,Premium Clean Sort
+SQ-00165,2024-04-25,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,36.83,37.92,35.83,65,43.3,1.23,788.3,Premium Clean Sort
+SQ-00166,2024-04-26,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,647.41,670.06,600.46,1150,43.7,0.89,467.7,Baled Standard
+SQ-00167,2024-04-26,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,436.72,457.28,412.87,680,35.8,1.13,766.3,Baled Standard
+SQ-00168,2024-04-27,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,449.34,467.71,421.08,680,33.9,1.14,1137.6,Baled Standard
+SQ-00169,2024-04-28,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,384.91,411.32,364.78,680,43.4,0.82,177.1,Mixed Shredder Scrap
+SQ-00170,2024-04-28,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,1022.21,1074.19,942.81,1350,24.3,1.15,977.0,Mixed Shredder Scrap
+SQ-00171,2024-04-29,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,20.3,21.19,19.61,45,54.9,0.8,612.3,Baled Standard
+SQ-00172,2024-04-30,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,82.38,84.51,79.38,320,74.3,0.76,564.9,Premium Clean Sort
+SQ-00173,2024-05-01,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,407.09,439.03,391.73,1100,63.0,1.11,147.1,Mixed Shredder Scrap
+SQ-00174,2024-05-01,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,539.76,552.3,519.66,1350,60.0,0.8,141.7,Premium Clean Sort
+SQ-00175,2024-05-02,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4249.7,4404.95,3986.28,8700,51.2,1.02,251.2,Mixed Shredder Scrap
+SQ-00176,2024-05-03,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,835.04,860.85,794.88,2450,65.9,1.03,827.8,Baled Standard
+SQ-00177,2024-05-03,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,29.75,31.23,27.74,45,33.9,1.05,56.3,Premium Clean Sort
+SQ-00178,2024-05-04,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,107.51,113.58,99.92,140,23.2,1.14,1110.3,Baled Standard
+SQ-00179,2024-05-05,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,18.9,19.68,17.46,45,58.0,0.82,1005.3,Mixed Shredder Scrap
+SQ-00180,2024-05-05,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,174.16,180.42,164.56,680,74.4,0.78,407.2,Baled Standard
+SQ-00181,2024-05-06,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,91.64,97.84,84.59,140,34.5,1.13,608.5,Baled Standard
+SQ-00182,2024-05-07,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,667.24,710.57,624.38,1200,44.4,0.77,675.5,Mixed Shredder Scrap
+SQ-00183,2024-05-08,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,841.77,893.96,810.16,1200,29.9,1.03,360.0,Premium Clean Sort
+SQ-00184,2024-05-08,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,34.91,35.75,33.76,65,46.3,1.25,343.8,Mixed Shredder Scrap
+SQ-00185,2024-05-09,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,112.05,118.64,107.11,320,65.0,1.04,1118.7,Baled Standard
+SQ-00186,2024-05-10,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,608.13,628.45,561.86,1100,44.7,1.0,728.9,Mixed Shredder Scrap
+SQ-00187,2024-05-10,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,764.8,805.63,717.04,1200,36.3,0.94,1094.3,Premium Clean Sort
+SQ-00188,2024-05-11,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,472.95,483.8,448.73,1280,63.1,0.89,335.5,Premium Clean Sort
+SQ-00189,2024-05-12,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,28.64,30.4,27.23,65,55.9,0.86,734.4,Mixed Shredder Scrap
+SQ-00190,2024-05-13,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,991.74,1038.12,913.27,1100,9.8,1.25,995.9,Baled Standard
+SQ-00191,2024-05-13,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,1061.35,1143.44,985.33,1280,17.1,1.17,587.4,Mixed Shredder Scrap
+SQ-00192,2024-05-14,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,472.15,486.45,436.9,680,30.6,1.02,1017.2,Mixed Shredder Scrap
+SQ-00193,2024-05-15,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,91.39,96.84,85.5,140,34.7,1.07,1135.3,Premium Clean Sort
+SQ-00194,2024-05-15,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1300.41,1374.42,1236.4,2450,46.9,1.1,1067.7,Mixed Shredder Scrap
+SQ-00195,2024-05-16,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,584.56,599.18,553.38,680,14.0,1.2,890.6,Mixed Shredder Scrap
+SQ-00196,2024-05-17,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,234.36,252.09,222.76,320,26.8,1.23,1166.1,Baled Standard
+SQ-00197,2024-05-17,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,3237.48,3449.44,3066.14,8700,62.8,0.82,650.2,Mixed Shredder Scrap
+SQ-00198,2024-05-18,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1357.64,1426.08,1284.68,2450,44.6,0.97,670.0,Premium Clean Sort
+SQ-00199,2024-05-19,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,451.33,473.2,428.04,1350,66.6,0.77,1003.1,Premium Clean Sort
+SQ-00200,2024-05-20,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,943.19,995.76,872.91,2450,61.5,0.79,818.2,Premium Clean Sort
+SQ-00201,2024-05-20,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,248.36,262.13,240.29,320,22.4,1.09,821.0,Mixed Shredder Scrap
+SQ-00202,2024-05-21,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,137.17,143.14,133.96,320,57.1,1.11,1119.7,Baled Standard
+SQ-00204,2024-05-22,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,518.0,529.73,504.52,1100,52.9,0.93,335.3,Baled Standard
+SQ-00203,2024-05-22,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,73.87,77.96,68.98,140,47.2,0.88,347.4,Premium Clean Sort
+SQ-00205,2024-05-23,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,6169.53,6497.7,5758.93,8700,29.1,1.15,484.0,Premium Clean Sort
+SQ-00206,2024-05-24,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,461.91,489.4,442.73,680,32.1,1.18,386.8,Premium Clean Sort
+SQ-00207,2024-05-24,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,880.32,912.88,842.1,1100,20.0,1.1,678.8,Mixed Shredder Scrap
+SQ-00208,2024-05-25,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,6110.7,6330.31,5809.45,8700,29.8,0.96,124.5,Premium Clean Sort
+SQ-00209,2024-05-26,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,580.37,596.93,568.11,1280,54.7,0.8,717.0,Premium Clean Sort
+SQ-00210,2024-05-27,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,71.25,73.21,67.7,140,49.1,1.02,1154.2,Premium Clean Sort
+SQ-00211,2024-05-27,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4927.14,5174.03,4714.51,8700,43.4,1.02,208.1,Baled Standard
+SQ-00212,2024-05-28,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,29.86,31.81,28.27,45,33.6,1.25,128.4,Premium Clean Sort
+SQ-00213,2024-05-29,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,596.59,611.17,584.61,1100,45.8,0.79,724.5,Mixed Shredder Scrap
+SQ-00214,2024-05-29,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1321.7,1395.69,1280.58,2450,46.1,1.13,871.9,Premium Clean Sort
+SQ-00215,2024-05-30,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1125.52,1208.43,1058.56,2450,54.1,1.11,100.4,Baled Standard
+SQ-00216,2024-05-31,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,29.37,30.54,28.48,65,54.8,0.8,1096.5,Baled Standard
+SQ-00217,2024-05-31,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,5656.82,5858.94,5413.45,8700,35.0,1.0,415.6,Premium Clean Sort
+SQ-00218,2024-06-01,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1366.49,1458.4,1291.31,2450,44.2,0.89,590.6,Mixed Shredder Scrap
+SQ-00219,2024-06-02,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,592.75,606.93,563.67,680,12.8,1.22,347.5,Mixed Shredder Scrap
+SQ-00220,2024-06-03,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,766.61,807.09,749.27,1100,30.3,1.07,53.3,Baled Standard
+SQ-00221,2024-06-03,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,382.88,396.77,362.42,680,43.7,0.82,644.5,Premium Clean Sort
+SQ-00222,2024-06-04,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,1790.58,1925.14,1714.65,2450,26.9,1.06,677.8,Mixed Shredder Scrap
+SQ-00223,2024-06-05,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,89.67,92.8,87.74,140,36.0,1.15,851.0,Mixed Shredder Scrap
+SQ-00224,2024-06-05,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,310.84,327.64,298.82,680,54.3,1.0,426.4,Mixed Shredder Scrap
+SQ-00225,2024-06-06,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,7510.89,7683.33,6965.95,8700,13.7,1.15,880.7,Mixed Shredder Scrap
+SQ-00226,2024-06-07,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,482.43,505.91,454.29,1280,62.3,1.09,1118.1,Mixed Shredder Scrap
+SQ-00227,2024-06-07,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,506.11,518.62,486.35,1350,62.5,0.79,311.1,Mixed Shredder Scrap
+SQ-00228,2024-06-08,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,214.63,224.01,202.88,320,32.9,1.03,522.4,Mixed Shredder Scrap
+SQ-00229,2024-06-09,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,53.08,54.97,50.02,140,62.1,1.01,485.8,Premium Clean Sort
+SQ-00230,2024-06-10,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,482.46,508.68,467.22,1350,64.3,1.08,659.9,Mixed Shredder Scrap
+SQ-00231,2024-06-10,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,3122.04,3254.98,2942.53,8700,64.1,0.9,953.3,Mixed Shredder Scrap
+SQ-00232,2024-06-11,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,183.11,191.28,172.05,320,42.8,0.97,351.5,Premium Clean Sort
+SQ-00233,2024-06-12,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,4706.84,4939.37,4455.43,8700,45.9,1.18,1076.3,Mixed Shredder Scrap
+SQ-00234,2024-06-12,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,406.56,422.47,379.42,680,40.2,0.9,976.1,Premium Clean Sort
+SQ-00235,2024-06-13,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,20.05,20.9,19.41,45,55.4,1.18,950.8,Mixed Shredder Scrap
+SQ-00236,2024-06-14,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,776.02,805.01,718.99,1280,39.4,0.92,434.1,Mixed Shredder Scrap
+SQ-00237,2024-06-14,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,21.33,22.65,20.49,65,67.2,0.78,1033.9,Premium Clean Sort
+SQ-00238,2024-06-15,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,416.04,443.38,394.04,1280,67.5,0.84,848.0,Baled Standard
+SQ-00239,2024-06-16,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,4881.52,5158.77,4605.27,8700,43.9,1.13,140.9,Baled Standard
+SQ-00240,2024-06-17,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,692.52,744.21,672.51,1150,39.8,0.8,663.4,Mixed Shredder Scrap
+SQ-00241,2024-06-17,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,53.6,57.12,52.46,140,61.7,0.78,174.6,Mixed Shredder Scrap
+SQ-00242,2024-06-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,238.25,250.08,227.18,320,25.5,0.99,1055.8,Premium Clean Sort
+SQ-00243,2024-06-19,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,781.08,817.51,755.41,1100,29.0,1.22,1120.6,Baled Standard
+SQ-00244,2024-06-19,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,286.35,305.69,278.09,680,57.9,1.11,983.8,Premium Clean Sort
+SQ-00245,2024-06-20,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,993.4,1016.46,945.44,1280,22.4,1.21,895.7,Baled Standard
+SQ-00246,2024-06-21,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,25.13,26.52,23.7,65,61.3,0.92,105.3,Mixed Shredder Scrap
+SQ-00247,2024-06-21,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,52.06,54.25,48.72,65,19.9,1.07,251.1,Premium Clean Sort
+SQ-00248,2024-06-22,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,812.55,840.14,763.36,1200,32.3,1.1,466.3,Baled Standard
+SQ-00249,2024-06-23,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,549.82,569.21,527.37,1350,59.3,1.22,800.0,Baled Standard
+SQ-00251,2024-06-24,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,309.07,329.44,297.9,680,54.5,1.02,834.5,Mixed Shredder Scrap
+SQ-00250,2024-06-24,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,375.44,402.77,347.91,1150,67.4,0.85,227.3,Mixed Shredder Scrap
+SQ-00252,2024-06-25,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,616.75,645.31,596.04,1150,46.4,0.79,329.3,Baled Standard
+SQ-00253,2024-06-26,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,94.44,99.1,87.06,140,32.5,1.12,669.7,Mixed Shredder Scrap
+SQ-00254,2024-06-26,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,1045.48,1088.57,962.63,1280,18.3,1.2,119.9,Premium Clean Sort
+SQ-00255,2024-06-27,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,899.71,962.33,841.49,1100,18.2,1.23,780.6,Premium Clean Sort
+SQ-00256,2024-06-28,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,30.43,31.46,29.31,45,32.4,1.15,1004.2,Baled Standard
+SQ-00257,2024-06-28,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,721.83,746.21,677.32,1100,34.4,0.92,1036.5,Mixed Shredder Scrap
+SQ-00258,2024-06-29,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,91.3,97.04,86.17,140,34.8,1.01,630.9,Mixed Shredder Scrap
+SQ-00259,2024-06-30,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,762.56,785.69,713.18,1200,36.5,0.92,1148.8,Baled Standard
+SQ-00260,2024-07-01,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,5127.73,5294.98,4882.14,8700,41.1,1.16,841.7,Baled Standard
+SQ-00261,2024-07-01,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,638.82,681.66,591.82,1100,41.9,0.98,839.2,Mixed Shredder Scrap
+SQ-00262,2024-07-02,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,69.06,70.95,65.76,140,50.7,1.07,639.4,Baled Standard
+SQ-00263,2024-07-03,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,236.83,249.64,223.93,320,26.0,1.15,656.8,Premium Clean Sort
+SQ-00264,2024-07-03,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,603.92,651.7,573.04,1150,47.5,0.9,202.8,Baled Standard
+SQ-00265,2024-07-04,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,512.94,527.43,483.5,1200,57.3,0.97,981.8,Mixed Shredder Scrap
+SQ-00267,2024-07-05,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,56.99,59.91,53.25,140,59.3,0.97,223.6,Premium Clean Sort
+SQ-00266,2024-07-05,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,754.7,801.97,702.25,1100,31.4,1.23,1090.2,Mixed Shredder Scrap
+SQ-00268,2024-07-06,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,85.43,89.15,82.78,140,39.0,1.0,291.6,Premium Clean Sort
+SQ-00269,2024-07-07,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,271.6,288.63,258.95,320,15.1,1.21,243.0,Premium Clean Sort
+SQ-00270,2024-07-08,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,696.79,720.34,678.21,1350,48.4,0.76,122.5,Mixed Shredder Scrap
+SQ-00271,2024-07-08,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,22.12,22.62,20.39,45,50.8,0.94,736.4,Mixed Shredder Scrap
+SQ-00272,2024-07-09,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,69.95,71.4,64.7,140,50.0,0.94,267.8,Baled Standard
+SQ-00273,2024-07-10,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,649.13,671.27,618.74,1200,45.9,1.21,797.4,Mixed Shredder Scrap
+SQ-00274,2024-07-10,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,785.72,838.5,735.89,1200,34.5,1.13,787.7,Premium Clean Sort
+SQ-00275,2024-07-11,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,34.99,36.93,33.94,65,46.2,1.18,90.1,Premium Clean Sort
+SQ-00276,2024-07-12,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,576.98,617.44,544.82,1150,49.8,0.76,54.0,Baled Standard
+SQ-00277,2024-07-12,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,49.96,52.27,46.19,65,23.1,1.04,1088.4,Premium Clean Sort
+SQ-00278,2024-07-13,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,27.56,28.76,25.8,45,38.8,1.2,65.0,Mixed Shredder Scrap
+SQ-00279,2024-07-14,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,29.29,30.03,27.11,45,34.9,0.9,1184.8,Premium Clean Sort
+SQ-00280,2024-07-15,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,303.73,321.0,296.24,680,55.3,0.8,359.2,Mixed Shredder Scrap
+SQ-00281,2024-07-15,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,243.96,254.22,232.67,680,64.1,1.06,544.4,Mixed Shredder Scrap
+SQ-00282,2024-07-16,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,902.94,949.95,861.45,2450,63.1,0.82,516.0,Baled Standard
+SQ-00283,2024-07-17,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,436.4,451.26,412.84,1100,60.3,0.76,648.0,Mixed Shredder Scrap
+SQ-00284,2024-07-17,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,413.35,438.53,396.18,1100,62.4,1.01,133.5,Premium Clean Sort
+SQ-00285,2024-07-18,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,42.01,43.77,40.78,65,35.4,0.96,572.6,Baled Standard
+SQ-00286,2024-07-19,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,734.08,749.74,679.18,1350,45.6,0.87,1063.4,Baled Standard
+SQ-00287,2024-07-19,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,504.72,532.3,489.51,680,25.8,1.07,487.2,Baled Standard
+SQ-00288,2024-07-20,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,507.11,545.96,493.84,1200,57.7,0.75,1124.7,Premium Clean Sort
+SQ-00289,2024-07-21,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,328.93,354.68,304.94,680,51.6,1.01,575.5,Mixed Shredder Scrap
+SQ-00290,2024-07-22,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,605.38,628.27,578.82,1200,49.6,0.82,161.1,Mixed Shredder Scrap
+SQ-00291,2024-07-22,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,70.11,74.07,66.99,140,49.9,0.89,551.1,Premium Clean Sort
+SQ-00292,2024-07-23,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,596.53,620.42,569.84,1280,53.4,1.22,111.4,Mixed Shredder Scrap
+SQ-00293,2024-07-24,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,5155.93,5542.5,4776.01,8700,40.7,0.93,448.6,Baled Standard
+SQ-00294,2024-07-24,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,40.6,42.19,39.25,65,37.5,1.17,53.3,Mixed Shredder Scrap
+SQ-00295,2024-07-25,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,567.28,595.54,521.9,1280,55.7,1.18,70.8,Mixed Shredder Scrap
+SQ-00297,2024-07-26,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,312.01,323.46,303.23,680,54.1,1.16,628.6,Mixed Shredder Scrap
+SQ-00296,2024-07-26,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,446.16,479.85,434.52,1350,67.0,0.95,366.4,Premium Clean Sort
+SQ-00298,2024-07-27,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,566.99,605.12,521.8,1100,48.5,1.11,608.3,Mixed Shredder Scrap
+SQ-00299,2024-07-28,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,139.66,148.46,130.5,320,56.4,1.09,1192.7,Premium Clean Sort
+SQ-00300,2024-07-29,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,33.7,36.26,32.57,45,25.1,1.02,603.7,Premium Clean Sort
+SQ-00301,2024-07-29,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,51.11,54.44,47.2,65,21.4,1.07,710.5,Premium Clean Sort
+SQ-00302,2024-07-30,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,429.39,458.78,420.31,1100,61.0,0.98,149.1,Premium Clean Sort
+SQ-00303,2024-07-31,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,19.04,20.27,17.78,45,57.7,1.19,111.2,Mixed Shredder Scrap
+SQ-00304,2024-07-31,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,401.96,411.71,380.18,1280,68.6,0.77,832.6,Premium Clean Sort
+SQ-00305,2024-08-01,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,323.75,349.42,299.53,680,52.4,1.1,710.1,Baled Standard
+SQ-00306,2024-08-02,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,222.82,230.31,213.63,320,30.4,1.1,650.2,Baled Standard
+SQ-00307,2024-08-02,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,533.87,572.01,502.2,1100,51.5,0.86,345.7,Baled Standard
+SQ-00308,2024-08-03,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,674.56,726.88,652.69,1200,43.8,1.12,1114.5,Baled Standard
+SQ-00309,2024-08-04,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1915.8,1963.62,1866.18,2450,21.8,1.16,939.5,Premium Clean Sort
+SQ-00311,2024-08-05,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,568.12,612.57,549.38,1200,52.7,0.9,463.9,Baled Standard
+SQ-00310,2024-08-05,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,3366.49,3590.3,3231.29,8700,61.3,0.83,305.0,Premium Clean Sort
+SQ-00312,2024-08-06,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,243.55,253.35,237.49,320,23.9,1.16,659.4,Baled Standard
+SQ-00314,2024-08-07,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,7557.57,7936.98,7201.08,8700,13.1,1.22,415.6,Premium Clean Sort
+SQ-00313,2024-08-07,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,6335.71,6745.76,5999.08,8700,27.2,0.97,680.1,Mixed Shredder Scrap
+SQ-00315,2024-08-08,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,37.54,39.71,36.45,45,16.6,1.15,1102.3,Mixed Shredder Scrap
+SQ-00316,2024-08-09,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,490.25,524.07,478.3,1350,63.7,0.78,107.6,Baled Standard
+SQ-00317,2024-08-09,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,374.86,390.55,353.8,680,44.9,0.93,699.3,Mixed Shredder Scrap
+SQ-00318,2024-08-10,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,800.58,832.6,773.31,1350,40.7,1.02,98.9,Mixed Shredder Scrap
+SQ-00319,2024-08-11,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,398.69,430.35,369.23,1150,65.3,0.76,164.7,Premium Clean Sort
+SQ-00320,2024-08-12,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,628.31,655.5,600.7,1200,47.6,1.0,72.0,Baled Standard
+SQ-00321,2024-08-12,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,5315.13,5545.51,5108.93,8700,38.9,0.97,243.4,Premium Clean Sort
+SQ-00322,2024-08-13,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,26.88,27.79,26.05,45,40.3,0.94,853.4,Premium Clean Sort
+SQ-00323,2024-08-14,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,41.78,42.82,38.78,140,70.2,0.75,1086.3,Mixed Shredder Scrap
+SQ-00324,2024-08-14,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,35.68,36.73,33.72,65,45.1,0.78,1106.8,Premium Clean Sort
+SQ-00325,2024-08-15,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,20.61,21.91,19.19,65,68.3,0.86,1161.6,Mixed Shredder Scrap
+SQ-00326,2024-08-16,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,76.63,81.08,73.34,140,45.3,0.88,553.8,Premium Clean Sort
+SQ-00327,2024-08-16,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,240.07,247.63,222.72,680,64.7,0.97,683.4,Baled Standard
+SQ-00328,2024-08-17,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,811.0,858.55,790.57,1150,29.5,1.09,913.6,Premium Clean Sort
+SQ-00330,2024-08-18,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1588.96,1621.03,1495.04,2450,35.1,1.04,1060.0,Baled Standard
+SQ-00329,2024-08-18,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,415.89,448.1,398.14,1350,69.2,0.95,938.8,Premium Clean Sort
+SQ-00331,2024-08-19,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,806.14,859.04,744.76,1350,40.3,1.1,394.9,Mixed Shredder Scrap
+SQ-00332,2024-08-20,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,1110.58,1155.23,1062.74,1200,7.5,1.25,1153.8,Baled Standard
+SQ-00333,2024-08-21,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,37.01,38.58,35.31,65,43.1,0.87,102.6,Baled Standard
+SQ-00334,2024-08-21,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,381.48,400.25,372.49,1200,68.2,0.95,790.7,Baled Standard
+SQ-00335,2024-08-22,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,676.85,723.86,625.09,1100,38.5,1.21,494.9,Baled Standard
+SQ-00336,2024-08-23,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,337.69,362.59,330.86,680,50.3,1.14,357.1,Mixed Shredder Scrap
+SQ-00337,2024-08-23,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,1000.26,1060.01,954.46,1280,21.9,1.23,402.8,Mixed Shredder Scrap
+SQ-00338,2024-08-24,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,34.54,36.04,32.73,65,46.9,0.76,434.3,Premium Clean Sort
+SQ-00339,2024-08-25,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,880.63,898.83,836.24,2450,64.1,0.92,410.1,Premium Clean Sort
+SQ-00340,2024-08-25,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,14.43,15.18,13.43,45,67.9,0.8,771.9,Mixed Shredder Scrap
+SQ-00341,2024-08-26,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,567.43,605.65,532.51,1100,48.4,0.82,130.2,Mixed Shredder Scrap
+SQ-00342,2024-08-27,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,825.36,886.06,800.88,1350,38.9,1.07,459.6,Premium Clean Sort
+SQ-00343,2024-08-28,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,93.72,100.73,89.09,140,33.1,1.02,66.0,Premium Clean Sort
+SQ-00344,2024-08-28,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,569.17,607.69,544.68,1200,52.6,0.97,373.8,Mixed Shredder Scrap
+SQ-00345,2024-08-29,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,58.31,61.07,56.28,65,10.3,1.21,690.0,Mixed Shredder Scrap
+SQ-00346,2024-08-30,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,323.75,333.84,301.17,680,52.4,1.03,732.6,Baled Standard
+SQ-00347,2024-08-30,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,2637.36,2840.95,2464.39,8700,69.7,0.77,974.7,Premium Clean Sort
+SQ-00348,2024-08-31,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,785.18,818.32,746.89,1350,41.8,0.82,344.2,Baled Standard
+SQ-00349,2024-09-01,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,684.26,735.2,634.22,1350,49.3,0.81,1018.1,Premium Clean Sort
+SQ-00350,2024-09-01,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,561.36,578.95,540.04,1150,51.2,0.75,163.8,Mixed Shredder Scrap
+SQ-00351,2024-09-02,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,547.63,588.38,521.05,1150,52.4,0.78,650.6,Baled Standard
+SQ-00352,2024-09-03,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,344.25,353.09,318.91,1150,70.1,0.93,628.6,Premium Clean Sort
+SQ-00353,2024-09-04,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,159.34,163.31,152.22,320,50.2,1.03,704.3,Baled Standard
+SQ-00354,2024-09-04,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,714.0,757.87,673.23,1150,37.9,0.83,101.1,Premium Clean Sort
+SQ-00355,2024-09-05,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,46.56,49.63,44.79,65,28.4,0.99,127.2,Baled Standard
+SQ-00356,2024-09-06,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,808.22,852.6,787.17,1100,26.5,1.0,367.5,Baled Standard
+SQ-00357,2024-09-06,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,1028.09,1057.17,990.4,1350,23.8,1.25,236.9,Premium Clean Sort
+SQ-00358,2024-09-07,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,763.24,803.08,730.81,1280,40.4,1.06,205.6,Premium Clean Sort
+SQ-00360,2024-09-08,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,162.0,174.71,158.34,320,49.4,0.78,742.8,Premium Clean Sort
+SQ-00359,2024-09-08,HDPE,MAT-POLY-HDPE,Polymers,Western Automotive & Chem Belt,517.69,543.18,484.93,1350,61.7,0.89,890.8,Mixed Shredder Scrap
+SQ-00361,2024-09-09,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,302.27,319.69,278.33,1150,73.7,0.81,779.2,Premium Clean Sort
+SQ-00362,2024-09-10,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,7008.36,7240.62,6502.86,8700,19.4,1.1,554.7,Baled Standard
+SQ-00363,2024-09-11,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,641.02,668.18,597.2,1280,49.9,0.8,628.8,Baled Standard
+SQ-00364,2024-09-11,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,43.84,45.76,40.34,65,32.6,0.95,446.1,Mixed Shredder Scrap
+SQ-00365,2024-09-12,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1738.08,1820.77,1640.53,2450,29.1,0.97,160.3,Mixed Shredder Scrap
+SQ-00366,2024-09-13,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,731.79,747.43,680.36,2450,70.1,0.79,153.1,Mixed Shredder Scrap
+SQ-00367,2024-09-13,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,83.0,86.15,80.67,140,40.7,0.79,1039.7,Premium Clean Sort
+SQ-00368,2024-09-14,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,728.84,748.64,704.87,1100,33.7,1.02,335.1,Mixed Shredder Scrap
+SQ-00369,2024-09-15,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,170.06,177.41,158.11,320,46.9,0.78,143.3,Premium Clean Sort
+SQ-00370,2024-09-16,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,460.29,471.04,434.68,1200,61.6,0.76,1164.2,Baled Standard
+SQ-00371,2024-09-16,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,26.58,28.53,25.06,45,40.9,1.13,503.1,Premium Clean Sort
+SQ-00372,2024-09-17,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,787.9,820.77,727.73,1200,34.3,1.15,380.0,Baled Standard
+SQ-00373,2024-09-18,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,5136.41,5372.12,5027.42,8700,41.0,0.97,402.1,Premium Clean Sort
+SQ-00374,2024-09-18,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,462.44,471.93,443.4,1150,59.8,0.96,242.4,Premium Clean Sort
+SQ-00375,2024-09-19,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,833.17,871.52,808.21,1280,34.9,0.94,389.8,Premium Clean Sort
+SQ-00377,2024-09-20,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,577.92,592.99,549.53,1150,49.7,1.09,781.7,Premium Clean Sort
+SQ-00376,2024-09-20,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,3468.04,3566.0,3363.04,8700,60.1,0.96,1132.0,Mixed Shredder Scrap
+SQ-00378,2024-09-21,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,251.17,265.15,241.43,320,21.5,1.22,900.9,Baled Standard
+SQ-00379,2024-09-22,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,854.42,918.03,822.53,1280,33.2,1.11,740.9,Mixed Shredder Scrap
+SQ-00380,2024-09-23,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,16.68,17.35,15.59,45,62.9,0.85,878.2,Baled Standard
+SQ-00381,2024-09-23,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,427.6,445.53,394.87,680,37.1,0.84,321.2,Premium Clean Sort
+SQ-00382,2024-09-24,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,7829.56,8002.47,7527.12,8700,10.0,1.22,140.5,Baled Standard
+SQ-00383,2024-09-25,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,73.52,76.64,70.81,140,47.5,0.95,1043.1,Mixed Shredder Scrap
+SQ-00384,2024-09-25,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,33.52,34.73,31.5,45,25.5,1.03,511.6,Mixed Shredder Scrap
+SQ-00385,2024-09-26,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,678.95,723.98,661.36,1150,41.0,0.88,435.8,Premium Clean Sort
+SQ-00386,2024-09-27,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,47.01,49.54,46.04,65,27.7,0.97,502.0,Mixed Shredder Scrap
+SQ-00387,2024-09-27,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,684.35,731.17,647.3,1100,37.8,0.94,195.4,Premium Clean Sort
+SQ-00388,2024-09-28,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,22.02,23.38,20.27,65,66.1,0.76,1114.1,Mixed Shredder Scrap
+SQ-00389,2024-09-29,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,5485.41,5656.13,5177.93,8700,36.9,1.16,421.6,Baled Standard
+SQ-00390,2024-09-30,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,482.89,505.49,447.53,1100,56.1,0.9,65.6,Baled Standard
+SQ-00391,2024-09-30,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,620.78,655.12,575.54,1280,51.5,1.14,492.5,Baled Standard
+SQ-00392,2024-10-01,HDPE,MAT-POLY-HDPE,Polymers,Western Automotive & Chem Belt,1260.29,1334.7,1203.59,1350,6.6,1.23,961.5,Premium Clean Sort
+SQ-00393,2024-10-02,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,27.51,28.58,25.82,45,38.9,0.9,981.0,Baled Standard
+SQ-00394,2024-10-02,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,595.86,624.15,551.92,1100,45.8,1.08,1089.2,Premium Clean Sort
+SQ-00395,2024-10-03,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,216.5,227.27,206.08,320,32.3,1.12,1107.7,Premium Clean Sort
+SQ-00396,2024-10-04,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,472.77,494.89,460.94,1200,60.6,1.11,373.0,Premium Clean Sort
+SQ-00397,2024-10-04,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1445.3,1498.43,1407.4,2450,41.0,1.23,1072.6,Mixed Shredder Scrap
+SQ-00398,2024-10-05,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,345.52,365.92,331.95,680,49.2,1.17,179.3,Premium Clean Sort
+SQ-00399,2024-10-06,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,123.0,132.35,118.15,140,12.1,1.18,658.4,Baled Standard
+SQ-00400,2024-10-07,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,673.47,704.91,637.9,1150,41.4,0.86,544.5,Mixed Shredder Scrap
+SQ-00401,2024-10-07,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,27.57,28.13,25.83,65,57.6,0.85,792.6,Premium Clean Sort
+SQ-00402,2024-10-08,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,102.01,109.03,99.56,140,27.1,1.16,78.3,Baled Standard
+SQ-00403,2024-10-09,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,42.51,43.48,39.17,65,34.6,1.08,606.4,Mixed Shredder Scrap
+SQ-00404,2024-10-09,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,639.95,659.9,606.54,1280,50.0,0.78,187.9,Premium Clean Sort
+SQ-00405,2024-10-10,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,612.22,649.89,567.78,1100,44.3,1.23,927.5,Mixed Shredder Scrap
+SQ-00406,2024-10-11,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,87.56,90.18,80.74,140,37.5,1.0,277.8,Mixed Shredder Scrap
+SQ-00407,2024-10-11,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,25.6,27.3,23.82,65,60.6,0.83,80.8,Mixed Shredder Scrap
+SQ-00408,2024-10-12,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,785.16,823.69,733.94,1280,38.7,1.07,877.0,Mixed Shredder Scrap
+SQ-00409,2024-10-13,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,52.46,55.66,51.13,65,19.3,1.18,244.3,Mixed Shredder Scrap
+SQ-00410,2024-10-14,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,735.31,780.87,684.87,1150,36.1,0.97,743.9,Premium Clean Sort
+SQ-00411,2024-10-14,HDPE,MAT-POLY-HDPE,Polymers,Western Automotive & Chem Belt,711.15,754.87,689.6,1350,47.3,1.18,949.1,Premium Clean Sort
+SQ-00412,2024-10-15,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,515.75,541.76,504.57,1280,59.7,0.96,506.7,Premium Clean Sort
+SQ-00413,2024-10-16,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,184.68,190.45,176.63,320,42.3,0.77,929.2,Premium Clean Sort
+SQ-00414,2024-10-16,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,955.89,1003.19,888.36,2450,61.0,0.8,457.4,Mixed Shredder Scrap
+SQ-00415,2024-10-17,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1799.0,1895.45,1758.91,2450,26.6,1.03,153.1,Baled Standard
+SQ-00416,2024-10-18,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,100.26,107.82,96.82,140,28.4,1.07,1038.5,Baled Standard
+SQ-00417,2024-10-18,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,269.2,278.83,250.01,680,60.4,0.97,1179.5,Premium Clean Sort
+SQ-00418,2024-10-19,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,1144.58,1202.38,1096.6,1280,10.6,1.21,385.8,Premium Clean Sort
+SQ-00419,2024-10-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,40.13,42.72,37.29,65,38.3,1.09,1189.4,Mixed Shredder Scrap
+SQ-00420,2024-10-21,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,627.56,655.36,591.55,1280,51.0,1.23,1191.8,Baled Standard
+SQ-00421,2024-10-21,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,912.12,951.68,884.74,2450,62.8,0.77,958.9,Baled Standard
+SQ-00422,2024-10-22,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,915.78,963.3,857.44,2450,62.6,1.07,961.9,Baled Standard
+SQ-00424,2024-10-23,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,65.11,69.88,60.18,140,53.5,0.82,250.7,Mixed Shredder Scrap
+SQ-00423,2024-10-23,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,615.76,652.79,574.96,1200,48.7,0.75,1142.2,Premium Clean Sort
+SQ-00425,2024-10-24,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,653.42,682.14,623.53,1350,51.6,0.89,594.6,Baled Standard
+SQ-00426,2024-10-25,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,17.53,18.71,16.17,45,61.0,1.12,339.1,Premium Clean Sort
+SQ-00427,2024-10-25,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,1012.18,1054.79,957.21,1280,20.9,1.08,357.8,Premium Clean Sort
+SQ-00428,2024-10-26,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,788.02,819.38,737.82,1100,28.4,1.09,1123.3,Premium Clean Sort
+SQ-00429,2024-10-27,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,735.96,760.02,691.26,1100,33.1,1.05,621.1,Premium Clean Sort
+SQ-00430,2024-10-28,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,536.57,551.71,501.81,1350,60.3,0.75,1172.9,Mixed Shredder Scrap
+SQ-00431,2024-10-28,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,559.62,587.47,519.42,1350,58.5,1.18,153.3,Baled Standard
+SQ-00432,2024-10-29,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,915.97,975.61,866.32,1200,23.7,1.04,514.1,Mixed Shredder Scrap
+SQ-00433,2024-10-30,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,632.02,666.14,601.3,1100,42.5,0.95,135.3,Baled Standard
+SQ-00434,2024-10-30,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,421.81,450.44,413.0,680,38.0,0.87,201.6,Mixed Shredder Scrap
+SQ-00435,2024-10-31,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,21.1,22.74,20.29,45,53.1,0.76,665.0,Baled Standard
+SQ-00436,2024-11-01,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,72.87,78.0,71.13,140,47.9,0.93,837.7,Mixed Shredder Scrap
+SQ-00437,2024-11-01,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,424.63,435.46,410.28,1150,63.1,0.81,405.1,Premium Clean Sort
+SQ-00438,2024-11-02,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,224.61,237.69,209.09,320,29.8,1.14,216.4,Premium Clean Sort
+SQ-00439,2024-11-03,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,644.92,658.73,606.84,1200,46.3,0.93,363.1,Baled Standard
+SQ-00440,2024-11-04,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,761.07,789.26,700.5,1100,30.8,1.15,51.4,Baled Standard
+SQ-00441,2024-11-04,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,150.99,158.94,145.82,320,52.8,0.9,511.1,Mixed Shredder Scrap
+SQ-00442,2024-11-05,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,478.01,512.95,442.32,680,29.7,1.21,493.5,Baled Standard
+SQ-00443,2024-11-06,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,21.61,23.15,19.92,45,52.0,0.77,330.9,Baled Standard
+SQ-00444,2024-11-06,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,407.68,430.24,384.51,1150,64.5,0.85,699.8,Mixed Shredder Scrap
+SQ-00445,2024-11-07,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,923.34,947.9,884.65,1280,27.9,0.97,461.8,Mixed Shredder Scrap
+SQ-00446,2024-11-08,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,509.93,521.64,480.49,1150,55.7,0.91,876.9,Premium Clean Sort
+SQ-00447,2024-11-08,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,25.56,26.32,24.15,65,60.7,0.83,540.6,Premium Clean Sort
+SQ-00448,2024-11-09,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,884.63,950.95,846.81,1200,26.3,1.06,1016.6,Baled Standard
+SQ-00449,2024-11-10,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,656.35,685.78,620.96,1100,40.3,1.21,1168.2,Baled Standard
+SQ-00450,2024-11-11,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,5073.41,5253.23,4689.76,8700,41.7,0.9,753.8,Baled Standard
+SQ-00451,2024-11-11,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,833.2,887.51,778.66,1100,24.3,1.04,1136.5,Baled Standard
+SQ-00452,2024-11-12,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4448.05,4690.45,4164.17,8700,48.9,0.89,353.4,Mixed Shredder Scrap
+SQ-00453,2024-11-13,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,105.98,109.19,98.93,140,24.3,1.1,427.4,Baled Standard
+SQ-00454,2024-11-13,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,743.07,799.63,727.69,1280,41.9,0.99,990.2,Mixed Shredder Scrap
+SQ-00455,2024-11-14,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,225.02,230.87,209.15,320,29.7,1.22,1197.4,Mixed Shredder Scrap
+SQ-00456,2024-11-15,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,281.84,289.42,267.39,680,58.6,1.1,600.8,Baled Standard
+SQ-00457,2024-11-15,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,134.71,143.14,127.27,320,57.9,0.89,593.5,Mixed Shredder Scrap
+SQ-00458,2024-11-16,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,723.71,748.8,667.68,1280,43.5,0.81,701.7,Baled Standard
+SQ-00459,2024-11-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,26.89,28.41,25.65,45,40.2,0.82,212.7,Mixed Shredder Scrap
+SQ-00460,2024-11-18,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,27.19,28.07,26.42,65,58.2,1.14,1037.2,Baled Standard
+SQ-00461,2024-11-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,191.84,199.48,180.38,320,40.0,0.95,1015.5,Premium Clean Sort
+SQ-00462,2024-11-19,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,291.08,298.28,277.81,320,9.0,1.24,1136.0,Baled Standard
+SQ-00463,2024-11-20,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,495.37,512.99,465.47,1150,56.9,0.9,304.5,Premium Clean Sort
+SQ-00464,2024-11-20,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1845.18,1887.4,1720.23,2450,24.7,1.03,269.1,Baled Standard
+SQ-00465,2024-11-21,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,1047.14,1070.19,978.99,1280,18.2,1.12,576.1,Premium Clean Sort
+SQ-00466,2024-11-22,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4687.61,4786.63,4377.85,8700,46.1,1.08,871.3,Baled Standard
+SQ-00467,2024-11-22,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,225.41,238.82,217.95,320,29.6,1.09,1005.9,Premium Clean Sort
+SQ-00468,2024-11-23,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,265.16,280.82,255.26,320,17.1,1.24,704.4,Baled Standard
+SQ-00469,2024-11-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,36.05,37.1,34.91,45,19.9,1.23,793.6,Baled Standard
+SQ-00471,2024-11-25,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,534.65,570.73,503.64,1350,60.4,1.02,237.9,Mixed Shredder Scrap
+SQ-00470,2024-11-25,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,377.26,390.77,369.57,680,44.5,0.78,289.0,Baled Standard
+SQ-00472,2024-11-26,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,776.69,807.99,735.45,1100,29.4,0.96,889.3,Premium Clean Sort
+SQ-00473,2024-11-27,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1010.73,1040.24,977.97,2450,58.7,1.01,206.7,Premium Clean Sort
+SQ-00474,2024-11-27,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,40.35,41.68,39.25,65,37.9,1.25,75.3,Premium Clean Sort
+SQ-00475,2024-11-28,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4216.53,4486.57,3910.29,8700,51.5,0.97,950.8,Baled Standard
+SQ-00476,2024-11-29,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,664.22,708.43,635.38,1350,50.8,0.96,913.5,Baled Standard
+SQ-00477,2024-11-29,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1367.14,1417.29,1288.14,2450,44.2,0.78,140.0,Premium Clean Sort
+SQ-00478,2024-11-30,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1623.3,1680.93,1540.93,2450,33.7,1.03,83.4,Baled Standard
+SQ-00479,2024-12-01,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,957.33,979.16,911.77,1150,16.8,1.15,128.3,Mixed Shredder Scrap
+SQ-00480,2024-12-02,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,933.35,952.93,884.12,1150,18.8,1.21,1151.3,Mixed Shredder Scrap
+SQ-00481,2024-12-02,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,683.57,699.64,662.28,1280,46.6,1.19,525.6,Baled Standard
+SQ-00482,2024-12-03,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,97.22,103.69,90.03,140,30.6,0.98,788.5,Mixed Shredder Scrap
+SQ-00483,2024-12-04,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,276.04,283.31,266.99,680,59.4,0.88,1126.1,Premium Clean Sort
+SQ-00484,2024-12-04,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,2767.29,2912.57,2635.04,8700,68.2,0.93,227.2,Mixed Shredder Scrap
+SQ-00485,2024-12-05,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,373.31,400.31,344.88,680,45.1,0.92,414.2,Premium Clean Sort
+SQ-00487,2024-12-06,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,905.47,949.95,867.11,1150,21.3,1.22,709.4,Premium Clean Sort
+SQ-00486,2024-12-06,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,672.02,701.36,639.78,1100,38.9,0.92,342.9,Mixed Shredder Scrap
+SQ-00488,2024-12-07,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,367.96,396.94,341.16,1280,71.3,0.79,1160.9,Premium Clean Sort
+SQ-00489,2024-12-08,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1903.71,2004.93,1843.63,2450,22.3,1.24,756.3,Mixed Shredder Scrap
+SQ-00490,2024-12-09,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,480.43,513.8,450.39,1200,60.0,0.77,967.6,Premium Clean Sort
+SQ-00491,2024-12-09,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,340.09,366.72,325.48,1100,69.1,0.8,458.2,Mixed Shredder Scrap
+SQ-00492,2024-12-10,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,50.2,51.53,46.49,65,22.8,1.2,213.4,Baled Standard
+SQ-00493,2024-12-11,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,25.42,26.78,23.66,45,43.5,0.87,464.8,Baled Standard
+SQ-00494,2024-12-11,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,461.44,481.1,433.4,1280,63.9,0.94,729.8,Mixed Shredder Scrap
+SQ-00495,2024-12-12,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,26.55,27.39,25.6,45,41.0,0.85,670.5,Premium Clean Sort
+SQ-00496,2024-12-13,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1652.67,1729.63,1610.18,2450,32.5,0.9,400.4,Mixed Shredder Scrap
+SQ-00497,2024-12-13,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,384.56,399.88,360.05,680,43.4,1.04,975.1,Premium Clean Sort
+SQ-00498,2024-12-14,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,36.06,37.88,33.93,65,44.5,0.94,931.0,Baled Standard
+SQ-00499,2024-12-15,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1584.49,1640.65,1524.47,2450,35.3,0.97,506.9,Mixed Shredder Scrap
+SQ-00501,2024-12-16,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,413.39,425.63,389.22,680,39.2,1.15,70.2,Premium Clean Sort
+SQ-00500,2024-12-16,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,70.38,74.31,66.09,140,49.7,1.22,358.2,Baled Standard
+SQ-00502,2024-12-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,16.84,17.99,15.63,45,62.6,0.79,474.2,Mixed Shredder Scrap
+SQ-00503,2024-12-18,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,440.19,450.88,429.38,1280,65.6,0.89,301.1,Premium Clean Sort
+SQ-00504,2024-12-18,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,571.54,607.01,539.61,1100,48.0,1.13,331.0,Mixed Shredder Scrap
+SQ-00505,2024-12-19,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,833.59,858.88,798.03,1150,27.5,1.07,813.7,Premium Clean Sort
+SQ-00506,2024-12-20,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,543.75,576.26,520.59,1350,59.7,0.79,793.3,Mixed Shredder Scrap
+SQ-00507,2024-12-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,20.04,20.57,19.22,65,69.2,0.85,100.2,Mixed Shredder Scrap
+SQ-00508,2024-12-21,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,191.19,204.83,176.63,320,40.3,0.86,146.3,Premium Clean Sort
+SQ-00509,2024-12-22,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,743.79,762.07,717.72,1200,38.0,0.84,812.2,Premium Clean Sort
+SQ-00510,2024-12-23,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,461.88,483.18,436.49,1150,59.8,0.83,1190.1,Baled Standard
+SQ-00511,2024-12-23,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,513.51,540.14,480.51,1350,62.0,1.04,117.3,Baled Standard
+SQ-00512,2024-12-24,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,6616.69,7016.49,6104.26,8700,23.9,1.17,254.3,Mixed Shredder Scrap
+SQ-00513,2024-12-25,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,353.42,365.67,331.8,680,48.0,1.01,942.3,Baled Standard
+SQ-00514,2024-12-25,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,84.85,88.58,79.64,140,39.4,1.22,186.6,Baled Standard
+SQ-00515,2024-12-26,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,390.09,402.11,373.17,1150,66.1,0.9,1119.7,Premium Clean Sort
+SQ-00517,2024-12-27,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,164.86,170.94,156.47,320,48.5,1.24,1104.6,Mixed Shredder Scrap
+SQ-00516,2024-12-27,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,379.6,394.15,350.69,1280,70.3,0.84,237.6,Baled Standard
+SQ-00518,2024-12-28,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,644.9,691.18,610.59,1150,43.9,0.8,726.3,Mixed Shredder Scrap
+SQ-00519,2024-12-29,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,535.04,548.84,497.4,1100,51.4,1.1,279.0,Mixed Shredder Scrap
+SQ-00520,2024-12-30,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,90.47,94.62,85.46,320,71.7,0.86,841.4,Premium Clean Sort
+SQ-00521,2024-12-30,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,276.81,297.9,267.09,1150,75.9,0.75,437.2,Mixed Shredder Scrap
+SQ-00522,2024-12-31,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,14.5,15.07,13.38,45,67.8,0.8,360.7,Mixed Shredder Scrap
+SQ-00523,2025-01-01,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1032.54,1075.2,992.63,2450,57.9,0.75,1018.8,Mixed Shredder Scrap
+SQ-00524,2025-01-01,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,804.74,850.36,743.24,1280,37.1,1.03,664.1,Baled Standard
+SQ-00525,2025-01-02,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,986.39,1061.37,958.25,1280,22.9,1.13,1020.4,Premium Clean Sort
+SQ-00526,2025-01-03,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,176.92,188.84,172.95,320,44.7,0.94,986.7,Baled Standard
+SQ-00527,2025-01-03,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,377.34,387.47,361.44,1150,67.2,0.92,1100.0,Baled Standard
+SQ-00528,2025-01-04,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,506.85,530.19,475.57,1280,60.4,0.8,50.9,Premium Clean Sort
+SQ-00529,2025-01-05,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,951.15,979.12,926.42,2450,61.2,1.0,750.1,Premium Clean Sort
+SQ-00530,2025-01-06,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,78.1,84.21,73.49,140,44.2,1.0,580.2,Mixed Shredder Scrap
+SQ-00531,2025-01-06,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,809.22,841.2,790.02,1150,29.6,1.01,1132.1,Premium Clean Sort
+SQ-00532,2025-01-07,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,32.93,34.35,31.58,45,26.8,0.99,918.8,Mixed Shredder Scrap
+SQ-00533,2025-01-08,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,36.86,39.0,35.98,65,43.3,0.83,165.5,Mixed Shredder Scrap
+SQ-00534,2025-01-08,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,2947.41,3028.89,2818.91,8700,66.1,0.79,184.3,Mixed Shredder Scrap
+SQ-00535,2025-01-09,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,521.52,545.06,506.5,1150,54.7,1.23,334.0,Mixed Shredder Scrap
+SQ-00536,2025-01-10,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,4123.58,4387.76,3797.81,8700,52.6,1.0,995.2,Premium Clean Sort
+SQ-00537,2025-01-10,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,526.14,566.76,496.65,1150,54.2,0.93,928.3,Mixed Shredder Scrap
+SQ-00538,2025-01-11,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,29.79,30.96,27.77,65,54.2,0.8,633.3,Mixed Shredder Scrap
+SQ-00539,2025-01-12,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,518.6,537.46,490.65,1280,59.5,0.86,60.4,Baled Standard
+SQ-00540,2025-01-13,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,425.35,455.85,391.9,1150,63.0,0.82,771.5,Premium Clean Sort
+SQ-00541,2025-01-13,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,578.98,625.19,534.85,1100,47.4,1.05,710.2,Baled Standard
+SQ-00542,2025-01-14,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,168.05,179.29,159.22,680,75.3,0.75,831.7,Baled Standard
+SQ-00543,2025-01-15,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,161.07,169.81,152.1,320,49.7,1.06,1146.6,Premium Clean Sort
+SQ-00544,2025-01-15,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,865.99,889.16,820.72,1100,21.3,1.17,1014.7,Mixed Shredder Scrap
+SQ-00545,2025-01-16,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,62.65,66.09,60.68,140,55.2,0.95,1196.8,Baled Standard
+SQ-00546,2025-01-17,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,537.07,558.0,519.64,1100,51.2,0.88,812.3,Mixed Shredder Scrap
+SQ-00547,2025-01-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,28.88,29.75,28.02,45,35.8,0.91,238.6,Premium Clean Sort
+SQ-00548,2025-01-18,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,217.83,229.41,212.19,680,68.0,0.95,1015.8,Premium Clean Sort
+SQ-00549,2025-01-19,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,4250.94,4468.61,4107.3,8700,51.1,0.88,689.7,Mixed Shredder Scrap
+SQ-00550,2025-01-20,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,738.85,789.29,694.37,1100,32.8,1.19,816.8,Mixed Shredder Scrap
+SQ-00551,2025-01-20,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,142.55,149.45,138.27,320,55.5,1.05,1194.1,Mixed Shredder Scrap
+SQ-00552,2025-01-21,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,38.59,39.4,37.65,65,40.6,1.18,956.5,Premium Clean Sort
+SQ-00553,2025-01-22,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,332.93,346.48,314.09,1350,75.3,0.77,513.8,Mixed Shredder Scrap
+SQ-00554,2025-01-22,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,445.61,478.88,435.37,1100,59.5,0.85,386.7,Mixed Shredder Scrap
+SQ-00555,2025-01-23,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,4862.89,5088.02,4631.81,8700,44.1,0.85,546.8,Mixed Shredder Scrap
+SQ-00556,2025-01-24,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,723.27,769.02,666.25,1350,46.4,0.99,660.4,Premium Clean Sort
+SQ-00557,2025-01-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,36.56,37.36,35.02,45,18.8,1.15,541.9,Mixed Shredder Scrap
+SQ-00558,2025-01-25,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,364.13,377.87,355.75,1200,69.7,0.89,201.3,Mixed Shredder Scrap
+SQ-00559,2025-01-26,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,592.46,616.5,560.06,1350,56.1,0.89,991.3,Baled Standard
+SQ-00560,2025-01-27,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,445.88,458.59,431.03,1280,65.2,0.77,422.1,Baled Standard
+SQ-00561,2025-01-27,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,762.93,784.46,744.58,1100,30.6,1.19,261.9,Premium Clean Sort
+SQ-00562,2025-01-28,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,649.11,670.48,621.92,1200,45.9,0.92,389.1,Premium Clean Sort
+SQ-00564,2025-01-29,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,446.05,459.54,433.06,1100,59.5,0.97,664.5,Baled Standard
+SQ-00563,2025-01-29,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,4646.86,4848.2,4426.0,8700,46.6,0.99,953.3,Baled Standard
+SQ-00565,2025-01-30,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,570.79,586.9,536.53,1350,57.7,0.79,300.9,Premium Clean Sort
+SQ-00566,2025-01-31,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,944.9,966.99,911.32,1150,17.8,1.2,196.9,Premium Clean Sort
+SQ-00567,2025-01-31,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,682.74,725.77,647.47,1200,43.1,0.78,214.7,Baled Standard
+SQ-00568,2025-02-01,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,301.63,317.36,287.37,680,55.6,1.14,760.1,Mixed Shredder Scrap
+SQ-00569,2025-02-02,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,37.46,38.94,34.87,65,42.4,0.91,401.1,Mixed Shredder Scrap
+SQ-00570,2025-02-03,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,29.26,30.02,27.12,65,55.0,1.18,426.8,Baled Standard
+SQ-00571,2025-02-03,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,306.28,318.58,282.74,1100,72.2,0.78,104.2,Baled Standard
+SQ-00572,2025-02-04,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,384.98,399.78,365.08,1100,65.0,0.97,784.4,Baled Standard
+SQ-00573,2025-02-05,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,686.86,730.76,667.07,1280,46.3,1.19,179.0,Baled Standard
+SQ-00574,2025-02-05,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,514.96,550.16,491.41,1200,57.1,0.9,349.0,Mixed Shredder Scrap
+SQ-00575,2025-02-06,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,716.45,752.73,660.44,2450,70.8,0.87,193.5,Premium Clean Sort
+SQ-00576,2025-02-07,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,18.3,19.42,17.1,45,59.3,1.14,649.3,Mixed Shredder Scrap
+SQ-00577,2025-02-07,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,500.62,524.88,476.64,1280,60.9,0.77,983.9,Mixed Shredder Scrap
+SQ-00578,2025-02-08,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,478.96,504.15,446.28,1200,60.1,0.84,1001.3,Baled Standard
+SQ-00579,2025-02-09,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,458.29,472.45,433.87,1280,64.2,0.78,519.9,Mixed Shredder Scrap
+SQ-00580,2025-02-10,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1978.97,2075.86,1916.33,2450,19.2,1.11,107.5,Mixed Shredder Scrap
+SQ-00581,2025-02-10,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,716.03,759.8,666.82,1100,34.9,0.93,1049.8,Baled Standard
+SQ-00582,2025-02-11,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,749.03,781.04,696.41,1200,37.6,0.97,727.2,Premium Clean Sort
+SQ-00583,2025-02-12,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,4226.25,4345.4,4041.46,8700,51.4,1.16,1072.0,Mixed Shredder Scrap
+SQ-00584,2025-02-12,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,23.51,24.05,22.46,45,47.8,1.2,958.8,Mixed Shredder Scrap
+SQ-00585,2025-02-13,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,508.6,535.68,482.55,1350,62.3,1.02,69.5,Premium Clean Sort
+SQ-00586,2025-02-14,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,73.43,78.0,69.94,140,47.5,0.83,813.1,Baled Standard
+SQ-00587,2025-02-14,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,3091.98,3205.2,3018.62,8700,64.5,0.9,392.2,Mixed Shredder Scrap
+SQ-00588,2025-02-15,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,730.61,764.42,696.76,1100,33.6,1.04,997.5,Baled Standard
+SQ-00589,2025-02-16,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,40.52,43.16,37.59,65,37.7,1.04,903.2,Mixed Shredder Scrap
+SQ-00590,2025-02-17,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,425.35,452.88,403.13,1350,68.5,0.79,750.6,Mixed Shredder Scrap
+SQ-00591,2025-02-17,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,111.89,116.14,106.57,140,20.1,1.16,749.7,Baled Standard
+SQ-00592,2025-02-18,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,759.88,809.3,723.21,1200,36.7,1.21,1114.3,Premium Clean Sort
+SQ-00594,2025-02-19,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,474.88,502.56,442.87,1200,60.4,1.11,443.0,Baled Standard
+SQ-00593,2025-02-19,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,4952.53,5199.07,4815.99,8700,43.1,0.85,1194.2,Mixed Shredder Scrap
+SQ-00595,2025-02-20,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,93.58,96.83,91.63,320,70.8,0.79,1009.4,Premium Clean Sort
+SQ-00596,2025-02-21,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,5890.26,6012.08,5709.22,8700,32.3,0.92,964.2,Mixed Shredder Scrap
+SQ-00597,2025-02-21,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,769.71,823.59,728.7,1150,33.1,1.17,104.0,Baled Standard
+SQ-00598,2025-02-22,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,696.14,727.73,649.13,1280,45.6,0.96,152.8,Mixed Shredder Scrap
+SQ-00599,2025-02-23,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,42.93,43.84,41.36,65,34.0,1.02,63.7,Mixed Shredder Scrap
+SQ-00600,2025-02-24,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,28.75,29.36,27.73,65,55.8,1.09,712.0,Mixed Shredder Scrap
+SQ-00601,2025-02-24,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,479.1,503.99,465.29,1200,60.1,1.23,403.5,Mixed Shredder Scrap
+SQ-00602,2025-02-25,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,26.8,28.02,25.58,65,58.8,0.87,660.8,Mixed Shredder Scrap
+SQ-00603,2025-02-26,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,927.68,948.61,871.71,1200,22.7,1.11,394.2,Mixed Shredder Scrap
+SQ-00604,2025-02-26,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,217.94,226.79,209.62,680,68.0,0.78,620.6,Baled Standard
+SQ-00605,2025-02-27,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,16.65,17.2,15.67,45,63.0,0.97,739.5,Mixed Shredder Scrap
+SQ-00606,2025-02-28,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,878.08,928.24,844.94,2450,64.2,0.87,433.9,Baled Standard
+SQ-00607,2025-02-28,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,17.32,17.97,16.63,45,61.5,1.07,798.3,Baled Standard
+SQ-00608,2025-03-01,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,18.95,19.54,17.83,45,57.9,0.99,166.5,Baled Standard
+SQ-00609,2025-03-02,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1316.21,1345.9,1221.5,2450,46.3,1.09,1097.7,Baled Standard
+SQ-00610,2025-03-03,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,206.7,212.8,197.54,680,69.6,0.76,484.9,Premium Clean Sort
+SQ-00611,2025-03-03,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,42.25,44.42,39.83,65,35.0,0.9,344.9,Mixed Shredder Scrap
+SQ-00612,2025-03-04,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,54.05,55.47,52.97,140,61.4,0.77,1152.7,Baled Standard
+SQ-00613,2025-03-05,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,91.75,98.39,87.9,140,34.5,0.92,521.0,Baled Standard
+SQ-00614,2025-03-05,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,1243.95,1271.63,1194.39,1350,7.9,1.23,51.4,Baled Standard
+SQ-00615,2025-03-06,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,650.19,679.57,614.65,2450,73.5,0.82,1053.2,Baled Standard
+SQ-00616,2025-03-07,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,54.08,55.54,52.2,140,61.4,0.89,730.8,Premium Clean Sort
+SQ-00617,2025-03-07,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,804.7,822.96,764.24,1350,40.4,1.04,849.4,Mixed Shredder Scrap
+SQ-00618,2025-03-08,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,720.85,735.42,670.69,1100,34.5,1.1,667.1,Baled Standard
+SQ-00619,2025-03-09,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,676.23,725.1,652.74,1100,38.5,1.13,178.7,Mixed Shredder Scrap
+SQ-00620,2025-03-10,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1898.39,1997.6,1848.21,2450,22.5,1.13,1022.7,Premium Clean Sort
+SQ-00621,2025-03-10,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,252.58,267.36,238.81,680,62.9,0.85,1153.8,Premium Clean Sort
+SQ-00622,2025-03-11,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,917.27,980.79,886.58,1200,23.6,1.17,283.6,Premium Clean Sort
+SQ-00623,2025-03-12,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,601.84,616.22,571.51,1100,45.3,1.01,590.4,Mixed Shredder Scrap
+SQ-00624,2025-03-12,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,555.23,590.73,517.96,1150,51.7,1.01,925.1,Baled Standard
+SQ-00625,2025-03-13,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,739.73,786.37,707.41,1350,45.2,0.8,1100.1,Baled Standard
+SQ-00626,2025-03-14,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1430.2,1494.77,1317.77,2450,41.6,1.07,196.9,Premium Clean Sort
+SQ-00627,2025-03-14,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,23.54,24.07,22.03,65,63.8,0.83,1024.5,Premium Clean Sort
+SQ-00628,2025-03-15,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,784.46,816.91,743.44,1200,34.6,1.11,358.8,Baled Standard
+SQ-00629,2025-03-16,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,433.83,455.38,414.52,1200,63.8,1.1,362.9,Mixed Shredder Scrap
+SQ-00630,2025-03-17,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,898.65,958.72,872.06,2450,63.3,0.94,136.6,Mixed Shredder Scrap
+SQ-00631,2025-03-17,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,388.26,418.27,378.71,680,42.9,0.9,913.3,Mixed Shredder Scrap
+SQ-00632,2025-03-18,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,253.15,266.69,235.19,680,62.8,1.12,1180.4,Mixed Shredder Scrap
+SQ-00633,2025-03-19,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,15.5,15.88,14.72,45,65.6,0.84,962.5,Premium Clean Sort
+SQ-00634,2025-03-19,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,3319.93,3524.55,3188.48,8700,61.8,1.17,532.1,Premium Clean Sort
+SQ-00635,2025-03-20,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,170.85,176.24,161.1,320,46.6,0.78,164.1,Baled Standard
+SQ-00636,2025-03-21,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,637.02,670.64,603.21,2450,74.0,0.76,245.3,Premium Clean Sort
+SQ-00637,2025-03-21,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,414.82,442.84,391.36,1350,69.3,0.92,879.7,Premium Clean Sort
+SQ-00638,2025-03-22,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,500.11,526.43,461.04,1100,54.5,0.95,584.6,Mixed Shredder Scrap
+SQ-00639,2025-03-23,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,17.33,17.93,16.29,65,73.3,0.8,1160.6,Premium Clean Sort
+SQ-00641,2025-03-24,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,450.46,469.76,415.54,1200,62.5,1.02,593.5,Premium Clean Sort
+SQ-00640,2025-03-24,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,276.63,285.31,267.42,680,59.3,0.98,569.2,Premium Clean Sort
+SQ-00642,2025-03-25,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,56.42,57.95,54.63,140,59.7,0.82,413.6,Mixed Shredder Scrap
+SQ-00643,2025-03-26,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,6474.56,6992.06,5999.7,8700,25.6,1.15,679.2,Premium Clean Sort
+SQ-00644,2025-03-26,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,457.86,475.43,432.41,680,32.7,0.98,998.8,Baled Standard
+SQ-00645,2025-03-27,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,7398.01,7604.45,6966.21,8700,15.0,1.22,795.1,Premium Clean Sort
+SQ-00646,2025-03-28,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,518.06,546.69,500.09,1280,59.5,0.86,1147.5,Mixed Shredder Scrap
+SQ-00647,2025-03-28,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,335.18,356.8,317.34,1150,70.9,0.89,1065.8,Baled Standard
+SQ-00648,2025-03-29,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,395.6,413.5,378.8,1100,64.0,1.09,158.5,Premium Clean Sort
+SQ-00649,2025-03-30,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,367.17,387.79,344.41,680,46.0,1.08,77.7,Mixed Shredder Scrap
+SQ-00650,2025-03-30,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,516.91,548.71,493.68,1280,59.6,0.92,178.7,Premium Clean Sort
+SQ-00651,2025-03-31,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,487.94,500.93,476.87,1280,61.9,1.04,718.7,Premium Clean Sort
+SQ-00652,2025-04-01,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,880.47,919.45,850.05,1280,31.2,1.02,892.4,Mixed Shredder Scrap
+SQ-00653,2025-04-02,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,20.03,21.38,19.52,45,55.5,1.03,825.6,Premium Clean Sort
+SQ-00654,2025-04-02,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,1604.71,1724.21,1524.49,2450,34.5,1.25,408.8,Baled Standard
+SQ-00655,2025-04-03,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,640.01,684.33,610.22,1350,52.6,0.87,1173.2,Premium Clean Sort
+SQ-00656,2025-04-04,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,330.97,354.4,307.09,1100,69.9,0.9,395.9,Premium Clean Sort
+SQ-00657,2025-04-04,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,28.54,30.02,27.67,45,36.6,1.11,502.0,Mixed Shredder Scrap
+SQ-00658,2025-04-05,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,44.78,46.55,41.82,140,68.0,0.85,359.4,Baled Standard
+SQ-00659,2025-04-06,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,5538.63,5816.95,5134.51,8700,36.3,1.23,1160.3,Baled Standard
+SQ-00660,2025-04-06,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,24.07,25.58,22.16,65,63.0,0.84,1197.6,Premium Clean Sort
+SQ-00661,2025-04-07,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,802.01,853.78,779.53,1150,30.3,1.09,1088.1,Premium Clean Sort
+SQ-00662,2025-04-08,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1203.56,1229.12,1146.89,2450,50.9,0.75,336.0,Baled Standard
+SQ-00663,2025-04-09,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,692.97,716.78,642.16,1150,39.7,0.95,53.9,Mixed Shredder Scrap
+SQ-00664,2025-04-09,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,745.48,764.41,697.12,1100,32.2,1.03,968.1,Premium Clean Sort
+SQ-00665,2025-04-10,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,960.74,1002.12,927.29,1100,12.7,1.18,225.1,Premium Clean Sort
+SQ-00666,2025-04-11,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,676.33,708.39,655.97,1280,47.2,0.85,661.7,Mixed Shredder Scrap
+SQ-00667,2025-04-11,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,666.74,681.86,613.76,1150,42.0,1.11,437.4,Mixed Shredder Scrap
+SQ-00668,2025-04-12,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,1040.52,1095.52,987.25,1200,13.3,1.18,496.8,Premium Clean Sort
+SQ-00670,2025-04-13,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,13.4,14.34,13.09,45,70.2,0.8,1119.0,Mixed Shredder Scrap
+SQ-00669,2025-04-13,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,467.99,500.97,447.1,1350,65.3,1.05,836.9,Premium Clean Sort
+SQ-00671,2025-04-14,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,596.25,628.04,561.76,1200,50.3,1.08,429.2,Premium Clean Sort
+SQ-00672,2025-04-15,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,736.22,793.92,685.68,1100,33.1,0.9,975.7,Mixed Shredder Scrap
+SQ-00673,2025-04-16,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,401.74,428.16,376.3,1350,70.2,0.85,84.5,Baled Standard
+SQ-00674,2025-04-16,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,34.73,35.95,33.16,45,22.8,1.05,364.3,Baled Standard
+SQ-00675,2025-04-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,25.69,26.35,24.48,45,42.9,1.11,1063.4,Mixed Shredder Scrap
+SQ-00676,2025-04-18,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,1004.53,1057.11,929.69,1350,25.6,1.1,225.0,Premium Clean Sort
+SQ-00677,2025-04-18,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,56.75,61.03,53.19,140,59.5,0.97,221.7,Baled Standard
+SQ-00678,2025-04-19,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,394.28,423.15,374.49,1280,69.2,0.92,423.5,Premium Clean Sort
+SQ-00679,2025-04-20,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,345.62,365.75,321.97,680,49.2,1.21,233.7,Premium Clean Sort
+SQ-00680,2025-04-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,37.45,38.86,34.81,65,42.4,0.76,1191.4,Mixed Shredder Scrap
+SQ-00681,2025-04-21,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,662.68,697.76,636.97,1280,48.2,0.92,772.6,Mixed Shredder Scrap
+SQ-00682,2025-04-22,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,23.32,24.72,22.7,65,64.1,0.76,1065.9,Premium Clean Sort
+SQ-00684,2025-04-23,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1320.18,1348.93,1271.87,2450,46.1,0.98,1093.5,Premium Clean Sort
+SQ-00683,2025-04-23,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,341.94,354.21,322.96,680,49.7,0.86,148.0,Mixed Shredder Scrap
+SQ-00685,2025-04-24,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,911.73,964.27,842.55,1280,28.8,1.25,193.9,Mixed Shredder Scrap
+SQ-00687,2025-04-25,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,938.13,974.46,903.91,1150,18.4,1.13,803.4,Premium Clean Sort
+SQ-00686,2025-04-25,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,7112.01,7259.17,6856.87,8700,18.3,1.11,914.1,Premium Clean Sort
+SQ-00688,2025-04-26,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,294.94,312.06,278.12,680,56.6,0.86,173.1,Premium Clean Sort
+SQ-00689,2025-04-27,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,25.64,27.26,24.82,65,60.6,0.93,1158.6,Baled Standard
+SQ-00690,2025-04-27,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,414.07,431.04,404.82,680,39.1,0.88,614.8,Baled Standard
+SQ-00691,2025-04-28,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,153.98,164.05,148.59,320,51.9,1.22,1000.0,Mixed Shredder Scrap
+SQ-00692,2025-04-29,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,783.23,822.83,760.39,1280,38.8,1.24,980.6,Baled Standard
+SQ-00693,2025-04-30,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,940.06,1007.14,880.43,1150,18.3,1.23,1149.9,Mixed Shredder Scrap
+SQ-00694,2025-04-30,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,457.96,482.12,435.35,680,32.7,0.95,958.6,Baled Standard
+SQ-00695,2025-05-01,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,282.31,290.66,260.74,680,58.5,0.79,465.8,Premium Clean Sort
+SQ-00696,2025-05-02,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,26.96,28.32,25.61,45,40.1,0.8,1192.4,Premium Clean Sort
+SQ-00697,2025-05-02,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,639.7,683.65,600.33,1280,50.0,1.18,885.0,Mixed Shredder Scrap
+SQ-00698,2025-05-03,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,30.79,31.68,28.95,45,31.6,1.22,547.7,Baled Standard
+SQ-00699,2025-05-04,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,659.67,686.99,629.65,1100,40.0,0.93,69.8,Baled Standard
+SQ-00700,2025-05-04,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,100.46,106.34,92.95,140,28.2,1.15,166.2,Mixed Shredder Scrap
+SQ-00701,2025-05-05,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,502.04,528.66,477.88,1100,54.4,0.85,336.4,Mixed Shredder Scrap
+SQ-00702,2025-05-06,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,16.36,17.35,15.83,45,63.6,0.86,1055.6,Mixed Shredder Scrap
+SQ-00703,2025-05-07,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,825.54,855.78,799.19,1280,35.5,1.01,76.7,Baled Standard
+SQ-00704,2025-05-07,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,22.28,23.19,20.63,45,50.5,1.14,1191.9,Premium Clean Sort
+SQ-00705,2025-05-08,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,558.12,579.7,535.46,1200,53.5,1.19,144.6,Mixed Shredder Scrap
+SQ-00706,2025-05-09,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,417.08,443.14,384.99,1280,67.4,0.76,905.6,Mixed Shredder Scrap
+SQ-00707,2025-05-09,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,17.67,18.55,16.36,45,60.7,1.22,788.1,Mixed Shredder Scrap
+SQ-00708,2025-05-10,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,12.05,12.41,11.81,45,73.2,0.78,170.8,Baled Standard
+SQ-00709,2025-05-11,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,232.13,249.48,214.25,320,27.5,1.06,978.7,Premium Clean Sort
+SQ-00710,2025-05-11,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,673.55,706.21,624.39,1350,50.1,1.21,912.7,Baled Standard
+SQ-00711,2025-05-12,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,484.93,516.8,462.28,1150,57.8,1.16,947.8,Premium Clean Sort
+SQ-00712,2025-05-13,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,108.85,112.04,106.59,140,22.3,1.19,836.3,Mixed Shredder Scrap
+SQ-00713,2025-05-14,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,757.43,799.02,709.78,1350,43.9,0.88,586.7,Mixed Shredder Scrap
+SQ-00714,2025-05-14,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,55.19,58.38,51.03,65,15.1,1.21,441.8,Baled Standard
+SQ-00715,2025-05-15,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,101.83,106.75,94.7,320,68.2,0.81,827.4,Baled Standard
+SQ-00716,2025-05-16,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,205.18,218.88,196.14,320,35.9,0.99,872.3,Baled Standard
+SQ-00717,2025-05-16,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,706.58,721.88,679.32,1200,41.1,0.8,946.1,Baled Standard
+SQ-00718,2025-05-17,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,410.29,433.16,396.13,1280,67.9,0.85,1186.0,Baled Standard
+SQ-00719,2025-05-18,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,295.11,304.52,277.5,680,56.6,0.81,96.4,Baled Standard
+SQ-00720,2025-05-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,268.74,274.23,260.11,320,16.0,1.2,67.2,Mixed Shredder Scrap
+SQ-00721,2025-05-19,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,North Industrial Corridor,736.22,771.51,720.18,1150,36.0,1.14,66.9,Mixed Shredder Scrap
+SQ-00722,2025-05-20,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4810.89,5137.57,4464.97,8700,44.7,0.9,1158.6,Premium Clean Sort
+SQ-00723,2025-05-21,PET,MAT-POLY-PET,Polymers,Eastern Steel & Metallurgical Arc,454.52,490.7,434.59,1200,62.1,0.77,684.2,Baled Standard
+SQ-00724,2025-05-21,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,4266.03,4450.9,4038.01,8700,51.0,0.99,460.0,Baled Standard
+SQ-00725,2025-05-22,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,596.83,639.19,581.83,1100,45.7,0.87,851.5,Premium Clean Sort
+SQ-00726,2025-05-23,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,620.41,664.04,604.08,1200,48.3,1.12,496.7,Premium Clean Sort
+SQ-00727,2025-05-23,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,425.85,443.67,416.8,680,37.4,0.86,651.1,Baled Standard
+SQ-00728,2025-05-24,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,488.88,520.6,453.07,1280,61.8,0.86,1045.6,Mixed Shredder Scrap
+SQ-00729,2025-05-25,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,675.1,708.99,630.02,1280,47.3,1.18,396.6,Premium Clean Sort
+SQ-00730,2025-05-25,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,670.55,686.96,617.53,1150,41.7,1.15,103.9,Premium Clean Sort
+SQ-00731,2025-05-26,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Gujarat Coastal Chemical Complex,44.06,46.84,42.55,65,32.2,0.94,682.6,Baled Standard
+SQ-00732,2025-05-27,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,571.82,591.66,548.98,1150,50.3,1.11,1041.9,Premium Clean Sort
+SQ-00734,2025-05-28,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4753.09,4992.33,4603.38,8700,45.4,0.83,1033.9,Premium Clean Sort
+SQ-00733,2025-05-28,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,3911.37,4066.07,3790.94,8700,55.0,0.8,1098.9,Baled Standard
+SQ-00735,2025-05-29,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,35.34,36.73,34.13,65,45.6,1.03,207.3,Premium Clean Sort
+SQ-00736,2025-05-30,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,445.14,456.67,415.78,680,34.5,0.91,929.8,Baled Standard
+SQ-00737,2025-05-30,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,108.12,111.29,105.01,320,66.2,0.93,102.5,Mixed Shredder Scrap
+SQ-00738,2025-05-31,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,494.96,516.24,459.92,1100,55.0,0.86,550.4,Mixed Shredder Scrap
+SQ-00739,2025-06-01,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,41.16,43.13,38.22,65,36.7,0.96,124.4,Premium Clean Sort
+SQ-00740,2025-06-02,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,550.41,577.93,510.42,1350,59.2,0.78,976.3,Mixed Shredder Scrap
+SQ-00741,2025-06-02,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,403.0,416.62,386.83,680,40.7,1.07,299.0,Baled Standard
+SQ-00742,2025-06-03,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,25.44,25.97,23.69,65,60.9,0.86,391.0,Premium Clean Sort
+SQ-00743,2025-06-04,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,4286.52,4490.31,3990.17,8700,50.7,0.91,236.3,Premium Clean Sort
+SQ-00744,2025-06-04,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,31.89,33.84,30.11,65,50.9,1.13,1077.5,Premium Clean Sort
+SQ-00745,2025-06-05,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,157.57,161.15,148.9,320,50.8,0.9,206.5,Baled Standard
+SQ-00746,2025-06-06,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,108.75,111.86,106.22,140,22.3,1.09,287.5,Baled Standard
+SQ-00747,2025-06-06,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1927.79,2012.72,1821.87,2450,21.3,1.23,461.9,Premium Clean Sort
+SQ-00748,2025-06-07,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1694.38,1779.5,1607.14,2450,30.8,0.97,517.4,Mixed Shredder Scrap
+SQ-00749,2025-06-08,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,337.3,362.64,320.91,1150,70.7,0.88,730.0,Premium Clean Sort
+SQ-00751,2025-06-09,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,90.24,96.22,85.59,140,35.5,1.17,530.8,Premium Clean Sort
+SQ-00750,2025-06-09,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,406.64,423.81,379.85,1280,68.2,0.92,448.9,Premium Clean Sort
+SQ-00752,2025-06-10,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,36.71,39.54,35.48,65,43.5,0.97,270.6,Mixed Shredder Scrap
+SQ-00753,2025-06-11,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,520.14,553.54,494.14,1150,54.8,0.98,624.8,Baled Standard
+SQ-00754,2025-06-11,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,27.24,27.91,26.21,65,58.1,0.97,327.4,Mixed Shredder Scrap
+SQ-00755,2025-06-12,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,2811.77,2903.44,2654.72,8700,67.7,0.84,573.8,Premium Clean Sort
+SQ-00756,2025-06-13,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,372.28,400.8,345.79,1280,70.9,0.84,172.4,Premium Clean Sort
+SQ-00757,2025-06-13,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,503.26,528.12,481.32,680,26.0,1.08,172.6,Premium Clean Sort
+SQ-00758,2025-06-14,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,742.84,797.05,699.99,1350,45.0,0.83,358.4,Mixed Shredder Scrap
+SQ-00759,2025-06-15,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,22.47,23.42,21.94,45,50.1,0.87,1148.7,Premium Clean Sort
+SQ-00760,2025-06-16,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1626.23,1677.02,1583.8,2450,33.6,1.15,525.2,Mixed Shredder Scrap
+SQ-00761,2025-06-16,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,130.45,140.03,121.46,320,59.2,1.25,358.9,Premium Clean Sort
+SQ-00762,2025-06-17,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,518.97,531.57,491.92,1350,61.6,0.76,1109.8,Premium Clean Sort
+SQ-00763,2025-06-18,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,31.71,33.83,30.86,45,29.5,0.97,62.4,Premium Clean Sort
+SQ-00764,2025-06-18,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,4264.35,4455.38,4040.6,8700,51.0,0.85,1104.3,Baled Standard
+SQ-00765,2025-06-19,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,372.89,398.43,346.64,1100,66.1,0.81,949.9,Baled Standard
+SQ-00766,2025-06-20,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,1328.49,1372.78,1267.07,2450,45.8,0.75,507.4,Baled Standard
+SQ-00767,2025-06-20,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,3590.22,3794.67,3435.0,8700,58.7,1.19,423.8,Mixed Shredder Scrap
+SQ-00768,2025-06-21,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,480.89,494.18,462.64,1100,56.3,1.05,257.2,Premium Clean Sort
+SQ-00769,2025-06-22,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,739.98,771.99,696.24,1280,42.2,0.81,393.2,Mixed Shredder Scrap
+SQ-00770,2025-06-23,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,18.23,19.38,17.27,45,59.5,1.17,430.8,Premium Clean Sort
+SQ-00771,2025-06-23,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,490.08,508.81,479.61,680,27.9,1.03,612.6,Mixed Shredder Scrap
+SQ-00772,2025-06-24,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,643.96,674.33,592.47,1150,44.0,0.94,550.1,Premium Clean Sort
+SQ-00773,2025-06-25,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,36.51,38.89,35.44,45,18.9,1.25,245.1,Mixed Shredder Scrap
+SQ-00774,2025-06-25,HDPE,MAT-POLY-HDPE,Polymers,Western Automotive & Chem Belt,1000.75,1054.69,971.27,1350,25.9,1.21,734.3,Premium Clean Sort
+SQ-00775,2025-06-26,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,1013.03,1080.5,989.4,1280,20.9,1.2,762.7,Baled Standard
+SQ-00776,2025-06-27,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,5880.1,6204.02,5470.85,8700,32.4,1.21,450.8,Premium Clean Sort
+SQ-00777,2025-06-27,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,754.78,777.47,710.59,2450,69.2,0.75,227.1,Baled Standard
+SQ-00778,2025-06-28,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,86.86,93.67,80.5,140,38.0,0.92,310.2,Baled Standard
+SQ-00779,2025-06-29,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4486.32,4817.62,4188.26,8700,48.4,1.11,718.0,Mixed Shredder Scrap
+SQ-00781,2025-06-30,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,5735.19,5906.06,5423.23,8700,34.1,0.95,983.6,Premium Clean Sort
+SQ-00780,2025-06-30,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,162.46,171.79,156.82,320,49.2,1.14,271.7,Premium Clean Sort
+SQ-00782,2025-07-01,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,41.37,44.68,38.63,65,36.4,1.12,1006.4,Baled Standard
+SQ-00783,2025-07-02,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,3725.06,3812.42,3601.4,8700,57.2,1.19,501.7,Mixed Shredder Scrap
+SQ-00784,2025-07-02,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,798.96,820.59,746.68,1100,27.4,1.23,511.7,Premium Clean Sort
+SQ-00785,2025-07-03,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,369.38,382.93,341.28,680,45.7,1.04,491.5,Mixed Shredder Scrap
+SQ-00786,2025-07-04,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,5394.55,5794.29,5073.65,8700,38.0,1.03,723.9,Premium Clean Sort
+SQ-00787,2025-07-04,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,25.56,26.22,24.09,45,43.2,1.1,510.9,Baled Standard
+SQ-00788,2025-07-05,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,3815.0,4086.56,3653.91,8700,56.1,0.83,339.7,Premium Clean Sort
+SQ-00789,2025-07-06,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,965.44,1009.41,914.19,1280,24.6,1.2,80.4,Mixed Shredder Scrap
+SQ-00790,2025-07-07,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,480.08,505.04,449.41,1100,56.4,1.12,361.1,Premium Clean Sort
+SQ-00791,2025-07-07,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,629.26,667.94,611.39,1280,50.8,0.78,61.4,Premium Clean Sort
+SQ-00792,2025-07-08,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,4089.67,4196.09,3919.5,8700,53.0,1.14,323.4,Premium Clean Sort
+SQ-00793,2025-07-09,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Southern Tech & Manufacturing Hub,220.05,232.26,210.87,320,31.2,0.99,586.1,Premium Clean Sort
+SQ-00794,2025-07-09,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,35.73,36.73,34.95,65,45.0,0.88,677.0,Mixed Shredder Scrap
+SQ-00795,2025-07-10,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,5656.09,6006.91,5386.76,8700,35.0,1.09,729.3,Mixed Shredder Scrap
+SQ-00797,2025-07-11,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,2166.57,2308.38,2069.8,2450,11.6,1.19,544.5,Premium Clean Sort
+SQ-00796,2025-07-11,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,623.92,654.84,590.16,1350,53.8,1.02,489.5,Mixed Shredder Scrap
+SQ-00798,2025-07-12,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,55.83,57.5,52.93,65,14.1,1.22,815.3,Baled Standard
+SQ-00799,2025-07-13,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,3033.49,3210.02,2933.8,8700,65.1,1.01,895.5,Mixed Shredder Scrap
+SQ-00800,2025-07-14,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1711.82,1845.96,1607.81,2450,30.1,1.02,867.2,Baled Standard
+SQ-00801,2025-07-14,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,535.44,569.91,501.15,1280,58.2,0.84,194.1,Mixed Shredder Scrap
+SQ-00802,2025-07-15,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,742.59,795.86,711.59,1280,42.0,1.21,897.7,Premium Clean Sort
+SQ-00803,2025-07-16,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,557.88,574.82,542.36,1100,49.3,1.03,918.2,Mixed Shredder Scrap
+SQ-00804,2025-07-16,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,699.45,752.63,660.52,1280,45.4,1.15,564.3,Mixed Shredder Scrap
+SQ-00805,2025-07-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,20.5,21.99,19.65,45,54.4,1.13,1028.7,Premium Clean Sort
+SQ-00806,2025-07-18,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,487.69,505.86,465.45,1280,61.9,0.89,63.2,Premium Clean Sort
+SQ-00807,2025-07-18,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,664.18,684.25,638.69,1100,39.6,0.96,204.5,Baled Standard
+SQ-00808,2025-07-19,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,687.71,715.6,667.32,1350,49.1,1.17,465.5,Premium Clean Sort
+SQ-00809,2025-07-20,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,523.22,554.0,481.95,1280,59.1,1.17,756.7,Premium Clean Sort
+SQ-00810,2025-07-21,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,782.8,809.99,756.01,1150,31.9,1.04,762.1,Premium Clean Sort
+SQ-00811,2025-07-21,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,565.82,580.08,540.65,1280,55.8,0.98,1030.0,Mixed Shredder Scrap
+SQ-00812,2025-07-22,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,517.86,544.65,490.77,1350,61.6,0.76,92.9,Baled Standard
+SQ-00813,2025-07-23,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,5222.47,5561.42,5065.05,8700,40.0,1.21,595.1,Baled Standard
+SQ-00814,2025-07-23,PP,MAT-POLY-PP,Polymers,North Industrial Corridor,541.6,569.52,528.8,1280,57.7,0.86,66.9,Baled Standard
+SQ-00815,2025-07-24,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1090.68,1140.22,1032.53,2450,55.5,0.85,807.9,Premium Clean Sort
+SQ-00816,2025-07-25,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,64.06,68.75,61.96,140,54.2,1.24,64.3,Mixed Shredder Scrap
+SQ-00817,2025-07-25,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,3094.21,3236.9,2872.15,8700,64.4,0.8,872.7,Baled Standard
+SQ-00818,2025-07-26,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,33.28,34.18,32.11,65,48.8,1.16,255.5,Baled Standard
+SQ-00819,2025-07-27,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,100.92,105.82,95.39,140,27.9,1.01,535.3,Mixed Shredder Scrap
+SQ-00820,2025-07-28,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,1717.44,1770.34,1680.48,2450,29.9,1.05,1062.0,Premium Clean Sort
+SQ-00821,2025-07-28,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,290.43,305.15,274.89,680,57.3,0.92,1011.3,Baled Standard
+SQ-00822,2025-07-29,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,545.92,566.66,508.23,1100,50.4,0.84,380.1,Premium Clean Sort
+SQ-00823,2025-07-30,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,353.0,361.71,335.27,680,48.1,1.14,359.0,Baled Standard
+SQ-00824,2025-07-30,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,43.57,45.46,40.75,65,33.0,1.0,925.0,Premium Clean Sort
+SQ-00825,2025-07-31,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,550.58,579.3,531.16,1280,57.0,0.9,1018.4,Premium Clean Sort
+SQ-00826,2025-08-01,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,19.62,20.82,18.25,45,56.4,0.77,549.0,Mixed Shredder Scrap
+SQ-00827,2025-08-01,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,2299.76,2477.85,2197.97,8700,73.6,0.76,626.0,Baled Standard
+SQ-00828,2025-08-02,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,98.37,105.91,91.53,140,29.7,0.99,885.0,Premium Clean Sort
+SQ-00829,2025-08-03,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,45.27,48.44,41.74,65,30.4,1.05,598.5,Premium Clean Sort
+SQ-00830,2025-08-04,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4124.33,4327.76,3954.62,8700,52.6,0.77,897.6,Baled Standard
+SQ-00831,2025-08-04,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1568.43,1648.97,1468.91,2450,36.0,1.23,108.9,Mixed Shredder Scrap
+SQ-00832,2025-08-05,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,18.11,19.39,17.71,45,59.8,1.13,1060.2,Baled Standard
+SQ-00833,2025-08-06,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,25.59,27.45,24.7,45,43.1,0.82,686.5,Premium Clean Sort
+SQ-00834,2025-08-06,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,47.18,48.37,44.46,65,27.4,1.19,908.5,Mixed Shredder Scrap
+SQ-00835,2025-08-07,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,811.31,850.68,780.27,1350,39.9,0.82,1019.6,Premium Clean Sort
+SQ-00836,2025-08-08,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,112.25,117.56,108.94,320,64.9,0.77,492.8,Baled Standard
+SQ-00837,2025-08-08,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1328.52,1389.24,1249.14,2450,45.8,1.13,312.1,Premium Clean Sort
+SQ-00838,2025-08-09,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,285.59,300.03,266.36,680,58.0,0.96,605.5,Baled Standard
+SQ-00839,2025-08-10,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,67.05,70.29,64.87,140,52.1,1.16,680.2,Premium Clean Sort
+SQ-00840,2025-08-11,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,790.55,848.47,749.85,1280,38.2,0.96,788.7,Premium Clean Sort
+SQ-00841,2025-08-11,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,363.41,381.76,345.39,1100,67.0,1.01,300.7,Baled Standard
+SQ-00842,2025-08-12,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,94.68,98.77,91.37,140,32.4,1.16,526.9,Baled Standard
+SQ-00844,2025-08-13,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,794.14,857.4,745.98,1350,41.2,0.91,1020.4,Mixed Shredder Scrap
+SQ-00843,2025-08-13,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,104.38,110.81,101.47,140,25.4,1.1,919.3,Baled Standard
+SQ-00845,2025-08-14,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,4075.23,4185.57,3860.57,8700,53.2,0.82,795.1,Mixed Shredder Scrap
+SQ-00846,2025-08-15,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,33.39,35.15,31.52,45,25.8,1.13,559.2,Baled Standard
+SQ-00847,2025-08-15,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,21.62,23.04,20.41,45,52.0,1.17,714.6,Mixed Shredder Scrap
+SQ-00848,2025-08-16,HDPE,MAT-POLY-HDPE,Polymers,Central Mineral & Power Belt,870.95,918.69,810.54,1350,35.5,1.22,1015.2,Premium Clean Sort
+SQ-00849,2025-08-17,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,123.08,132.41,116.86,140,12.1,1.16,227.0,Mixed Shredder Scrap
+SQ-00850,2025-08-18,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,54.71,58.34,51.1,65,15.8,1.13,576.2,Premium Clean Sort
+SQ-00851,2025-08-18,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,189.47,200.2,176.26,320,40.8,1.17,385.7,Premium Clean Sort
+SQ-00852,2025-08-19,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1635.86,1736.0,1570.25,2450,33.2,1.05,825.8,Premium Clean Sort
+SQ-00853,2025-08-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,36.52,38.57,33.64,65,43.8,1.24,462.6,Mixed Shredder Scrap
+SQ-00854,2025-08-20,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,800.77,864.54,765.48,1100,27.2,0.97,759.5,Mixed Shredder Scrap
+SQ-00855,2025-08-21,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,255.19,275.55,242.9,680,62.5,0.93,316.8,Mixed Shredder Scrap
+SQ-00856,2025-08-22,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Western Automotive & Chem Belt,821.38,849.9,758.35,1150,28.6,1.08,950.2,Mixed Shredder Scrap
+SQ-00857,2025-08-22,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,75.4,80.19,69.87,140,46.1,0.79,627.3,Premium Clean Sort
+SQ-00858,2025-08-23,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,33.15,34.35,30.94,45,26.3,1.23,445.3,Mixed Shredder Scrap
+SQ-00859,2025-08-24,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Eastern Steel & Metallurgical Arc,207.98,223.41,191.99,320,35.0,1.13,798.1,Baled Standard
+SQ-00860,2025-08-25,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,861.59,925.41,826.47,1100,21.7,1.08,427.9,Premium Clean Sort
+SQ-00861,2025-08-25,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,364.01,372.48,347.97,680,46.5,0.81,524.1,Baled Standard
+SQ-00862,2025-08-26,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,536.75,548.49,514.07,1350,60.2,0.77,645.2,Premium Clean Sort
+SQ-00863,2025-08-27,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Central Mineral & Power Belt,220.17,226.76,215.05,680,67.6,0.83,249.9,Baled Standard
+SQ-00864,2025-08-27,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,5468.09,5887.99,5247.35,8700,37.1,0.91,576.3,Mixed Shredder Scrap
+SQ-00865,2025-08-28,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,240.22,258.74,223.65,320,24.9,1.23,587.0,Baled Standard
+SQ-00866,2025-08-29,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,432.21,451.82,412.99,1200,64.0,1.02,877.1,Baled Standard
+SQ-00867,2025-08-29,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,469.8,490.24,432.65,1200,60.9,0.99,659.9,Premium Clean Sort
+SQ-00868,2025-08-30,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1428.49,1511.54,1383.16,2450,41.7,0.98,273.8,Baled Standard
+SQ-00869,2025-08-31,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,3471.62,3664.96,3325.16,8700,60.1,0.91,788.2,Baled Standard
+SQ-00870,2025-09-01,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,235.87,253.32,218.15,320,26.3,1.19,896.2,Baled Standard
+SQ-00871,2025-09-01,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Western Automotive & Chem Belt,83.74,86.23,81.45,140,40.2,0.82,519.0,Premium Clean Sort
+SQ-00872,2025-09-02,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,478.64,515.69,453.52,1100,56.5,1.21,60.3,Mixed Shredder Scrap
+SQ-00873,2025-09-03,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,4717.22,5042.62,4539.16,8700,45.8,0.95,751.6,Mixed Shredder Scrap
+SQ-00874,2025-09-03,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,263.57,273.49,248.42,680,61.2,1.21,1021.1,Mixed Shredder Scrap
+SQ-00875,2025-09-04,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Central Mineral & Power Belt,2738.75,2908.29,2589.47,8700,68.5,0.93,917.0,Mixed Shredder Scrap
+SQ-00876,2025-09-05,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,247.57,264.09,231.9,320,22.6,1.14,1166.5,Baled Standard
+SQ-00877,2025-09-05,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Southern Tech & Manufacturing Hub,601.69,632.14,558.86,1150,47.7,1.19,1055.4,Mixed Shredder Scrap
+SQ-00878,2025-09-06,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Eastern Steel & Metallurgical Arc,449.11,468.05,438.49,680,34.0,0.87,522.8,Premium Clean Sort
+SQ-00879,2025-09-07,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,415.49,433.85,393.81,1280,67.5,0.77,1165.7,Baled Standard
+SQ-00880,2025-09-08,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,4069.89,4293.28,3882.74,8700,53.2,0.81,1163.0,Mixed Shredder Scrap
+SQ-00881,2025-09-08,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,378.74,392.15,362.19,1280,70.4,0.78,262.2,Baled Standard
+SQ-00882,2025-09-09,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,495.54,517.85,458.06,1100,55.0,0.76,1140.9,Mixed Shredder Scrap
+SQ-00883,2025-09-10,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,461.63,480.41,441.6,1100,58.0,0.84,1095.0,Mixed Shredder Scrap
+SQ-00884,2025-09-10,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,99.2,105.57,95.97,140,29.1,1.04,680.4,Premium Clean Sort
+SQ-00885,2025-09-11,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Central Mineral & Power Belt,47.36,50.77,44.71,65,27.1,1.12,583.6,Baled Standard
+SQ-00886,2025-09-12,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,376.37,401.53,346.54,680,44.7,0.94,334.1,Mixed Shredder Scrap
+SQ-00887,2025-09-12,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,533.29,569.79,519.27,1280,58.3,1.22,160.0,Premium Clean Sort
+SQ-00888,2025-09-13,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Western Automotive & Chem Belt,510.29,543.9,472.06,1100,53.6,0.84,512.8,Premium Clean Sort
+SQ-00889,2025-09-14,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,858.58,878.31,840.32,1350,36.4,0.89,586.4,Baled Standard
+SQ-00891,2025-09-15,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,2027.08,2156.54,1933.51,2450,17.3,1.19,395.6,Premium Clean Sort
+SQ-00890,2025-09-15,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,979.83,1054.92,957.68,1280,23.5,1.11,902.4,Mixed Shredder Scrap
+SQ-00892,2025-09-16,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,1394.52,1449.3,1358.36,2450,43.1,1.04,590.6,Premium Clean Sort
+SQ-00893,2025-09-17,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,629.18,654.12,604.19,1100,42.8,0.97,233.7,Mixed Shredder Scrap
+SQ-00894,2025-09-17,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Gujarat Coastal Chemical Complex,523.84,544.67,512.41,1150,54.4,1.2,224.0,Mixed Shredder Scrap
+SQ-00895,2025-09-18,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,633.12,646.96,617.89,1280,50.5,1.17,542.3,Premium Clean Sort
+SQ-00896,2025-09-19,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,832.81,880.47,772.44,1100,24.3,1.03,1131.2,Mixed Shredder Scrap
+SQ-00897,2025-09-19,HDPE,MAT-POLY-HDPE,Polymers,North Industrial Corridor,964.69,1007.27,895.14,1350,28.5,1.18,148.0,Mixed Shredder Scrap
+SQ-00898,2025-09-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,33.96,35.55,32.08,65,47.8,1.22,1126.9,Baled Standard
+SQ-00899,2025-09-21,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,508.14,541.4,487.36,1100,53.8,0.99,788.2,Baled Standard
+SQ-00900,2025-09-22,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,708.3,735.53,662.58,1350,47.5,1.15,237.9,Premium Clean Sort
+SQ-00901,2025-09-22,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,723.4,764.72,702.44,1200,39.7,0.99,64.6,Baled Standard
+SQ-00902,2025-09-23,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Southern Tech & Manufacturing Hub,391.58,401.13,383.53,680,42.4,1.07,121.4,Baled Standard
+SQ-00903,2025-09-24,PET,MAT-POLY-PET,Polymers,Gujarat Coastal Chemical Complex,885.92,913.17,817.44,1200,26.2,1.13,433.6,Mixed Shredder Scrap
+SQ-00904,2025-09-24,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,830.48,850.63,773.92,1150,27.8,1.05,272.4,Baled Standard
+SQ-00905,2025-09-25,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,610.16,652.03,592.53,1350,54.8,1.12,366.3,Baled Standard
+SQ-00906,2025-09-26,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,3666.91,3799.86,3468.44,8700,57.9,0.75,912.3,Mixed Shredder Scrap
+SQ-00907,2025-09-26,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,North Industrial Corridor,35.97,37.37,33.23,45,20.1,1.14,845.6,Baled Standard
+SQ-00908,2025-09-27,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,23.67,25.01,22.89,45,47.4,1.14,89.2,Mixed Shredder Scrap
+SQ-00909,2025-09-28,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,275.96,282.97,265.39,320,13.8,1.24,241.4,Mixed Shredder Scrap
+SQ-00910,2025-09-29,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,457.6,477.28,447.67,1100,58.4,0.88,745.8,Premium Clean Sort
+SQ-00911,2025-09-29,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,214.31,223.02,204.17,320,33.0,1.0,888.3,Premium Clean Sort
+SQ-00912,2025-09-30,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,45.47,47.12,44.02,65,30.0,0.98,819.4,Premium Clean Sort
+SQ-00913,2025-10-01,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,816.19,834.81,774.98,1100,25.8,1.21,53.1,Baled Standard
+SQ-00914,2025-10-01,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,937.4,1001.21,902.73,1350,30.6,1.2,1076.7,Premium Clean Sort
+SQ-00915,2025-10-02,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Gujarat Coastal Chemical Complex,107.39,114.44,102.69,320,66.4,0.76,677.8,Premium Clean Sort
+SQ-00916,2025-10-03,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,614.58,634.58,579.52,1200,48.8,0.76,932.3,Mixed Shredder Scrap
+SQ-00917,2025-10-03,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,392.07,421.44,373.5,1150,65.9,1.01,837.2,Baled Standard
+SQ-00918,2025-10-04,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,North Industrial Corridor,117.24,124.23,111.62,140,16.3,1.12,224.3,Baled Standard
+SQ-00919,2025-10-05,PP,MAT-POLY-PP,Polymers,Gujarat Coastal Chemical Complex,691.9,746.04,652.41,1280,45.9,0.92,552.9,Mixed Shredder Scrap
+SQ-00921,2025-10-06,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,746.06,799.03,708.9,1100,32.2,0.9,1085.0,Baled Standard
+SQ-00920,2025-10-06,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,1907.61,1984.97,1802.79,2450,22.1,1.11,113.8,Premium Clean Sort
+SQ-00922,2025-10-07,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,North Industrial Corridor,255.68,270.08,242.63,680,62.4,1.11,736.1,Premium Clean Sort
+SQ-00923,2025-10-08,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,93.32,98.63,88.88,140,33.3,1.05,995.7,Mixed Shredder Scrap
+SQ-00924,2025-10-08,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,4817.2,4971.26,4679.28,8700,44.6,0.79,982.4,Baled Standard
+SQ-00925,2025-10-09,PET,MAT-POLY-PET,Polymers,Southern Tech & Manufacturing Hub,443.52,467.12,422.96,1200,63.0,1.02,237.5,Baled Standard
+SQ-00926,2025-10-10,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Southern Tech & Manufacturing Hub,797.87,842.26,753.35,2450,67.4,0.81,1193.3,Mixed Shredder Scrap
+SQ-00927,2025-10-10,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,86.63,89.99,82.82,140,38.1,0.82,829.8,Baled Standard
+SQ-00928,2025-10-11,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Gujarat Coastal Chemical Complex,467.26,484.41,443.34,680,31.3,0.93,1152.4,Premium Clean Sort
+SQ-00929,2025-10-12,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,215.81,221.91,206.84,320,32.6,1.09,141.9,Premium Clean Sort
+SQ-00930,2025-10-13,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,3379.98,3572.83,3178.32,8700,61.1,0.79,713.1,Baled Standard
+SQ-00931,2025-10-13,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,572.66,588.66,540.85,680,15.8,1.25,425.7,Mixed Shredder Scrap
+SQ-00932,2025-10-14,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Eastern Steel & Metallurgical Arc,30.38,32.77,28.2,45,32.5,0.93,134.7,Mixed Shredder Scrap
+SQ-00933,2025-10-15,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,2676.13,2860.19,2607.71,8700,69.2,0.94,298.5,Baled Standard
+SQ-00934,2025-10-15,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,North Industrial Corridor,146.19,156.24,137.95,320,54.3,0.92,505.7,Premium Clean Sort
+SQ-00935,2025-10-16,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Gujarat Coastal Chemical Complex,28.97,29.77,27.58,45,35.6,0.94,150.9,Mixed Shredder Scrap
+SQ-00937,2025-10-17,PET,MAT-POLY-PET,Polymers,Western Automotive & Chem Belt,706.59,752.13,677.16,1200,41.1,0.78,469.6,Premium Clean Sort
+SQ-00936,2025-10-17,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,14.75,15.53,13.68,45,67.2,0.75,724.6,Mixed Shredder Scrap
+SQ-00938,2025-10-18,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,397.53,410.25,388.21,1100,63.9,0.83,703.7,Mixed Shredder Scrap
+SQ-00939,2025-10-19,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Eastern Steel & Metallurgical Arc,624.77,658.8,605.69,1100,43.2,1.18,97.9,Mixed Shredder Scrap
+SQ-00940,2025-10-20,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,491.2,526.46,465.56,1150,57.3,0.77,1124.6,Mixed Shredder Scrap
+SQ-00941,2025-10-20,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,25.07,26.52,24.5,65,61.4,0.89,416.9,Mixed Shredder Scrap
+SQ-00942,2025-10-21,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Central Mineral & Power Belt,211.77,219.63,199.01,320,33.8,0.89,154.1,Mixed Shredder Scrap
+SQ-00943,2025-10-22,HDPE,MAT-POLY-HDPE,Polymers,Gujarat Coastal Chemical Complex,653.34,687.89,616.33,1350,51.6,0.81,452.9,Premium Clean Sort
+SQ-00944,2025-10-22,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,7226.87,7701.86,6821.36,8700,16.9,1.17,230.4,Premium Clean Sort
+SQ-00945,2025-10-23,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,692.21,711.18,662.44,1100,37.1,0.94,412.1,Baled Standard
+SQ-00946,2025-10-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Western Automotive & Chem Belt,18.01,18.81,17.45,45,60.0,1.23,406.0,Baled Standard
+SQ-00947,2025-10-24,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,628.11,673.22,583.67,1350,53.5,0.9,1087.1,Baled Standard
+SQ-00948,2025-10-25,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,474.17,511.94,446.65,1350,64.9,0.93,81.2,Baled Standard
+SQ-00949,2025-10-26,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,1184.05,1224.1,1140.89,2450,51.7,0.78,536.6,Premium Clean Sort
+SQ-00951,2025-10-27,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,519.17,539.13,495.3,1200,56.7,1.05,866.1,Baled Standard
+SQ-00950,2025-10-27,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,30.27,31.67,27.96,65,53.4,0.92,256.1,Baled Standard
+SQ-00952,2025-10-28,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,640.82,679.78,601.85,1150,44.3,0.86,721.1,Baled Standard
+SQ-00953,2025-10-29,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Central Mineral & Power Belt,624.92,664.99,603.37,1150,45.7,1.04,782.8,Mixed Shredder Scrap
+SQ-00954,2025-10-29,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,25.77,26.75,24.82,45,42.7,1.12,297.0,Baled Standard
+SQ-00955,2025-10-30,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Central Mineral & Power Belt,32.89,33.93,30.89,45,26.9,1.03,619.1,Mixed Shredder Scrap
+SQ-00956,2025-10-31,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Eastern Steel & Metallurgical Arc,75.31,81.13,70.98,140,46.2,0.95,106.6,Premium Clean Sort
+SQ-00957,2025-10-31,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,North Industrial Corridor,2040.87,2185.47,1975.72,2450,16.7,1.1,673.4,Premium Clean Sort
+SQ-00958,2025-11-01,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,728.47,751.15,671.31,1350,46.0,0.8,547.4,Premium Clean Sort
+SQ-00959,2025-11-02,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Eastern Steel & Metallurgical Arc,1146.6,1217.02,1096.4,2450,53.2,1.16,294.6,Mixed Shredder Scrap
+SQ-00960,2025-11-03,PP,MAT-POLY-PP,Polymers,Western Automotive & Chem Belt,660.07,689.31,617.52,1280,48.4,1.25,1048.9,Premium Clean Sort
+SQ-00961,2025-11-03,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,22.97,23.97,22.24,65,64.7,0.83,482.5,Mixed Shredder Scrap
+SQ-00962,2025-11-04,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Gujarat Coastal Chemical Complex,46.74,49.0,43.66,140,66.6,0.83,233.4,Mixed Shredder Scrap
+SQ-00963,2025-11-05,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,242.5,248.03,226.57,320,24.2,1.08,74.9,Premium Clean Sort
+SQ-00964,2025-11-05,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Western Automotive & Chem Belt,4065.38,4249.94,3786.23,8700,53.3,0.75,643.7,Baled Standard
+SQ-00965,2025-11-06,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,476.31,504.69,455.49,1280,62.8,0.9,221.8,Mixed Shredder Scrap
+SQ-00967,2025-11-07,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,22.96,24.68,21.73,65,64.7,0.94,703.7,Mixed Shredder Scrap
+SQ-00966,2025-11-07,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,897.95,960.08,872.56,1350,33.5,0.99,1019.2,Mixed Shredder Scrap
+SQ-00968,2025-11-08,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Gujarat Coastal Chemical Complex,397.18,410.39,366.11,1100,63.9,1.03,1007.2,Baled Standard
+SQ-00969,2025-11-09,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,841.69,897.58,796.2,2450,65.6,0.83,883.4,Premium Clean Sort
+SQ-00970,2025-11-10,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,673.38,695.67,657.46,1280,47.4,0.98,1069.7,Mixed Shredder Scrap
+SQ-00971,2025-11-10,Spent Ethanol Solvents,MAT-CHM-SLVT,Chemical Solvents,Eastern Steel & Metallurgical Arc,1050.19,1096.51,985.0,1150,8.7,1.23,82.5,Baled Standard
+SQ-00972,2025-11-11,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,516.3,534.0,499.7,1350,61.8,0.93,756.5,Premium Clean Sort
+SQ-00973,2025-11-12,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,North Industrial Corridor,536.09,567.08,495.93,1100,51.3,0.9,786.4,Mixed Shredder Scrap
+SQ-00974,2025-11-12,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,4567.81,4795.12,4207.46,8700,47.5,0.82,1048.8,Baled Standard
+SQ-00975,2025-11-13,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,North Industrial Corridor,33.87,35.4,31.91,65,47.9,0.96,1018.1,Baled Standard
+SQ-00976,2025-11-14,PP,MAT-POLY-PP,Polymers,Central Mineral & Power Belt,321.37,341.42,299.34,1280,74.9,0.77,811.7,Baled Standard
+SQ-00977,2025-11-14,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,111.52,116.45,108.99,140,20.3,1.15,1137.7,Mixed Shredder Scrap
+SQ-00978,2025-11-15,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,517.28,537.4,490.97,1200,56.9,0.97,290.2,Mixed Shredder Scrap
+SQ-00979,2025-11-16,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Central Mineral & Power Belt,2025.6,2135.48,1922.42,2450,17.3,1.1,1014.4,Mixed Shredder Scrap
+SQ-00981,2025-11-17,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Southern Tech & Manufacturing Hub,845.14,903.31,778.25,1100,23.2,1.19,736.8,Mixed Shredder Scrap
+SQ-00980,2025-11-17,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,6307.99,6463.44,6029.96,8700,27.5,1.05,632.0,Premium Clean Sort
+SQ-00982,2025-11-18,Aluminium Scrap,MAT-MET-ALUM,Non-Ferrous Metals,Western Automotive & Chem Belt,900.55,965.7,844.53,2450,63.2,0.96,201.6,Premium Clean Sort
+SQ-00983,2025-11-19,Cotton Comber Noil,MAT-FIB-COTT,Textile Fibers,Central Mineral & Power Belt,447.92,460.39,416.3,1100,59.3,0.94,723.6,Mixed Shredder Scrap
+SQ-00984,2025-11-19,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Central Mineral & Power Belt,58.29,59.82,55.78,140,58.4,1.18,1122.7,Premium Clean Sort
+SQ-00985,2025-11-20,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,Gujarat Coastal Chemical Complex,3130.96,3227.85,2965.1,8700,64.0,1.1,853.9,Premium Clean Sort
+SQ-00986,2025-11-21,PP,MAT-POLY-PP,Polymers,Southern Tech & Manufacturing Hub,1069.4,1153.17,1028.97,1280,16.5,1.16,1129.9,Baled Standard
+SQ-00987,2025-11-21,PP,MAT-POLY-PP,Polymers,Eastern Steel & Metallurgical Arc,1058.99,1090.44,999.54,1280,17.3,1.21,908.5,Mixed Shredder Scrap
+SQ-00988,2025-11-22,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,239.18,251.16,222.07,680,64.8,1.01,285.8,Mixed Shredder Scrap
+SQ-00989,2025-11-23,Spent Brewers Grain,MAT-BIO-SPGR,Organic Biomass,Southern Tech & Manufacturing Hub,77.66,80.75,73.99,140,44.5,0.99,127.5,Mixed Shredder Scrap
+SQ-00990,2025-11-24,HDPE,MAT-POLY-HDPE,Polymers,Southern Tech & Manufacturing Hub,521.68,555.0,501.79,1350,61.4,0.79,711.9,Baled Standard
+SQ-00991,2025-11-24,Fly Ash (Class F),MAT-MIN-ASHF,Mineral Byproducts,Southern Tech & Manufacturing Hub,22.92,24.17,21.82,45,49.1,1.12,500.1,Mixed Shredder Scrap
+SQ-00992,2025-11-25,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Eastern Steel & Metallurgical Arc,38.74,40.96,36.96,65,40.4,1.09,271.7,Mixed Shredder Scrap
+SQ-00994,2025-11-26,HDPE,MAT-POLY-HDPE,Polymers,Eastern Steel & Metallurgical Arc,725.88,778.73,685.98,1350,46.2,0.78,510.9,Premium Clean Sort
+SQ-00993,2025-11-26,Corrugated Cardboard OCC,MAT-FIB-OCC,Fibrous Materials,Western Automotive & Chem Belt,102.3,108.16,99.75,320,68.0,0.75,281.5,Premium Clean Sort
+SQ-00995,2025-11-27,PET,MAT-POLY-PET,Polymers,Central Mineral & Power Belt,562.72,584.73,532.88,1200,53.1,0.93,517.3,Baled Standard
+SQ-00997,2025-11-28,PET,MAT-POLY-PET,Polymers,North Industrial Corridor,762.17,798.92,713.75,1200,36.5,0.84,110.1,Mixed Shredder Scrap
+SQ-00996,2025-11-28,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Southern Tech & Manufacturing Hub,42.45,45.71,39.88,65,34.7,1.21,1071.7,Baled Standard
+SQ-00998,2025-11-29,Heavy Melting Steel Scrap,MAT-MET-FE01,Ferrous Metals,Western Automotive & Chem Belt,363.2,379.51,345.71,680,46.6,1.14,384.8,Premium Clean Sort
+SQ-00999,2025-11-30,Blast Furnace Slag,MAT-MIN-SLAG,Mineral Byproducts,Western Automotive & Chem Belt,21.47,22.23,19.89,65,67.0,0.94,1075.5,Baled Standard
+SQ-01000,2025-12-01,Copper Offcuts,MAT-MET-COPP,Non-Ferrous Metals,North Industrial Corridor,3077.5,3251.99,3003.57,8700,64.6,1.01,215.3,Premium Clean Sort

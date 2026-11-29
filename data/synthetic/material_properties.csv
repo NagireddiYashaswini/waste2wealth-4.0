@@ -1,0 +1,61 @@
+material_id,material_name,base_material,category,standard_code,density_g_cm3,melting_temperature_c,calorific_value_mj_kg,nominal_purity_pct,avg_contamination_pct,typical_moisture_pct,is_hazardous,recyclability_score_1_to_10,embodied_carbon_kg_co2_kg,virgin_market_ref_usd_ton
+MAT-POLY-HDPE-REG,HDPE (Regrind),HDPE,Polymers,MAT-POLY-HDPE,0.95,130.0,40.77,93.72,6.3,0.9,No,7,1.95,1350
+MAT-POLY-HDPE-VIR,HDPE (Virgin Off-spec),HDPE,Polymers,MAT-POLY-HDPE,0.95,130.0,38.49,88.48,11.5,1.84,No,7,1.95,1350
+MAT-POLY-HDPE-IND,HDPE (Industrial Scrap),HDPE,Polymers,MAT-POLY-HDPE,0.95,130.0,40.9,94.03,6.0,1.84,No,9,1.95,1350
+MAT-POLY-HDPE-FIN,HDPE (Fine Dust),HDPE,Polymers,MAT-POLY-HDPE,0.95,130.0,37.29,85.73,14.3,0.89,No,9,1.95,1350
+MAT-POLY-HDPE-AGG,HDPE (Agglomerate),HDPE,Polymers,MAT-POLY-HDPE,0.95,130.0,41.14,94.58,5.4,0.45,No,10,1.95,1350
+MAT-POLY-HDPE-PEL,HDPE (Pelletized),HDPE,Polymers,MAT-POLY-HDPE,0.95,130.0,42.09,96.75,3.2,1.2,No,8,1.95,1350
+MAT-POLY-PET-REG,PET (Regrind),PET,Polymers,MAT-POLY-PET,1.38,260.0,21.06,91.55,8.5,0.17,No,10,2.15,1200
+MAT-POLY-PET-VIR,PET (Virgin Off-spec),PET,Polymers,MAT-POLY-PET,1.38,260.0,18.74,81.48,18.5,0.51,No,8,2.15,1200
+MAT-POLY-PET-IND,PET (Industrial Scrap),PET,Polymers,MAT-POLY-PET,1.38,260.0,21.28,92.52,7.5,0.8,No,9,2.15,1200
+MAT-POLY-PET-FIN,PET (Fine Dust),PET,Polymers,MAT-POLY-PET,1.38,260.0,20.17,87.7,12.3,2.47,No,10,2.15,1200
+MAT-POLY-PET-AGG,PET (Agglomerate),PET,Polymers,MAT-POLY-PET,1.38,260.0,19.39,84.29,15.7,1.89,No,8,2.15,1200
+MAT-POLY-PET-PEL,PET (Pelletized),PET,Polymers,MAT-POLY-PET,1.38,260.0,19.49,84.72,15.3,2.16,No,7,2.15,1200
+MAT-POLY-PP-REG,PP (Regrind),PP,Polymers,MAT-POLY-PP,0.9,165.0,41.47,94.26,5.7,0.84,No,7,1.85,1280
+MAT-POLY-PP-VIR,PP (Virgin Off-spec),PP,Polymers,MAT-POLY-PP,0.9,165.0,41.09,93.39,6.6,1.1,No,10,1.85,1280
+MAT-POLY-PP-IND,PP (Industrial Scrap),PP,Polymers,MAT-POLY-PP,0.9,165.0,40.77,92.66,7.3,2.24,No,10,1.85,1280
+MAT-POLY-PP-FIN,PP (Fine Dust),PP,Polymers,MAT-POLY-PP,0.9,165.0,38.46,87.41,12.6,0.48,No,10,1.85,1280
+MAT-POLY-PP-AGG,PP (Agglomerate),PP,Polymers,MAT-POLY-PP,0.9,165.0,38.62,87.78,12.2,2.0,No,9,1.85,1280
+MAT-POLY-PP-PEL,PP (Pelletized),PP,Polymers,MAT-POLY-PP,0.9,165.0,41.1,93.41,6.6,1.82,No,7,1.85,1280
+MAT-MET-ALUM-REG,Aluminium Scrap (Regrind),Aluminium Scrap,Non-Ferrous Metals,MAT-MET-ALUM,2.7,660.0,0.0,92.6,7.4,2.49,No,8,9.2,2450
+MAT-MET-ALUM-VIR,Aluminium Scrap (Virgin Off-spec),Aluminium Scrap,Non-Ferrous Metals,MAT-MET-ALUM,2.7,660.0,0.0,94.09,5.9,0.81,No,7,9.2,2450
+MAT-MET-ALUM-IND,Aluminium Scrap (Industrial Scrap),Aluminium Scrap,Non-Ferrous Metals,MAT-MET-ALUM,2.7,660.0,0.0,91.26,8.7,0.75,No,10,9.2,2450
+MAT-MET-ALUM-FIN,Aluminium Scrap (Fine Dust),Aluminium Scrap,Non-Ferrous Metals,MAT-MET-ALUM,2.7,660.0,0.0,94.83,5.2,1.07,No,10,9.2,2450
+MAT-MET-ALUM-AGG,Aluminium Scrap (Agglomerate),Aluminium Scrap,Non-Ferrous Metals,MAT-MET-ALUM,2.7,660.0,0.0,91.57,8.4,0.12,No,9,9.2,2450
+MAT-MET-ALUM-PEL,Aluminium Scrap (Pelletized),Aluminium Scrap,Non-Ferrous Metals,MAT-MET-ALUM,2.7,660.0,0.0,94.99,5.0,1.09,No,7,9.2,2450
+MAT-MET-COPP-REG,Copper Offcuts (Regrind),Copper Offcuts,Non-Ferrous Metals,MAT-MET-COPP,8.96,1084.0,0.0,90.98,9.0,1.6,No,9,4.1,8700
+MAT-MET-COPP-VIR,Copper Offcuts (Virgin Off-spec),Copper Offcuts,Non-Ferrous Metals,MAT-MET-COPP,8.96,1084.0,0.0,96.67,3.3,1.88,No,8,4.1,8700
+MAT-MET-COPP-IND,Copper Offcuts (Industrial Scrap),Copper Offcuts,Non-Ferrous Metals,MAT-MET-COPP,8.96,1084.0,0.0,100.0,0.0,0.37,No,10,4.1,8700
+MAT-MET-COPP-FIN,Copper Offcuts (Fine Dust),Copper Offcuts,Non-Ferrous Metals,MAT-MET-COPP,8.96,1084.0,0.0,90.45,9.5,0.18,No,9,4.1,8700
+MAT-MET-COPP-AGG,Copper Offcuts (Agglomerate),Copper Offcuts,Non-Ferrous Metals,MAT-MET-COPP,8.96,1084.0,0.0,94.71,5.3,2.37,No,7,4.1,8700
+MAT-MET-COPP-PEL,Copper Offcuts (Pelletized),Copper Offcuts,Non-Ferrous Metals,MAT-MET-COPP,8.96,1084.0,0.0,97.87,2.1,1.7,No,9,4.1,8700
+MAT-MIN-SLAG-REG,Blast Furnace Slag (Regrind),Blast Furnace Slag,Mineral Byproducts,MAT-MIN-SLAG,2.85,1350.0,0.0,90.84,9.2,1.91,No,9,0.78,65
+MAT-MIN-SLAG-VIR,Blast Furnace Slag (Virgin Off-spec),Blast Furnace Slag,Mineral Byproducts,MAT-MIN-SLAG,2.85,1350.0,0.0,91.17,8.8,1.63,No,7,0.78,65
+MAT-MIN-SLAG-IND,Blast Furnace Slag (Industrial Scrap),Blast Furnace Slag,Mineral Byproducts,MAT-MIN-SLAG,2.85,1350.0,0.0,86.34,13.7,0.47,No,7,0.78,65
+MAT-MIN-SLAG-FIN,Blast Furnace Slag (Fine Dust),Blast Furnace Slag,Mineral Byproducts,MAT-MIN-SLAG,2.85,1350.0,0.0,89.4,10.6,0.66,No,9,0.78,65
+MAT-MIN-SLAG-AGG,Blast Furnace Slag (Agglomerate),Blast Furnace Slag,Mineral Byproducts,MAT-MIN-SLAG,2.85,1350.0,0.0,95.02,5.0,2.5,No,8,0.78,65
+MAT-MIN-SLAG-PEL,Blast Furnace Slag (Pelletized),Blast Furnace Slag,Mineral Byproducts,MAT-MIN-SLAG,2.85,1350.0,0.0,97.09,2.9,1.14,No,10,0.78,65
+MAT-MIN-ASHF-REG,Fly Ash (Class F) (Regrind),Fly Ash (Class F),Mineral Byproducts,MAT-MIN-ASHF,2.2,1400.0,0.0,94.96,5.0,2.03,No,9,0.85,45
+MAT-MIN-ASHF-VIR,Fly Ash (Class F) (Virgin Off-spec),Fly Ash (Class F),Mineral Byproducts,MAT-MIN-ASHF,2.2,1400.0,0.0,90.68,9.3,1.78,No,9,0.85,45
+MAT-MIN-ASHF-IND,Fly Ash (Class F) (Industrial Scrap),Fly Ash (Class F),Mineral Byproducts,MAT-MIN-ASHF,2.2,1400.0,0.0,93.59,6.4,2.13,No,8,0.85,45
+MAT-MIN-ASHF-FIN,Fly Ash (Class F) (Fine Dust),Fly Ash (Class F),Mineral Byproducts,MAT-MIN-ASHF,2.2,1400.0,0.0,92.32,7.7,1.28,No,7,0.85,45
+MAT-MIN-ASHF-AGG,Fly Ash (Class F) (Agglomerate),Fly Ash (Class F),Mineral Byproducts,MAT-MIN-ASHF,2.2,1400.0,0.0,94.81,5.2,1.98,No,8,0.85,45
+MAT-MIN-ASHF-PEL,Fly Ash (Class F) (Pelletized),Fly Ash (Class F),Mineral Byproducts,MAT-MIN-ASHF,2.2,1400.0,0.0,92.27,7.7,0.08,No,9,0.85,45
+MAT-MET-FE01-REG,Heavy Melting Steel Scrap (Regrind),Heavy Melting Steel Scrap,Ferrous Metals,MAT-MET-FE01,7.85,1510.0,0.0,94.08,5.9,2.46,No,8,1.8,680
+MAT-MET-FE01-VIR,Heavy Melting Steel Scrap (Virgin Off-spec),Heavy Melting Steel Scrap,Ferrous Metals,MAT-MET-FE01,7.85,1510.0,0.0,95.96,4.0,0.22,No,9,1.8,680
+MAT-MET-FE01-IND,Heavy Melting Steel Scrap (Industrial Scrap),Heavy Melting Steel Scrap,Ferrous Metals,MAT-MET-FE01,7.85,1510.0,0.0,93.18,6.8,1.8,No,10,1.8,680
+MAT-MET-FE01-FIN,Heavy Melting Steel Scrap (Fine Dust),Heavy Melting Steel Scrap,Ferrous Metals,MAT-MET-FE01,7.85,1510.0,0.0,94.83,5.2,1.93,No,7,1.8,680
+MAT-MET-FE01-AGG,Heavy Melting Steel Scrap (Agglomerate),Heavy Melting Steel Scrap,Ferrous Metals,MAT-MET-FE01,7.85,1510.0,0.0,89.63,10.4,0.8,No,7,1.8,680
+MAT-MET-FE01-PEL,Heavy Melting Steel Scrap (Pelletized),Heavy Melting Steel Scrap,Ferrous Metals,MAT-MET-FE01,7.85,1510.0,0.0,93.85,6.2,1.7,No,9,1.8,680
+MAT-FIB-OCC-REG,Corrugated Cardboard OCC (Regrind),Corrugated Cardboard OCC,Fibrous Materials,MAT-FIB-OCC,0.65,220.0,13.48,81.67,18.3,11.62,No,8,1.1,320
+MAT-FIB-OCC-VIR,Corrugated Cardboard OCC (Virgin Off-spec),Corrugated Cardboard OCC,Fibrous Materials,MAT-FIB-OCC,0.65,220.0,14.85,89.98,10.0,1.89,No,7,1.1,320
+MAT-FIB-OCC-IND,Corrugated Cardboard OCC (Industrial Scrap),Corrugated Cardboard OCC,Fibrous Materials,MAT-FIB-OCC,0.65,220.0,14.98,90.81,9.2,7.3,No,9,1.1,320
+MAT-FIB-OCC-FIN,Corrugated Cardboard OCC (Fine Dust),Corrugated Cardboard OCC,Fibrous Materials,MAT-FIB-OCC,0.65,220.0,13.55,82.14,17.9,4.58,No,8,1.1,320
+MAT-FIB-OCC-AGG,Corrugated Cardboard OCC (Agglomerate),Corrugated Cardboard OCC,Fibrous Materials,MAT-FIB-OCC,0.65,220.0,13.94,84.5,15.5,13.18,No,9,1.1,320
+MAT-FIB-OCC-PEL,Corrugated Cardboard OCC (Pelletized),Corrugated Cardboard OCC,Fibrous Materials,MAT-FIB-OCC,0.65,220.0,15.01,91.0,9.0,3.58,No,9,1.1,320
+MAT-FIB-COTT-REG,Cotton Comber Noil (Regrind),Cotton Comber Noil,Textile Fibers,MAT-FIB-COTT,1.54,240.0,14.9,86.63,13.4,0.76,No,7,2.3,1100
+MAT-FIB-COTT-VIR,Cotton Comber Noil (Virgin Off-spec),Cotton Comber Noil,Textile Fibers,MAT-FIB-COTT,1.54,240.0,15.74,91.53,8.5,0.43,No,8,2.3,1100
+MAT-FIB-COTT-IND,Cotton Comber Noil (Industrial Scrap),Cotton Comber Noil,Textile Fibers,MAT-FIB-COTT,1.54,240.0,15.0,87.23,12.8,1.56,No,9,2.3,1100
+MAT-FIB-COTT-FIN,Cotton Comber Noil (Fine Dust),Cotton Comber Noil,Textile Fibers,MAT-FIB-COTT,1.54,240.0,16.5,95.95,4.0,1.41,No,7,2.3,1100
+MAT-FIB-COTT-AGG,Cotton Comber Noil (Agglomerate),Cotton Comber Noil,Textile Fibers,MAT-FIB-COTT,1.54,240.0,14.8,86.06,13.9,2.37,No,9,2.3,1100
+MAT-FIB-COTT-PEL,Cotton Comber Noil (Pelletized),Cotton Comber Noil,Textile Fibers,MAT-FIB-COTT,1.54,240.0,16.08,93.46,6.5,1.92,No,10,2.3,1100

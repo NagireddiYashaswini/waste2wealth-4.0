@@ -1,0 +1,301 @@
+process_id,technology_name,target_material_class,throughput_capacity_tons_day,process_yield_efficiency_pct,capex_amortization_usd_ton,energy_cost_usd_ton,labor_cost_usd_ton,consumables_cost_usd_ton,total_processing_cost_usd_ton,byproduct_sludge_pct,secondary_market_purity_grade
+PRC-0001,Rotary Kiln Calcination,Chemical Solvents,32.0,99.2,15.36,20.69,8.05,8.78,52.88,1.69,Standard Recycled B
+PRC-0002,Rotary Drum Composting & Pelletizing,Ferrous Metals,82.0,85.1,10.71,9.02,6.89,6.12,32.74,7.07,Standard Recycled B
+PRC-0003,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,195.0,80.9,8.38,7.06,5.39,4.79,25.62,3.47,Industrial Filler C
+PRC-0004,Thin Film Vacuum Distillation,Fibrous Materials,51.9,86.5,74.71,43.35,42.14,42.69,202.89,6.49,Industrial Filler C
+PRC-0005,Rotary Kiln Calcination,Mineral Byproducts,33.0,95.6,14.67,19.76,7.68,8.38,50.49,4.24,Prime Recycled A+
+PRC-0006,De-inking & Dispersion Pulping,Non-Ferrous Metals,195.7,86.8,21.66,27.23,14.97,12.38,76.24,4.68,Standard Recycled B
+PRC-0007,De-inking & Dispersion Pulping,Non-Ferrous Metals,214.0,86.8,20.81,26.16,14.38,11.89,73.24,8.25,Industrial Filler C
+PRC-0008,Hydrometallurgical Dissolution,Fibrous Materials,82.6,96.2,111.06,52.36,57.51,63.46,284.39,4.77,Standard Recycled B
+PRC-0009,Mechanical Granulation & Washing,Polymers,124.5,89.5,22.19,26.82,15.36,12.68,77.05,3.55,Industrial Filler C
+PRC-0010,Rotary Drum Composting & Pelletizing,Chemical Solvents,90.8,81.6,10.14,8.54,6.52,5.8,31.0,6.88,Standard Recycled B
+PRC-0011,Rotary Kiln Calcination,Polymers,150.0,94.1,14.63,19.71,7.67,8.36,50.37,1.22,Standard Recycled B
+PRC-0012,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,287.7,81.9,10.53,8.87,6.77,6.02,32.19,3.49,Industrial Filler C
+PRC-0013,Hydrometallurgical Dissolution,Chemical Solvents,68.6,97.0,115.61,54.5,59.87,66.06,296.04,5.62,Standard Recycled B
+PRC-0014,Mechanical Granulation & Washing,Ferrous Metals,164.2,92.0,26.03,31.47,18.02,14.87,90.39,3.01,Standard Recycled B
+PRC-0015,Thin Film Vacuum Distillation,Polymers,100.0,85.9,77.14,44.76,43.51,44.08,209.49,3.36,Prime Recycled A+
+PRC-0016,Thin Film Vacuum Distillation,Mineral Byproducts,236.1,91.5,60.16,34.91,33.94,34.38,163.39,4.46,Standard Recycled B
+PRC-0017,Rotary Kiln Calcination,Non-Ferrous Metals,45.7,94.4,15.99,21.53,8.37,9.14,55.03,3.21,Industrial Filler C
+PRC-0018,Rotary Drum Composting & Pelletizing,Fibrous Materials,51.6,85.2,9.45,7.95,6.07,5.4,28.87,2.1,Standard Recycled B
+PRC-0019,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,252.1,81.1,9.78,8.23,6.28,5.59,29.88,1.39,Standard Recycled B
+PRC-0020,De-inking & Dispersion Pulping,Non-Ferrous Metals,189.7,85.8,19.41,24.4,13.41,11.09,68.31,5.9,Standard Recycled B
+PRC-0021,Mechanical Granulation & Washing,Polymers,221.0,93.5,27.38,33.09,18.95,15.64,95.06,4.83,Prime Recycled A+
+PRC-0022,Rotary Kiln Calcination,Fibrous Materials,61.6,97.5,13.39,18.03,7.01,7.65,46.08,1.87,Standard Recycled B
+PRC-0023,De-inking & Dispersion Pulping,Mineral Byproducts,112.9,81.0,18.97,23.84,13.1,10.84,66.75,4.12,Prime Recycled A+
+PRC-0024,Thin Film Vacuum Distillation,Mineral Byproducts,213.0,88.3,75.53,43.83,42.61,43.16,205.13,1.85,Prime Recycled A+
+PRC-0025,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,79.8,78.9,8.95,7.54,5.76,5.12,27.37,6.19,Prime Recycled A+
+PRC-0026,Mechanical Granulation & Washing,Chemical Solvents,79.3,88.8,25.19,30.45,17.44,14.39,87.47,2.8,Prime Recycled A+
+PRC-0027,Rotary Kiln Calcination,Ferrous Metals,157.7,94.8,18.11,24.39,9.48,10.35,62.33,6.72,Industrial Filler C
+PRC-0028,Thin Film Vacuum Distillation,Non-Ferrous Metals,155.3,89.2,58.54,33.97,33.02,33.45,158.98,6.29,Industrial Filler C
+PRC-0029,Melt Filtration & Pelletizing,Fibrous Materials,25.3,87.1,37.89,36.2,23.64,21.65,119.38,4.79,Standard Recycled B
+PRC-0030,Melt Filtration & Pelletizing,Non-Ferrous Metals,160.1,91.3,47.37,45.25,29.56,27.07,149.25,4.1,Prime Recycled A+
+PRC-0031,Mechanical Granulation & Washing,Chemical Solvents,192.5,90.4,27.67,33.44,19.15,15.81,96.07,3.93,Standard Recycled B
+PRC-0032,Rotary Kiln Calcination,Fibrous Materials,88.0,93.9,17.4,23.44,9.12,9.95,59.91,7.75,Standard Recycled B
+PRC-0033,Melt Filtration & Pelletizing,Mineral Byproducts,23.2,89.7,48.57,46.41,30.31,27.75,153.04,5.96,Industrial Filler C
+PRC-0034,Thin Film Vacuum Distillation,Polymers,26.9,90.1,63.6,36.9,35.88,36.34,172.72,6.62,Prime Recycled A+
+PRC-0035,Hydrometallurgical Dissolution,Chemical Solvents,228.0,96.3,113.08,53.31,58.56,64.62,289.57,6.12,Industrial Filler C
+PRC-0036,Induction Furnace Re-melting,Polymers,199.6,93.1,38.28,60.16,21.58,21.88,141.9,7.7,Standard Recycled B
+PRC-0037,Hydrometallurgical Dissolution,Non-Ferrous Metals,18.5,96.3,103.34,48.72,53.51,59.05,264.62,7.48,Prime Recycled A+
+PRC-0038,Rotary Drum Composting & Pelletizing,Mineral Byproducts,220.2,81.7,12.04,10.14,7.74,6.88,36.8,4.05,Prime Recycled A+
+PRC-0039,Rotary Drum Composting & Pelletizing,Fibrous Materials,96.3,85.4,10.21,8.6,6.57,5.84,31.22,7.46,Prime Recycled A+
+PRC-0040,Melt Filtration & Pelletizing,Polymers,258.0,89.8,47.97,45.84,29.94,27.41,151.16,7.46,Standard Recycled B
+PRC-0041,Mechanical Granulation & Washing,Mineral Byproducts,222.7,95.2,22.1,26.71,15.3,12.63,76.74,1.91,Standard Recycled B
+PRC-0042,Hydrometallurgical Dissolution,Mineral Byproducts,226.4,93.1,108.61,51.2,56.25,62.07,278.13,3.24,Industrial Filler C
+PRC-0043,Mechanical Granulation & Washing,Polymers,271.1,90.6,22.04,26.65,15.26,12.6,76.55,3.12,Prime Recycled A+
+PRC-0044,Melt Filtration & Pelletizing,Chemical Solvents,286.4,91.0,53.28,50.9,33.24,30.44,167.86,7.63,Standard Recycled B
+PRC-0045,Rotary Kiln Calcination,Polymers,221.6,95.7,12.58,16.94,6.59,7.19,43.3,7.67,Industrial Filler C
+PRC-0046,Induction Furnace Re-melting,Chemical Solvents,175.5,91.9,36.88,57.96,20.79,21.08,136.71,6.25,Prime Recycled A+
+PRC-0047,Melt Filtration & Pelletizing,Mineral Byproducts,23.5,89.0,44.14,42.18,27.55,25.23,139.1,7.26,Standard Recycled B
+PRC-0048,Rotary Kiln Calcination,Fibrous Materials,270.8,97.1,18.22,24.54,9.54,10.41,62.71,8.2,Standard Recycled B
+PRC-0049,Induction Furnace Re-melting,Ferrous Metals,243.6,91.7,43.8,68.82,24.68,25.03,162.33,3.19,Prime Recycled A+
+PRC-0050,Hydrometallurgical Dissolution,Polymers,298.8,90.8,110.34,52.02,57.14,63.05,282.55,5.31,Standard Recycled B
+PRC-0051,Rotary Drum Composting & Pelletizing,Chemical Solvents,256.8,78.8,11.43,9.63,7.35,6.53,34.94,3.86,Industrial Filler C
+PRC-0052,De-inking & Dispersion Pulping,Mineral Byproducts,170.2,83.1,19.88,24.99,13.73,11.36,69.96,7.78,Industrial Filler C
+PRC-0053,Rotary Kiln Calcination,Chemical Solvents,113.8,93.7,14.38,19.37,7.53,8.22,49.5,4.13,Standard Recycled B
+PRC-0054,De-inking & Dispersion Pulping,Ferrous Metals,247.1,85.8,22.27,28.0,15.39,12.73,78.39,4.81,Industrial Filler C
+PRC-0055,Thin Film Vacuum Distillation,Mineral Byproducts,39.6,86.3,67.85,39.37,38.27,38.77,184.26,2.2,Standard Recycled B
+PRC-0056,Rotary Drum Composting & Pelletizing,Fibrous Materials,260.6,79.6,10.1,8.5,6.49,5.77,30.86,1.51,Industrial Filler C
+PRC-0057,Rotary Kiln Calcination,Fibrous Materials,195.3,97.7,16.02,21.57,8.39,9.15,55.13,7.41,Industrial Filler C
+PRC-0058,Rotary Kiln Calcination,Ferrous Metals,250.0,95.3,18.24,24.57,9.55,10.42,62.78,7.21,Prime Recycled A+
+PRC-0059,Mechanical Granulation & Washing,Fibrous Materials,16.2,95.0,24.07,29.09,16.66,13.75,83.57,6.05,Prime Recycled A+
+PRC-0060,Hydrometallurgical Dissolution,Non-Ferrous Metals,154.4,92.8,110.11,51.91,57.02,62.92,281.96,7.31,Standard Recycled B
+PRC-0061,Thin Film Vacuum Distillation,Mineral Byproducts,77.4,87.0,72.29,41.95,40.78,41.31,196.33,4.18,Prime Recycled A+
+PRC-0062,Hydrometallurgical Dissolution,Mineral Byproducts,59.4,95.4,108.41,51.11,56.14,61.95,277.61,6.7,Industrial Filler C
+PRC-0063,Mechanical Granulation & Washing,Fibrous Materials,243.0,92.0,27.47,33.2,19.01,15.69,95.37,7.89,Industrial Filler C
+PRC-0064,Induction Furnace Re-melting,Mineral Byproducts,101.3,93.0,36.45,57.28,20.54,20.83,135.1,5.86,Prime Recycled A+
+PRC-0065,Mechanical Granulation & Washing,Non-Ferrous Metals,49.5,89.8,19.49,23.55,13.49,11.13,67.66,6.87,Prime Recycled A+
+PRC-0066,Melt Filtration & Pelletizing,Polymers,135.2,88.0,41.62,39.77,25.97,23.78,131.14,4.14,Industrial Filler C
+PRC-0067,Induction Furnace Re-melting,Non-Ferrous Metals,74.4,94.5,38.01,59.73,21.42,21.72,140.88,5.5,Standard Recycled B
+PRC-0068,Mechanical Granulation & Washing,Polymers,157.5,91.0,25.52,30.85,17.67,14.58,88.62,3.07,Standard Recycled B
+PRC-0069,Thin Film Vacuum Distillation,Polymers,135.5,88.6,78.57,45.59,44.32,44.9,213.38,7.63,Industrial Filler C
+PRC-0070,Rotary Drum Composting & Pelletizing,Mineral Byproducts,26.0,81.9,12.23,10.29,7.86,6.99,37.37,7.81,Standard Recycled B
+PRC-0071,Induction Furnace Re-melting,Polymers,84.9,97.3,41.1,64.58,23.16,23.48,152.32,5.81,Prime Recycled A+
+PRC-0072,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,83.8,85.4,9.82,8.27,6.31,5.61,30.01,1.45,Standard Recycled B
+PRC-0073,Rotary Drum Composting & Pelletizing,Mineral Byproducts,42.1,83.3,9.18,7.73,5.9,5.25,28.06,5.53,Industrial Filler C
+PRC-0074,Mechanical Granulation & Washing,Mineral Byproducts,34.7,89.8,27.85,33.67,19.28,15.91,96.71,3.21,Industrial Filler C
+PRC-0075,Thin Film Vacuum Distillation,Fibrous Materials,201.3,84.8,79.89,46.35,45.07,45.65,216.96,5.48,Industrial Filler C
+PRC-0076,Rotary Drum Composting & Pelletizing,Mineral Byproducts,98.6,79.6,9.01,7.59,5.79,5.15,27.54,3.32,Standard Recycled B
+PRC-0077,Thin Film Vacuum Distillation,Ferrous Metals,291.0,85.0,61.01,35.4,34.41,34.86,165.68,4.72,Prime Recycled A+
+PRC-0078,Mechanical Granulation & Washing,Chemical Solvents,244.9,94.8,22.86,27.64,15.83,13.06,79.39,6.84,Prime Recycled A+
+PRC-0079,Induction Furnace Re-melting,Non-Ferrous Metals,261.7,95.6,35.54,55.85,20.03,20.31,131.73,4.8,Industrial Filler C
+PRC-0080,Rotary Drum Composting & Pelletizing,Polymers,43.9,79.5,11.5,9.68,7.39,6.57,35.14,6.6,Industrial Filler C
+PRC-0081,Mechanical Granulation & Washing,Non-Ferrous Metals,241.4,91.5,23.32,28.19,16.15,13.33,80.99,6.37,Industrial Filler C
+PRC-0082,De-inking & Dispersion Pulping,Polymers,134.3,80.7,21.25,26.72,14.68,12.14,74.79,4.38,Industrial Filler C
+PRC-0083,Thin Film Vacuum Distillation,Polymers,89.9,91.1,59.84,34.72,33.76,34.19,162.51,3.81,Standard Recycled B
+PRC-0084,Hydrometallurgical Dissolution,Ferrous Metals,49.5,91.6,118.84,56.02,61.54,67.91,304.31,5.36,Industrial Filler C
+PRC-0085,Hydrometallurgical Dissolution,Fibrous Materials,121.4,92.3,100.79,47.51,52.19,57.59,258.08,1.69,Industrial Filler C
+PRC-0086,Rotary Kiln Calcination,Polymers,174.5,94.1,15.92,21.44,8.34,9.1,54.8,2.28,Prime Recycled A+
+PRC-0087,Thin Film Vacuum Distillation,Polymers,160.4,84.6,58.32,33.84,32.9,33.32,158.38,5.03,Standard Recycled B
+PRC-0088,Mechanical Granulation & Washing,Ferrous Metals,106.1,90.2,22.1,26.71,15.3,12.63,76.74,4.71,Prime Recycled A+
+PRC-0089,Hydrometallurgical Dissolution,Mineral Byproducts,151.4,91.2,109.33,51.54,56.62,62.47,279.96,4.03,Industrial Filler C
+PRC-0090,Melt Filtration & Pelletizing,Ferrous Metals,259.5,86.5,39.74,37.97,24.8,22.71,125.22,6.75,Standard Recycled B
+PRC-0091,Melt Filtration & Pelletizing,Ferrous Metals,193.7,88.4,47.1,45.0,29.39,26.91,148.4,5.77,Prime Recycled A+
+PRC-0092,Induction Furnace Re-melting,Mineral Byproducts,27.2,93.7,38.98,61.26,21.97,22.28,144.49,4.08,Prime Recycled A+
+PRC-0093,De-inking & Dispersion Pulping,Fibrous Materials,253.4,82.1,19.37,24.35,13.38,11.07,68.17,7.82,Standard Recycled B
+PRC-0094,Thin Film Vacuum Distillation,Chemical Solvents,59.8,88.7,75.65,43.89,42.67,43.23,205.44,3.3,Prime Recycled A+
+PRC-0095,Thin Film Vacuum Distillation,Mineral Byproducts,33.9,85.1,74.39,43.16,41.96,42.51,202.02,7.71,Prime Recycled A+
+PRC-0096,Mechanical Granulation & Washing,Mineral Byproducts,95.0,93.1,22.7,27.44,15.72,12.97,78.83,8.4,Standard Recycled B
+PRC-0097,Induction Furnace Re-melting,Fibrous Materials,108.2,93.7,45.6,71.66,25.7,26.06,169.02,8.12,Industrial Filler C
+PRC-0098,Rotary Drum Composting & Pelletizing,Chemical Solvents,183.0,82.4,9.84,8.29,6.33,5.62,30.08,6.18,Industrial Filler C
+PRC-0099,Rotary Kiln Calcination,Polymers,212.1,99.3,15.25,20.55,7.99,8.72,52.51,5.09,Industrial Filler C
+PRC-0100,Melt Filtration & Pelletizing,Non-Ferrous Metals,281.2,91.6,41.59,39.74,25.95,23.77,131.05,5.54,Prime Recycled A+
+PRC-0101,De-inking & Dispersion Pulping,Non-Ferrous Metals,273.6,84.5,23.5,29.54,16.24,13.43,82.71,3.74,Standard Recycled B
+PRC-0102,Hydrometallurgical Dissolution,Fibrous Materials,207.7,92.4,115.67,54.53,59.9,66.1,296.2,5.56,Industrial Filler C
+PRC-0103,Hydrometallurgical Dissolution,Ferrous Metals,243.6,95.3,113.42,53.47,58.73,64.81,290.43,2.59,Industrial Filler C
+PRC-0104,De-inking & Dispersion Pulping,Fibrous Materials,106.5,86.1,21.85,27.47,15.1,12.49,76.91,5.45,Prime Recycled A+
+PRC-0105,Melt Filtration & Pelletizing,Non-Ferrous Metals,197.0,86.9,49.87,47.65,31.12,28.5,157.14,6.97,Standard Recycled B
+PRC-0106,Rotary Kiln Calcination,Mineral Byproducts,121.9,95.2,17.71,23.86,9.28,10.12,60.97,6.43,Industrial Filler C
+PRC-0107,Rotary Drum Composting & Pelletizing,Ferrous Metals,87.6,79.0,10.44,8.79,6.71,5.96,31.9,2.11,Standard Recycled B
+PRC-0108,Thin Film Vacuum Distillation,Ferrous Metals,246.4,86.3,58.1,33.71,32.78,33.2,157.79,4.81,Industrial Filler C
+PRC-0109,Induction Furnace Re-melting,Mineral Byproducts,71.8,91.9,40.6,63.79,22.88,23.2,150.47,4.32,Standard Recycled B
+PRC-0110,Melt Filtration & Pelletizing,Mineral Byproducts,104.2,86.5,45.52,43.49,28.41,26.01,143.43,2.1,Prime Recycled A+
+PRC-0111,Mechanical Granulation & Washing,Non-Ferrous Metals,45.6,92.2,27.05,32.69,18.72,15.46,93.92,2.13,Prime Recycled A+
+PRC-0112,Thin Film Vacuum Distillation,Chemical Solvents,176.5,84.6,63.61,36.91,35.88,36.35,172.75,3.66,Industrial Filler C
+PRC-0113,Induction Furnace Re-melting,Ferrous Metals,80.7,95.8,37.1,58.3,20.91,21.2,137.51,5.37,Standard Recycled B
+PRC-0114,De-inking & Dispersion Pulping,Ferrous Metals,21.5,84.6,22.84,28.71,15.78,13.05,80.38,6.77,Prime Recycled A+
+PRC-0115,Thin Film Vacuum Distillation,Fibrous Materials,20.0,85.6,63.56,36.88,35.85,36.32,172.61,5.37,Industrial Filler C
+PRC-0116,Induction Furnace Re-melting,Polymers,42.3,97.4,45.19,71.02,25.47,25.82,167.5,2.81,Standard Recycled B
+PRC-0117,Rotary Kiln Calcination,Ferrous Metals,94.6,92.5,17.74,23.89,9.29,10.14,61.06,6.1,Standard Recycled B
+PRC-0118,Thin Film Vacuum Distillation,Ferrous Metals,43.6,85.1,70.19,40.73,39.6,40.11,190.63,6.4,Standard Recycled B
+PRC-0119,Rotary Kiln Calcination,Mineral Byproducts,257.4,97.8,16.84,22.68,8.82,9.62,57.96,1.37,Standard Recycled B
+PRC-0120,Hydrometallurgical Dissolution,Mineral Byproducts,139.4,96.6,117.87,55.57,61.04,67.35,301.83,3.7,Prime Recycled A+
+PRC-0121,Rotary Drum Composting & Pelletizing,Mineral Byproducts,253.9,82.7,10.32,8.69,6.63,5.9,31.54,3.92,Industrial Filler C
+PRC-0122,Melt Filtration & Pelletizing,Chemical Solvents,209.7,86.7,47.7,45.58,29.77,27.26,150.31,4.15,Prime Recycled A+
+PRC-0123,De-inking & Dispersion Pulping,Non-Ferrous Metals,85.9,82.5,19.08,23.99,13.18,10.9,67.15,2.89,Industrial Filler C
+PRC-0124,Rotary Drum Composting & Pelletizing,Chemical Solvents,281.6,80.2,12.1,10.18,7.78,6.91,36.97,6.29,Standard Recycled B
+PRC-0125,Mechanical Granulation & Washing,Non-Ferrous Metals,117.5,88.6,22.88,27.65,15.84,13.07,79.44,4.38,Standard Recycled B
+PRC-0126,Thin Film Vacuum Distillation,Non-Ferrous Metals,114.2,86.4,60.45,35.08,34.1,34.55,164.18,7.85,Standard Recycled B
+PRC-0127,Rotary Drum Composting & Pelletizing,Ferrous Metals,258.3,83.0,8.95,7.53,5.75,5.11,27.34,5.57,Prime Recycled A+
+PRC-0128,Mechanical Granulation & Washing,Non-Ferrous Metals,28.7,90.1,28.25,34.15,19.56,16.14,98.1,6.36,Prime Recycled A+
+PRC-0129,Melt Filtration & Pelletizing,Fibrous Materials,29.3,86.1,47.96,45.82,29.93,27.4,151.11,8.0,Standard Recycled B
+PRC-0130,Rotary Kiln Calcination,Mineral Byproducts,94.4,98.9,14.22,19.15,7.45,8.12,48.94,2.87,Standard Recycled B
+PRC-0131,Rotary Kiln Calcination,Ferrous Metals,263.5,96.8,15.56,20.95,8.15,8.89,53.55,5.38,Industrial Filler C
+PRC-0132,Rotary Kiln Calcination,Mineral Byproducts,283.5,98.8,14.19,19.11,7.43,8.11,48.84,2.92,Prime Recycled A+
+PRC-0133,Melt Filtration & Pelletizing,Polymers,91.7,91.0,38.37,36.66,23.94,21.92,120.89,5.1,Standard Recycled B
+PRC-0134,De-inking & Dispersion Pulping,Ferrous Metals,167.1,81.8,21.93,27.57,15.15,12.53,77.18,6.94,Standard Recycled B
+PRC-0135,Rotary Kiln Calcination,Fibrous Materials,246.8,96.0,17.0,22.9,8.91,9.71,58.52,7.73,Standard Recycled B
+PRC-0136,Rotary Kiln Calcination,Mineral Byproducts,59.4,93.4,13.48,18.15,7.06,7.7,46.39,7.49,Standard Recycled B
+PRC-0137,Induction Furnace Re-melting,Mineral Byproducts,64.9,92.3,39.85,62.62,22.46,22.77,147.7,3.01,Industrial Filler C
+PRC-0138,Mechanical Granulation & Washing,Mineral Byproducts,53.7,90.5,19.95,24.11,13.81,11.4,69.27,5.06,Standard Recycled B
+PRC-0139,Thin Film Vacuum Distillation,Chemical Solvents,130.1,88.2,73.04,42.38,41.2,41.73,198.35,8.22,Industrial Filler C
+PRC-0140,De-inking & Dispersion Pulping,Fibrous Materials,219.7,85.7,22.42,28.18,15.49,12.81,78.9,6.69,Industrial Filler C
+PRC-0141,Thin Film Vacuum Distillation,Mineral Byproducts,51.0,84.8,62.57,36.3,35.3,35.75,169.92,1.74,Standard Recycled B
+PRC-0142,Induction Furnace Re-melting,Mineral Byproducts,124.0,93.6,34.5,54.22,19.45,19.72,127.89,1.37,Standard Recycled B
+PRC-0143,Hydrometallurgical Dissolution,Ferrous Metals,139.1,95.0,112.71,53.14,58.37,64.41,288.63,2.27,Industrial Filler C
+PRC-0144,Rotary Kiln Calcination,Non-Ferrous Metals,128.0,93.5,16.31,21.97,8.54,9.32,56.14,7.77,Standard Recycled B
+PRC-0145,Induction Furnace Re-melting,Mineral Byproducts,218.2,94.1,40.22,63.2,22.67,22.98,149.07,2.69,Prime Recycled A+
+PRC-0146,Thin Film Vacuum Distillation,Ferrous Metals,285.1,90.8,84.21,48.86,47.5,48.12,228.69,7.94,Standard Recycled B
+PRC-0147,De-inking & Dispersion Pulping,Mineral Byproducts,274.2,86.7,16.77,21.08,11.59,9.58,59.02,7.57,Prime Recycled A+
+PRC-0148,Induction Furnace Re-melting,Fibrous Materials,172.2,91.8,38.19,60.01,21.52,21.82,141.54,8.36,Standard Recycled B
+PRC-0149,Melt Filtration & Pelletizing,Ferrous Metals,103.4,89.0,43.36,41.42,27.05,24.77,136.6,1.28,Prime Recycled A+
+PRC-0150,Rotary Kiln Calcination,Fibrous Materials,91.8,92.7,16.87,22.73,8.84,9.64,58.08,2.8,Industrial Filler C
+PRC-0151,De-inking & Dispersion Pulping,Mineral Byproducts,110.2,84.8,16.55,20.8,11.43,9.46,58.24,3.73,Standard Recycled B
+PRC-0152,Induction Furnace Re-melting,Fibrous Materials,181.9,97.7,38.39,60.33,21.64,21.94,142.3,6.74,Standard Recycled B
+PRC-0153,Mechanical Granulation & Washing,Fibrous Materials,222.7,92.5,25.4,30.7,17.59,14.51,88.2,1.69,Prime Recycled A+
+PRC-0154,Thin Film Vacuum Distillation,Chemical Solvents,140.4,89.6,67.03,38.89,37.81,38.3,182.03,3.15,Prime Recycled A+
+PRC-0155,Hydrometallurgical Dissolution,Mineral Byproducts,93.6,92.0,86.95,40.99,45.03,49.69,222.66,1.52,Prime Recycled A+
+PRC-0156,Rotary Kiln Calcination,Fibrous Materials,70.2,98.1,13.64,18.37,7.14,7.79,46.94,7.65,Standard Recycled B
+PRC-0157,Induction Furnace Re-melting,Ferrous Metals,15.2,92.0,47.98,75.39,27.04,27.42,177.83,7.47,Standard Recycled B
+PRC-0158,Rotary Drum Composting & Pelletizing,Ferrous Metals,148.5,85.4,11.42,9.61,7.34,6.52,34.89,7.95,Standard Recycled B
+PRC-0159,Melt Filtration & Pelletizing,Mineral Byproducts,246.3,87.9,38.59,36.87,24.08,22.05,121.59,6.51,Standard Recycled B
+PRC-0160,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,179.5,82.3,12.08,10.17,7.76,6.9,36.91,7.78,Industrial Filler C
+PRC-0161,De-inking & Dispersion Pulping,Non-Ferrous Metals,165.1,85.2,21.23,26.68,14.66,12.13,74.7,7.3,Industrial Filler C
+PRC-0162,Induction Furnace Re-melting,Ferrous Metals,79.5,91.7,45.14,70.93,25.44,25.79,167.3,4.73,Standard Recycled B
+PRC-0163,Induction Furnace Re-melting,Chemical Solvents,297.5,91.9,40.41,63.5,22.78,23.09,149.78,5.52,Standard Recycled B
+PRC-0164,Melt Filtration & Pelletizing,Fibrous Materials,78.7,91.0,51.61,49.31,32.2,29.49,162.61,7.63,Prime Recycled A+
+PRC-0165,Rotary Drum Composting & Pelletizing,Polymers,213.8,82.0,11.88,10.0,7.64,6.79,36.31,4.21,Standard Recycled B
+PRC-0166,Thin Film Vacuum Distillation,Non-Ferrous Metals,38.1,85.6,73.48,42.63,41.45,41.99,199.55,4.71,Industrial Filler C
+PRC-0167,Melt Filtration & Pelletizing,Polymers,139.2,91.2,50.75,48.49,31.67,29.0,159.91,2.32,Standard Recycled B
+PRC-0168,Mechanical Granulation & Washing,Non-Ferrous Metals,48.7,90.1,22.37,27.05,15.49,12.79,77.7,7.62,Standard Recycled B
+PRC-0169,Thin Film Vacuum Distillation,Mineral Byproducts,137.6,86.1,74.08,42.98,41.79,42.33,201.18,2.98,Prime Recycled A+
+PRC-0170,De-inking & Dispersion Pulping,Non-Ferrous Metals,184.1,86.5,17.59,22.11,12.15,10.05,61.9,1.93,Prime Recycled A+
+PRC-0171,Mechanical Granulation & Washing,Mineral Byproducts,155.4,89.1,20.7,25.03,14.33,11.83,71.89,8.28,Industrial Filler C
+PRC-0172,Rotary Kiln Calcination,Polymers,149.3,92.7,18.33,24.69,9.6,10.47,63.09,3.33,Standard Recycled B
+PRC-0173,De-inking & Dispersion Pulping,Polymers,26.5,86.8,21.49,27.02,14.85,12.28,75.64,3.61,Prime Recycled A+
+PRC-0174,Melt Filtration & Pelletizing,Fibrous Materials,15.1,92.0,54.48,52.05,34.0,31.13,171.66,6.96,Standard Recycled B
+PRC-0175,Rotary Drum Composting & Pelletizing,Fibrous Materials,98.1,84.4,8.75,7.37,5.63,5.0,26.75,1.72,Industrial Filler C
+PRC-0176,Induction Furnace Re-melting,Mineral Byproducts,187.8,93.3,34.86,54.78,19.65,19.92,129.21,5.9,Industrial Filler C
+PRC-0177,Melt Filtration & Pelletizing,Ferrous Metals,211.4,85.7,45.87,43.83,28.63,26.21,144.54,7.42,Industrial Filler C
+PRC-0178,Rotary Kiln Calcination,Mineral Byproducts,117.2,96.1,16.58,22.33,8.69,9.47,57.07,3.34,Industrial Filler C
+PRC-0179,Thin Film Vacuum Distillation,Ferrous Metals,241.4,90.4,69.42,40.28,39.16,39.67,188.53,6.06,Prime Recycled A+
+PRC-0180,Hydrometallurgical Dissolution,Chemical Solvents,59.2,91.1,101.38,47.79,52.5,57.93,259.6,5.49,Prime Recycled A+
+PRC-0181,Rotary Kiln Calcination,Mineral Byproducts,50.9,97.6,13.13,17.68,6.88,7.5,45.19,3.26,Standard Recycled B
+PRC-0182,De-inking & Dispersion Pulping,Chemical Solvents,152.3,83.4,20.82,26.18,14.39,11.9,73.29,7.99,Industrial Filler C
+PRC-0183,Induction Furnace Re-melting,Ferrous Metals,270.2,96.1,47.16,74.11,26.58,26.95,174.8,3.86,Standard Recycled B
+PRC-0184,Hydrometallurgical Dissolution,Polymers,23.9,96.5,96.83,45.65,50.14,55.33,247.95,3.04,Prime Recycled A+
+PRC-0185,Rotary Drum Composting & Pelletizing,Mineral Byproducts,238.4,84.5,10.15,8.54,6.52,5.8,31.01,4.48,Standard Recycled B
+PRC-0186,Thin Film Vacuum Distillation,Fibrous Materials,262.4,85.8,75.99,44.09,42.86,43.42,206.36,7.54,Prime Recycled A+
+PRC-0187,Induction Furnace Re-melting,Mineral Byproducts,264.5,93.8,39.13,61.49,22.05,22.36,145.03,1.51,Prime Recycled A+
+PRC-0188,Hydrometallurgical Dissolution,Mineral Byproducts,287.8,96.9,103.4,48.75,53.55,59.09,264.79,6.46,Standard Recycled B
+PRC-0189,Mechanical Granulation & Washing,Chemical Solvents,117.8,90.9,26.35,31.85,18.24,15.06,91.5,5.69,Standard Recycled B
+PRC-0190,Mechanical Granulation & Washing,Fibrous Materials,72.5,89.5,20.29,24.53,14.05,11.59,70.46,6.17,Industrial Filler C
+PRC-0191,Induction Furnace Re-melting,Fibrous Materials,298.2,95.8,40.9,64.27,23.05,23.37,151.59,5.67,Standard Recycled B
+PRC-0192,Mechanical Granulation & Washing,Chemical Solvents,183.4,90.5,23.48,28.38,16.25,13.42,81.53,8.48,Standard Recycled B
+PRC-0193,Mechanical Granulation & Washing,Polymers,131.1,92.9,21.93,26.5,15.18,12.53,76.14,6.98,Standard Recycled B
+PRC-0194,Thin Film Vacuum Distillation,Fibrous Materials,178.0,91.0,83.38,48.38,47.03,47.64,226.43,7.29,Prime Recycled A+
+PRC-0195,Rotary Drum Composting & Pelletizing,Chemical Solvents,257.9,84.2,9.37,7.89,6.02,5.35,28.63,6.08,Industrial Filler C
+PRC-0196,Induction Furnace Re-melting,Polymers,166.3,91.8,38.81,60.98,21.87,22.17,143.83,8.15,Standard Recycled B
+PRC-0197,Hydrometallurgical Dissolution,Mineral Byproducts,28.6,91.0,98.86,46.61,51.2,56.49,253.16,7.06,Industrial Filler C
+PRC-0198,Thin Film Vacuum Distillation,Chemical Solvents,241.5,89.0,58.46,33.92,32.98,33.4,158.76,3.44,Industrial Filler C
+PRC-0199,Mechanical Granulation & Washing,Fibrous Materials,75.8,93.1,23.86,28.84,16.52,13.63,82.85,3.3,Prime Recycled A+
+PRC-0200,Hydrometallurgical Dissolution,Mineral Byproducts,174.8,92.8,119.58,56.38,61.93,68.33,306.22,5.18,Prime Recycled A+
+PRC-0201,Mechanical Granulation & Washing,Polymers,108.7,90.2,25.57,30.91,17.7,14.61,88.79,4.7,Prime Recycled A+
+PRC-0202,Rotary Kiln Calcination,Chemical Solvents,88.6,97.1,17.97,24.2,9.41,10.27,61.85,6.1,Standard Recycled B
+PRC-0203,Rotary Kiln Calcination,Ferrous Metals,222.8,95.0,17.82,24.01,9.34,10.18,61.35,6.79,Standard Recycled B
+PRC-0204,Induction Furnace Re-melting,Chemical Solvents,171.4,92.0,48.09,75.57,27.11,27.48,178.25,8.37,Prime Recycled A+
+PRC-0205,Mechanical Granulation & Washing,Polymers,236.9,94.1,28.02,33.86,19.4,16.01,97.29,8.09,Prime Recycled A+
+PRC-0206,Melt Filtration & Pelletizing,Non-Ferrous Metals,49.6,90.9,50.57,48.32,31.56,28.9,159.35,6.89,Standard Recycled B
+PRC-0207,Melt Filtration & Pelletizing,Fibrous Materials,94.3,86.1,45.61,43.58,28.46,26.06,143.71,6.96,Standard Recycled B
+PRC-0208,Rotary Kiln Calcination,Ferrous Metals,170.4,94.3,14.78,19.9,7.74,8.44,50.86,1.33,Industrial Filler C
+PRC-0209,Melt Filtration & Pelletizing,Ferrous Metals,56.6,86.6,54.55,52.12,34.04,31.17,171.88,7.15,Industrial Filler C
+PRC-0210,Hydrometallurgical Dissolution,Chemical Solvents,115.1,92.9,102.06,48.12,52.85,58.32,261.35,4.04,Standard Recycled B
+PRC-0211,Melt Filtration & Pelletizing,Mineral Byproducts,75.5,86.8,51.31,49.03,32.02,29.32,161.68,5.85,Industrial Filler C
+PRC-0212,Melt Filtration & Pelletizing,Chemical Solvents,79.6,90.1,54.27,51.85,33.86,31.01,170.99,7.86,Standard Recycled B
+PRC-0213,Rotary Drum Composting & Pelletizing,Chemical Solvents,120.1,84.8,9.85,8.29,6.33,5.63,30.1,1.47,Prime Recycled A+
+PRC-0214,Mechanical Granulation & Washing,Polymers,296.5,95.0,24.53,29.66,16.98,14.02,85.19,5.94,Standard Recycled B
+PRC-0215,Mechanical Granulation & Washing,Mineral Byproducts,39.3,94.4,28.16,34.04,19.5,16.09,97.79,5.54,Industrial Filler C
+PRC-0216,Melt Filtration & Pelletizing,Mineral Byproducts,155.9,92.5,47.56,45.44,29.68,27.18,149.86,6.5,Standard Recycled B
+PRC-0217,Melt Filtration & Pelletizing,Polymers,239.1,90.0,48.12,45.98,30.03,27.5,151.63,3.0,Industrial Filler C
+PRC-0218,Thin Film Vacuum Distillation,Polymers,30.7,86.6,66.02,38.31,37.24,37.73,179.3,8.24,Prime Recycled A+
+PRC-0219,Induction Furnace Re-melting,Ferrous Metals,95.0,97.4,45.29,71.16,25.53,25.88,167.86,8.36,Industrial Filler C
+PRC-0220,De-inking & Dispersion Pulping,Non-Ferrous Metals,225.5,83.3,16.94,21.3,11.7,9.68,59.62,1.39,Standard Recycled B
+PRC-0221,De-inking & Dispersion Pulping,Polymers,262.8,87.0,17.79,22.36,12.29,10.16,62.6,5.6,Prime Recycled A+
+PRC-0222,De-inking & Dispersion Pulping,Non-Ferrous Metals,233.9,82.7,17.24,21.67,11.91,9.85,60.67,2.1,Industrial Filler C
+PRC-0223,Hydrometallurgical Dissolution,Polymers,81.0,92.4,106.12,50.03,54.96,60.64,271.75,7.34,Industrial Filler C
+PRC-0224,Melt Filtration & Pelletizing,Fibrous Materials,281.5,91.6,51.39,49.1,32.07,29.37,161.93,5.19,Industrial Filler C
+PRC-0225,Induction Furnace Re-melting,Mineral Byproducts,229.4,91.8,34.27,53.86,19.32,19.58,127.03,7.91,Standard Recycled B
+PRC-0226,Melt Filtration & Pelletizing,Non-Ferrous Metals,226.2,86.5,48.7,46.53,30.39,27.83,153.45,1.89,Industrial Filler C
+PRC-0227,Mechanical Granulation & Washing,Mineral Byproducts,27.1,94.2,20.31,24.55,14.06,11.61,70.53,4.16,Prime Recycled A+
+PRC-0228,Induction Furnace Re-melting,Fibrous Materials,270.1,93.2,35.17,55.27,19.82,20.1,130.36,3.64,Prime Recycled A+
+PRC-0229,Melt Filtration & Pelletizing,Polymers,149.0,90.6,48.23,46.08,30.09,27.56,151.96,2.12,Industrial Filler C
+PRC-0230,Hydrometallurgical Dissolution,Polymers,209.2,96.6,122.09,57.56,63.23,69.77,312.65,5.41,Industrial Filler C
+PRC-0231,Hydrometallurgical Dissolution,Ferrous Metals,31.9,92.0,102.61,48.37,53.14,58.64,262.76,6.07,Prime Recycled A+
+PRC-0232,Induction Furnace Re-melting,Mineral Byproducts,292.5,94.4,38.03,59.76,21.43,21.73,140.95,5.42,Standard Recycled B
+PRC-0233,Hydrometallurgical Dissolution,Polymers,216.5,92.3,107.46,50.66,55.65,61.41,275.18,5.62,Prime Recycled A+
+PRC-0234,Melt Filtration & Pelletizing,Ferrous Metals,227.8,90.3,44.28,42.31,27.63,25.31,139.53,5.41,Industrial Filler C
+PRC-0235,Melt Filtration & Pelletizing,Ferrous Metals,52.7,85.8,54.11,51.7,33.77,30.92,170.5,8.49,Industrial Filler C
+PRC-0236,Mechanical Granulation & Washing,Chemical Solvents,127.5,95.3,25.99,31.42,17.99,14.85,90.25,3.22,Prime Recycled A+
+PRC-0237,Mechanical Granulation & Washing,Chemical Solvents,46.6,93.4,25.27,30.55,17.49,14.44,87.75,4.22,Standard Recycled B
+PRC-0238,Hydrometallurgical Dissolution,Ferrous Metals,221.4,96.0,100.83,47.53,52.21,57.61,258.18,7.54,Standard Recycled B
+PRC-0239,Thin Film Vacuum Distillation,Fibrous Materials,208.9,87.6,68.35,39.66,38.56,39.06,185.63,2.67,Industrial Filler C
+PRC-0240,Rotary Kiln Calcination,Non-Ferrous Metals,68.6,97.2,13.71,18.47,7.18,7.83,47.19,8.11,Prime Recycled A+
+PRC-0241,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,139.7,80.3,10.25,8.63,6.59,5.86,31.33,4.36,Prime Recycled A+
+PRC-0242,Mechanical Granulation & Washing,Polymers,228.3,92.2,26.45,31.97,18.31,15.11,91.84,2.69,Prime Recycled A+
+PRC-0243,Induction Furnace Re-melting,Non-Ferrous Metals,65.5,96.9,34.89,54.83,19.67,19.94,129.33,4.65,Industrial Filler C
+PRC-0244,Melt Filtration & Pelletizing,Non-Ferrous Metals,101.4,87.1,47.45,45.34,29.61,27.11,149.51,2.67,Standard Recycled B
+PRC-0245,Rotary Drum Composting & Pelletizing,Non-Ferrous Metals,60.7,80.0,12.11,10.19,7.78,6.92,37.0,7.81,Prime Recycled A+
+PRC-0246,Hydrometallurgical Dissolution,Mineral Byproducts,77.4,97.1,108.59,51.19,56.24,62.05,278.07,4.92,Prime Recycled A+
+PRC-0247,Melt Filtration & Pelletizing,Non-Ferrous Metals,163.8,90.3,41.87,40.01,26.13,23.93,131.94,3.18,Industrial Filler C
+PRC-0248,Induction Furnace Re-melting,Polymers,32.9,98.2,44.22,69.49,24.92,25.27,163.9,1.98,Standard Recycled B
+PRC-0249,Induction Furnace Re-melting,Chemical Solvents,280.4,97.5,45.19,71.02,25.47,25.83,167.51,5.39,Industrial Filler C
+PRC-0250,Rotary Kiln Calcination,Fibrous Materials,16.0,99.2,16.18,21.8,8.48,9.25,55.71,3.59,Industrial Filler C
+PRC-0251,Thin Film Vacuum Distillation,Polymers,152.1,85.8,73.52,42.66,41.47,42.01,199.66,6.55,Industrial Filler C
+PRC-0252,Thin Film Vacuum Distillation,Non-Ferrous Metals,182.1,88.9,64.87,37.64,36.59,37.07,176.17,6.09,Industrial Filler C
+PRC-0253,De-inking & Dispersion Pulping,Mineral Byproducts,193.0,86.7,17.1,21.5,11.82,9.77,60.19,3.57,Standard Recycled B
+PRC-0254,De-inking & Dispersion Pulping,Ferrous Metals,166.8,84.0,19.99,25.13,13.81,11.42,70.35,4.35,Industrial Filler C
+PRC-0255,Mechanical Granulation & Washing,Polymers,176.1,89.5,25.61,30.96,17.73,14.64,88.94,4.2,Prime Recycled A+
+PRC-0256,Hydrometallurgical Dissolution,Fibrous Materials,298.8,91.0,101.61,47.9,52.62,58.06,260.19,6.17,Industrial Filler C
+PRC-0257,Rotary Drum Composting & Pelletizing,Ferrous Metals,225.3,80.0,11.15,9.38,7.17,6.37,34.07,1.91,Standard Recycled B
+PRC-0258,Mechanical Granulation & Washing,Mineral Byproducts,49.3,90.5,27.69,33.48,19.17,15.82,96.16,5.5,Standard Recycled B
+PRC-0259,Hydrometallurgical Dissolution,Ferrous Metals,189.4,91.2,86.96,41.0,45.04,49.69,222.69,3.03,Industrial Filler C
+PRC-0260,Hydrometallurgical Dissolution,Chemical Solvents,94.0,91.7,85.03,40.09,44.03,48.59,217.74,6.73,Industrial Filler C
+PRC-0261,Mechanical Granulation & Washing,Mineral Byproducts,247.9,90.0,27.77,33.56,19.22,15.87,96.42,4.21,Standard Recycled B
+PRC-0262,Melt Filtration & Pelletizing,Fibrous Materials,80.4,89.5,38.74,37.01,24.17,22.14,122.06,1.2,Industrial Filler C
+PRC-0263,De-inking & Dispersion Pulping,Mineral Byproducts,173.5,81.7,23.56,29.62,16.28,13.46,82.92,6.59,Industrial Filler C
+PRC-0264,Mechanical Granulation & Washing,Ferrous Metals,64.0,89.6,25.41,30.72,17.59,14.52,88.24,6.58,Industrial Filler C
+PRC-0265,Rotary Kiln Calcination,Ferrous Metals,71.3,94.6,13.65,18.38,7.15,7.8,46.98,1.65,Standard Recycled B
+PRC-0266,Hydrometallurgical Dissolution,Polymers,48.6,96.9,107.55,50.7,55.7,61.46,275.41,2.69,Industrial Filler C
+PRC-0267,Induction Furnace Re-melting,Mineral Byproducts,58.9,91.9,45.58,71.63,25.69,26.05,168.95,7.78,Standard Recycled B
+PRC-0268,Thin Film Vacuum Distillation,Non-Ferrous Metals,25.0,85.7,58.22,33.78,32.84,33.27,158.11,7.35,Standard Recycled B
+PRC-0269,Melt Filtration & Pelletizing,Ferrous Metals,75.4,86.6,38.67,36.95,24.13,22.1,121.85,1.99,Prime Recycled A+
+PRC-0270,Rotary Kiln Calcination,Fibrous Materials,218.4,98.7,14.06,18.94,7.36,8.03,48.39,5.08,Industrial Filler C
+PRC-0271,De-inking & Dispersion Pulping,Ferrous Metals,251.2,84.7,23.19,29.15,16.02,13.25,81.61,6.02,Prime Recycled A+
+PRC-0272,Rotary Drum Composting & Pelletizing,Fibrous Materials,253.5,81.6,10.0,8.41,6.43,5.71,30.55,3.5,Industrial Filler C
+PRC-0273,Hydrometallurgical Dissolution,Polymers,70.9,92.6,119.61,56.39,61.94,68.35,306.29,6.84,Standard Recycled B
+PRC-0274,Melt Filtration & Pelletizing,Polymers,242.0,86.4,52.5,50.16,32.76,30.0,165.42,1.59,Industrial Filler C
+PRC-0275,Melt Filtration & Pelletizing,Mineral Byproducts,274.2,89.6,46.99,44.89,29.32,26.85,148.05,6.58,Prime Recycled A+
+PRC-0276,Mechanical Granulation & Washing,Fibrous Materials,264.6,94.1,24.05,29.07,16.65,13.74,83.51,2.96,Prime Recycled A+
+PRC-0277,Melt Filtration & Pelletizing,Fibrous Materials,38.8,89.2,41.41,39.57,25.84,23.66,130.48,1.88,Standard Recycled B
+PRC-0278,De-inking & Dispersion Pulping,Ferrous Metals,27.5,83.9,20.59,25.88,14.23,11.77,72.47,7.32,Prime Recycled A+
+PRC-0279,Hydrometallurgical Dissolution,Polymers,162.6,94.9,110.69,52.18,57.32,63.25,283.44,1.72,Industrial Filler C
+PRC-0280,Melt Filtration & Pelletizing,Non-Ferrous Metals,146.4,90.3,50.1,47.87,31.26,28.63,157.86,8.45,Standard Recycled B
+PRC-0281,Mechanical Granulation & Washing,Polymers,237.3,93.9,19.64,23.74,13.6,11.22,68.2,6.24,Industrial Filler C
+PRC-0282,Mechanical Granulation & Washing,Ferrous Metals,230.9,94.2,20.1,24.29,13.91,11.48,69.78,5.48,Prime Recycled A+
+PRC-0283,Hydrometallurgical Dissolution,Polymers,140.1,96.8,102.15,48.15,52.9,58.37,261.57,5.93,Prime Recycled A+
+PRC-0284,Mechanical Granulation & Washing,Non-Ferrous Metals,104.2,93.2,25.88,31.29,17.92,14.79,89.88,7.0,Industrial Filler C
+PRC-0285,Induction Furnace Re-melting,Non-Ferrous Metals,60.4,95.3,44.31,69.64,24.98,25.32,164.25,2.28,Industrial Filler C
+PRC-0286,Rotary Drum Composting & Pelletizing,Fibrous Materials,274.4,79.0,9.46,7.96,6.08,5.4,28.9,2.48,Standard Recycled B
+PRC-0287,Mechanical Granulation & Washing,Mineral Byproducts,26.5,91.5,22.2,26.83,15.37,12.68,77.08,1.39,Industrial Filler C
+PRC-0288,Mechanical Granulation & Washing,Non-Ferrous Metals,267.5,91.1,19.36,23.41,13.41,11.06,67.24,5.85,Prime Recycled A+
+PRC-0289,De-inking & Dispersion Pulping,Non-Ferrous Metals,166.1,83.3,21.94,27.58,15.16,12.54,77.22,5.31,Prime Recycled A+
+PRC-0290,Thin Film Vacuum Distillation,Non-Ferrous Metals,160.8,91.4,62.09,36.02,35.02,35.48,168.61,3.9,Prime Recycled A+
+PRC-0291,De-inking & Dispersion Pulping,Ferrous Metals,238.8,83.1,18.75,23.57,12.95,10.71,65.98,1.51,Industrial Filler C
+PRC-0292,Mechanical Granulation & Washing,Polymers,130.9,90.2,25.03,30.25,17.33,14.3,86.91,5.6,Industrial Filler C
+PRC-0293,Rotary Drum Composting & Pelletizing,Polymers,235.1,84.0,10.75,9.05,6.91,6.14,32.85,8.16,Industrial Filler C
+PRC-0294,Rotary Kiln Calcination,Polymers,91.3,92.8,13.23,17.83,6.93,7.56,45.55,2.09,Standard Recycled B
+PRC-0295,Induction Furnace Re-melting,Polymers,268.7,97.9,45.58,71.63,25.69,26.05,168.95,6.59,Standard Recycled B
+PRC-0296,Induction Furnace Re-melting,Chemical Solvents,65.6,98.1,47.54,74.71,26.8,27.17,176.22,4.84,Prime Recycled A+
+PRC-0297,Hydrometallurgical Dissolution,Ferrous Metals,165.6,90.9,98.12,46.26,50.81,56.07,251.26,3.15,Prime Recycled A+
+PRC-0298,Melt Filtration & Pelletizing,Mineral Byproducts,191.4,87.6,39.66,37.9,24.75,22.67,124.98,2.45,Industrial Filler C
+PRC-0299,Induction Furnace Re-melting,Ferrous Metals,20.9,97.7,39.0,61.29,21.98,22.29,144.56,6.72,Prime Recycled A+
+PRC-0300,De-inking & Dispersion Pulping,Fibrous Materials,137.8,81.2,21.92,27.56,15.15,12.53,77.16,8.21,Standard Recycled B

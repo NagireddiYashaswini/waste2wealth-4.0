@@ -1,0 +1,9 @@
+industry_sector,annual_waste_million_tons,major_byproducts,hazardous_pct,current_recovery_pct,primary_reuse_sector,reporting_agency
+Steel & Metallurgical,38.4,"Blast Furnace Slag, EAF Dust, Mill Scale, Sludge",18.2,64.0,"Cement, Road Construction, Sinter Plant",CPCB Annual Report 2022-23
+Automobile & Auto Components,8.6,"Metal stamping offcuts, Paint sludge, Coolant oil, Used foundry sand",24.5,72.0,"Secondary Aluminum/Steel Foundries, Energy recovery",CPCB / SIAM Report
+Chemical & Petrochemical,14.2,"Spent solvents, Distillation residues, Catalysts, Acid tar",62.0,38.5,"Solvent distillation, Refractory, Co-processing in Cement kilns",CPCB Hazardous Waste Rules Data
+Thermal Power & Cement,270.0,"Fly Ash, Bottom Ash, Lime Kiln Dust, Gypsum",2.1,81.3,"PPC Cement, Ready-mix concrete, Brick manufacturing, Embankments",Central Electricity Authority / CPCB
+Textile & Dyeing,6.8,"Cotton yarn waste, Fabric clippings, ETP sludge, Packaging film",14.8,46.0,"Non-woven insulation, Paper mills, Biomass briquettes",Ministry of Textiles / CPCB
+Paper & Pulp,11.5,"Black liquor solids, Lime sludge, De-inking sludge, Fiber reject",5.4,58.0,"Board making, Agricultural soil conditioner, Biomass boiler",CPCB Pulp & Paper Guidelines
+Electronics & Electrical,3.2,"PCB trims, Copper offcuts, Polycarbonate shells, Soldering dross",41.0,31.0,"Precious metal hydrometallurgy, Engineering plastics compounding",CPCB E-Waste Rules Monitor
+Food Processing & Agro-industrial,45.0,"Spent brewers grain, Bagasse, Fruit pulp, Whey permeate, Oil cake",0.0,61.0,"Animal feed, Anaerobic biogas digestion, Dietary fiber, Bio-fertilizer",Ministry of Food Processing / ICAR

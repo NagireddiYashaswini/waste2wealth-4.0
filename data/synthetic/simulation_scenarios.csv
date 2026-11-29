@@ -1,0 +1,51 @@
+scenario_id,scenario_name,scenario_description,production_level_multiplier,waste_generation_multiplier,transportation_cost_multiplier,recycled_material_demand_multiplier,circular_economy_subsidy_usd_ton,carbon_tax_usd_ton_co2,active_simulation_horizon_months
+SCEN-001,Baseline Industrial Operation,Standard operations without circular symbiosis mandates,1.0,1.0,1.0,1.0,0.0,30.0,36
+SCEN-002,30% Production Surge,Manufacturing ramp-up across all industrial corridors,1.3,1.25,1.05,1.15,0.0,0.0,24
+SCEN-003,Severe Logistics Fuel Inflation (+20%),Spike in freight and trucking diesel tariffs,0.98,1.0,1.2,0.95,0.0,0.0,24
+SCEN-004,Circular Economy ESG Subsidy,Government grants $25/ton subsidy on valorized secondary raw materials,1.05,1.0,0.95,1.5,25.0,0.0,12
+SCEN-005,Doubled Recycled Secondary Demand (2x),Mandatory 40% recycled content rule across packaging and automotive,1.1,1.0,1.0,2.0,15.0,15.0,36
+SCEN-006,Zero-Waste-to-Landfill Target 2030,Landfill tipping tax tripled to deter disposal,1.02,0.85,1.05,1.8,35.0,50.0,12
+SCEN-007,Major Anchor Factory Outage,Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.82,0.8,1.1,0.88,0.0,0.0,6
+SCEN-008,Baseline Industrial Operation (Variant 8),Standard operations without circular symbiosis mandates,1.01,1.01,1.01,1.01,0.46,50.0,24
+SCEN-009,30% Production Surge (Variant 9),Manufacturing ramp-up across all industrial corridors,1.28,1.23,1.03,1.13,0.0,50.0,12
+SCEN-010,Severe Logistics Fuel Inflation (+20%) (Variant 10),Spike in freight and trucking diesel tariffs,0.99,1.01,1.21,0.96,0.27,0.0,36
+SCEN-011,Circular Economy ESG Subsidy (Variant 11),Government grants $25/ton subsidy on valorized secondary raw materials,1.02,0.97,0.92,1.47,23.5,30.0,6
+SCEN-012,Doubled Recycled Secondary Demand (2x) (Variant 12),Mandatory 40% recycled content rule across packaging and automotive,1.06,0.96,0.96,1.96,13.12,30.0,24
+SCEN-013,Zero-Waste-to-Landfill Target 2030 (Variant 13),Landfill tipping tax tripled to deter disposal,1.01,0.84,1.04,1.79,34.58,30.0,36
+SCEN-014,Major Anchor Factory Outage (Variant 14),Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.81,0.79,1.09,0.87,0.0,50.0,12
+SCEN-015,Baseline Industrial Operation (Variant 15),Standard operations without circular symbiosis mandates,1.0,1.0,1.0,1.0,0.0,30.0,36
+SCEN-016,30% Production Surge (Variant 16),Manufacturing ramp-up across all industrial corridors,1.29,1.24,1.04,1.14,0.0,0.0,36
+SCEN-017,Severe Logistics Fuel Inflation (+20%) (Variant 17),Spike in freight and trucking diesel tariffs,0.95,0.97,1.17,0.92,0.0,50.0,36
+SCEN-018,Circular Economy ESG Subsidy (Variant 18),Government grants $25/ton subsidy on valorized secondary raw materials,1.07,1.02,0.97,1.52,25.92,30.0,36
+SCEN-019,Doubled Recycled Secondary Demand (2x) (Variant 19),Mandatory 40% recycled content rule across packaging and automotive,1.08,0.98,0.98,1.98,14.05,15.0,6
+SCEN-020,Zero-Waste-to-Landfill Target 2030 (Variant 20),Landfill tipping tax tripled to deter disposal,1.02,0.85,1.05,1.8,35.23,0.0,12
+SCEN-021,Major Anchor Factory Outage (Variant 21),Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.81,0.79,1.09,0.87,0.0,15.0,12
+SCEN-022,Baseline Industrial Operation (Variant 22),Standard operations without circular symbiosis mandates,0.99,0.99,0.99,0.99,0.0,15.0,24
+SCEN-023,30% Production Surge (Variant 23),Manufacturing ramp-up across all industrial corridors,1.26,1.21,1.01,1.11,0.0,15.0,12
+SCEN-024,Severe Logistics Fuel Inflation (+20%) (Variant 24),Spike in freight and trucking diesel tariffs,1.0,1.02,1.22,0.97,1.09,0.0,36
+SCEN-025,Circular Economy ESG Subsidy (Variant 25),Government grants $25/ton subsidy on valorized secondary raw materials,1.01,0.96,0.91,1.46,23.07,50.0,24
+SCEN-026,Doubled Recycled Secondary Demand (2x) (Variant 26),Mandatory 40% recycled content rule across packaging and automotive,1.1,1.0,1.0,2.0,14.93,50.0,24
+SCEN-027,Zero-Waste-to-Landfill Target 2030 (Variant 27),Landfill tipping tax tripled to deter disposal,0.99,0.82,1.02,1.77,33.53,50.0,36
+SCEN-028,Major Anchor Factory Outage (Variant 28),Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.82,0.8,1.1,0.88,0.24,0.0,12
+SCEN-029,Baseline Industrial Operation (Variant 29),Standard operations without circular symbiosis mandates,1.01,1.01,1.01,1.01,0.67,0.0,36
+SCEN-030,30% Production Surge (Variant 30),Manufacturing ramp-up across all industrial corridors,1.28,1.23,1.03,1.13,0.0,50.0,6
+SCEN-031,Severe Logistics Fuel Inflation (+20%) (Variant 31),Spike in freight and trucking diesel tariffs,0.98,1.0,1.2,0.95,0.0,15.0,24
+SCEN-032,Circular Economy ESG Subsidy (Variant 32),Government grants $25/ton subsidy on valorized secondary raw materials,1.08,1.03,0.98,1.53,26.34,0.0,12
+SCEN-033,Doubled Recycled Secondary Demand (2x) (Variant 33),Mandatory 40% recycled content rule across packaging and automotive,1.09,0.99,0.99,1.99,14.35,50.0,36
+SCEN-034,Zero-Waste-to-Landfill Target 2030 (Variant 34),Landfill tipping tax tripled to deter disposal,1.05,0.88,1.08,1.83,36.55,15.0,12
+SCEN-035,Major Anchor Factory Outage (Variant 35),Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.84,0.82,1.12,0.9,1.02,15.0,6
+SCEN-036,Baseline Industrial Operation (Variant 36),Standard operations without circular symbiosis mandates,0.98,0.98,0.98,0.98,0.0,30.0,12
+SCEN-037,30% Production Surge (Variant 37),Manufacturing ramp-up across all industrial corridors,1.31,1.26,1.06,1.16,0.4,15.0,36
+SCEN-038,Severe Logistics Fuel Inflation (+20%) (Variant 38),Spike in freight and trucking diesel tariffs,0.94,0.96,1.16,0.91,0.0,30.0,12
+SCEN-039,Circular Economy ESG Subsidy (Variant 39),Government grants $25/ton subsidy on valorized secondary raw materials,1.02,0.97,0.92,1.47,23.72,50.0,12
+SCEN-040,Doubled Recycled Secondary Demand (2x) (Variant 40),Mandatory 40% recycled content rule across packaging and automotive,1.08,0.98,0.98,1.98,14.16,0.0,6
+SCEN-041,Zero-Waste-to-Landfill Target 2030 (Variant 41),Landfill tipping tax tripled to deter disposal,0.99,0.82,1.02,1.77,33.34,50.0,24
+SCEN-042,Major Anchor Factory Outage (Variant 42),Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.82,0.8,1.1,0.88,0.0,30.0,24
+SCEN-043,Baseline Industrial Operation (Variant 43),Standard operations without circular symbiosis mandates,1.02,1.02,1.02,1.02,0.91,15.0,36
+SCEN-044,30% Production Surge (Variant 44),Manufacturing ramp-up across all industrial corridors,1.33,1.28,1.08,1.18,1.42,0.0,24
+SCEN-045,Severe Logistics Fuel Inflation (+20%) (Variant 45),Spike in freight and trucking diesel tariffs,1.0,1.02,1.22,0.97,1.04,0.0,36
+SCEN-046,Circular Economy ESG Subsidy (Variant 46),Government grants $25/ton subsidy on valorized secondary raw materials,1.05,1.0,0.95,1.5,24.84,0.0,24
+SCEN-047,Doubled Recycled Secondary Demand (2x) (Variant 47),Mandatory 40% recycled content rule across packaging and automotive,1.09,0.99,0.99,1.99,14.46,50.0,24
+SCEN-048,Zero-Waste-to-Landfill Target 2030 (Variant 48),Landfill tipping tax tripled to deter disposal,1.03,0.86,1.06,1.81,35.3,50.0,12
+SCEN-049,Major Anchor Factory Outage (Variant 49),Simulates 1 large steel and 1 chemical factory temporarily shutting down,0.83,0.81,1.11,0.89,0.44,0.0,6
+SCEN-050,Baseline Industrial Operation (Variant 50),Standard operations without circular symbiosis mandates,1.01,1.01,1.01,1.01,0.65,30.0,6

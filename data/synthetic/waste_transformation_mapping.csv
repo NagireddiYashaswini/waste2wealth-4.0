@@ -1,0 +1,58 @@
+transformation_id,source_material,target_industry,target_product_application,transformation_technique,input_quality_tier,process_yield_pct,processing_cost_usd_ton,energy_required_kwh_ton,co2_abatement_factor_ton_per_ton,required_preprocessing,readiness_trl_level
+TRF-001,HDPE,Plastic Manufacturing,Recycled HDPE for Plastic Application,"Washing, Shredding & Twin-screw Extrusion",High Purity Grade A,88.5,140.0,320.0,1.65,Direct Feed,9
+TRF-002,HDPE,Plastic Manufacturing,Recycled HDPE for Plastic Application,"Washing, Shredding & Twin-screw Extrusion",Standard Grade B,83.2,156.8,358.4,1.55,Sorting & Decontamination,9
+TRF-003,HDPE,Plastic Manufacturing,Recycled HDPE for Plastic Application,"Washing, Shredding & Twin-screw Extrusion",Crude Grade C,76.1,179.2,409.6,1.42,Sorting & Decontamination,9
+TRF-004,HDPE,Automobile Manufacturing,Recycled HDPE for Automobile Application,Melt Compounding with Mineral Filler,High Purity Grade A,91.0,185.0,380.0,1.7,Direct Feed,9
+TRF-005,HDPE,Automobile Manufacturing,Recycled HDPE for Automobile Application,Melt Compounding with Mineral Filler,Standard Grade B,85.5,207.2,425.6,1.6,Sorting & Decontamination,9
+TRF-006,HDPE,Automobile Manufacturing,Recycled HDPE for Automobile Application,Melt Compounding with Mineral Filler,Crude Grade C,78.3,236.8,486.4,1.46,Sorting & Decontamination,9
+TRF-007,PET,Textile Manufacturing,Recycled PET for Textile Application,"Optical Sorting, Hot Wash & Fiber Spinning",High Purity Grade A,84.0,175.0,420.0,1.85,Direct Feed,9
+TRF-008,PET,Textile Manufacturing,Recycled PET for Textile Application,"Optical Sorting, Hot Wash & Fiber Spinning",Standard Grade B,79.0,196.0,470.4,1.74,Sorting & Decontamination,9
+TRF-009,PET,Textile Manufacturing,Recycled PET for Textile Application,"Optical Sorting, Hot Wash & Fiber Spinning",Crude Grade C,72.2,224.0,537.6,1.59,Sorting & Decontamination,9
+TRF-010,PP,Automobile Manufacturing,Recycled PP for Automobile Application,Impact Modification & Injection Pelletizing,High Purity Grade A,89.0,160.0,350.0,1.55,Direct Feed,9
+TRF-011,PP,Automobile Manufacturing,Recycled PP for Automobile Application,Impact Modification & Injection Pelletizing,Standard Grade B,83.7,179.2,392.0,1.46,Sorting & Decontamination,9
+TRF-012,PP,Automobile Manufacturing,Recycled PP for Automobile Application,Impact Modification & Injection Pelletizing,Crude Grade C,76.5,204.8,448.0,1.33,Sorting & Decontamination,9
+TRF-013,Aluminium Scrap,Automobile Manufacturing,Recycled Aluminium Scrap for Automobile Application,Induction Re-melting & De-drossing,High Purity Grade A,94.0,220.0,680.0,8.4,Direct Feed,9
+TRF-014,Aluminium Scrap,Automobile Manufacturing,Recycled Aluminium Scrap for Automobile Application,Induction Re-melting & De-drossing,Standard Grade B,88.4,246.4,761.6,7.9,Sorting & Decontamination,9
+TRF-015,Aluminium Scrap,Automobile Manufacturing,Recycled Aluminium Scrap for Automobile Application,Induction Re-melting & De-drossing,Crude Grade C,80.8,281.6,870.4,7.22,Sorting & Decontamination,9
+TRF-016,Aluminium Scrap,Electronics Manufacturing,Recycled Aluminium Scrap for Electronics Application,Refining to Electrical Grade Billet,High Purity Grade A,92.5,310.0,850.0,8.1,Direct Feed,9
+TRF-017,Aluminium Scrap,Electronics Manufacturing,Recycled Aluminium Scrap for Electronics Application,Refining to Electrical Grade Billet,Standard Grade B,86.9,347.2,952.0,7.61,Sorting & Decontamination,9
+TRF-018,Aluminium Scrap,Electronics Manufacturing,Recycled Aluminium Scrap for Electronics Application,Refining to Electrical Grade Billet,Crude Grade C,79.5,396.8,1088.0,6.97,Sorting & Decontamination,9
+TRF-019,Copper Offcuts,Electronics Manufacturing,Recycled Copper Offcuts for Electronics Application,Electrolytic Refining & Wire Rod Drawing,High Purity Grade A,97.0,480.0,920.0,3.8,Direct Feed,9
+TRF-020,Copper Offcuts,Electronics Manufacturing,Recycled Copper Offcuts for Electronics Application,Electrolytic Refining & Wire Rod Drawing,Standard Grade B,91.2,537.6,1030.4,3.57,Sorting & Decontamination,9
+TRF-021,Copper Offcuts,Electronics Manufacturing,Recycled Copper Offcuts for Electronics Application,Electrolytic Refining & Wire Rod Drawing,Crude Grade C,83.4,614.4,1177.6,3.27,Sorting & Decontamination,9
+TRF-022,Copper Offcuts,Automobile Manufacturing,Recycled Copper Offcuts for Automobile Application,Direct Scrap Briquetting & Induction Melt,High Purity Grade A,96.0,340.0,710.0,3.65,Direct Feed,9
+TRF-023,Copper Offcuts,Automobile Manufacturing,Recycled Copper Offcuts for Automobile Application,Direct Scrap Briquetting & Induction Melt,Standard Grade B,90.2,380.8,795.2,3.43,Sorting & Decontamination,9
+TRF-024,Copper Offcuts,Automobile Manufacturing,Recycled Copper Offcuts for Automobile Application,Direct Scrap Briquetting & Induction Melt,Crude Grade C,82.6,435.2,908.8,3.14,Sorting & Decontamination,9
+TRF-025,Blast Furnace Slag,Cement Manufacturing,Recycled Blast Furnace Slag for Cement Application,High-efficiency Vertical Roller Mill (GGBS),High Purity Grade A,98.0,18.0,45.0,0.75,Direct Feed,9
+TRF-026,Blast Furnace Slag,Cement Manufacturing,Recycled Blast Furnace Slag for Cement Application,High-efficiency Vertical Roller Mill (GGBS),Standard Grade B,92.1,20.16,50.4,0.7,Sorting & Decontamination,9
+TRF-027,Blast Furnace Slag,Cement Manufacturing,Recycled Blast Furnace Slag for Cement Application,High-efficiency Vertical Roller Mill (GGBS),Crude Grade C,84.3,23.04,57.6,0.65,Sorting & Decontamination,9
+TRF-028,Blast Furnace Slag,Steel Manufacturing,Recycled Blast Furnace Slag for Steel Application,Sinter Mix Aggregate Replacement,High Purity Grade A,95.0,12.0,25.0,0.4,Direct Feed,9
+TRF-029,Blast Furnace Slag,Steel Manufacturing,Recycled Blast Furnace Slag for Steel Application,Sinter Mix Aggregate Replacement,Standard Grade B,89.3,13.44,28.0,0.38,Sorting & Decontamination,9
+TRF-030,Blast Furnace Slag,Steel Manufacturing,Recycled Blast Furnace Slag for Steel Application,Sinter Mix Aggregate Replacement,Crude Grade C,81.7,15.36,32.0,0.34,Sorting & Decontamination,9
+TRF-031,Fly Ash (Class F),Cement Manufacturing,Recycled Fly Ash (Class F) for Cement Application,Pozzolanic Blending with Clinker,High Purity Grade A,99.0,10.0,18.0,0.82,Direct Feed,9
+TRF-032,Fly Ash (Class F),Cement Manufacturing,Recycled Fly Ash (Class F) for Cement Application,Pozzolanic Blending with Clinker,Standard Grade B,93.1,11.2,20.2,0.77,Sorting & Decontamination,9
+TRF-033,Fly Ash (Class F),Cement Manufacturing,Recycled Fly Ash (Class F) for Cement Application,Pozzolanic Blending with Clinker,Crude Grade C,85.1,12.8,23.0,0.71,Sorting & Decontamination,9
+TRF-034,Heavy Melting Steel Scrap,Steel Manufacturing,Recycled Heavy Melting Steel Scrap for Steel Application,Electric Arc Furnace Smelting,High Purity Grade A,93.0,115.0,520.0,1.45,Direct Feed,9
+TRF-035,Heavy Melting Steel Scrap,Steel Manufacturing,Recycled Heavy Melting Steel Scrap for Steel Application,Electric Arc Furnace Smelting,Standard Grade B,87.4,128.8,582.4,1.36,Sorting & Decontamination,9
+TRF-036,Heavy Melting Steel Scrap,Steel Manufacturing,Recycled Heavy Melting Steel Scrap for Steel Application,Electric Arc Furnace Smelting,Crude Grade C,80.0,147.2,665.6,1.25,Sorting & Decontamination,9
+TRF-037,Heavy Melting Steel Scrap,Automobile Manufacturing,Recycled Heavy Melting Steel Scrap for Automobile Application,Cast Iron Foundry Re-melting,High Purity Grade A,94.5,135.0,560.0,1.5,Direct Feed,9
+TRF-038,Heavy Melting Steel Scrap,Automobile Manufacturing,Recycled Heavy Melting Steel Scrap for Automobile Application,Cast Iron Foundry Re-melting,Standard Grade B,88.8,151.2,627.2,1.41,Sorting & Decontamination,9
+TRF-039,Heavy Melting Steel Scrap,Automobile Manufacturing,Recycled Heavy Melting Steel Scrap for Automobile Application,Cast Iron Foundry Re-melting,Crude Grade C,81.3,172.8,716.8,1.29,Sorting & Decontamination,9
+TRF-040,Corrugated Cardboard OCC,Paper Manufacturing,Recycled Corrugated Cardboard OCC for Paper Application,"Hydro-pulping, De-inking & Screening",High Purity Grade A,82.0,85.0,210.0,0.95,Direct Feed,9
+TRF-041,Corrugated Cardboard OCC,Paper Manufacturing,Recycled Corrugated Cardboard OCC for Paper Application,"Hydro-pulping, De-inking & Screening",Standard Grade B,77.1,95.2,235.2,0.89,Sorting & Decontamination,9
+TRF-042,Corrugated Cardboard OCC,Paper Manufacturing,Recycled Corrugated Cardboard OCC for Paper Application,"Hydro-pulping, De-inking & Screening",Crude Grade C,70.5,108.8,268.8,0.82,Sorting & Decontamination,9
+TRF-043,Cotton Comber Noil,Paper Manufacturing,Recycled Cotton Comber Noil for Paper Application,Cotton Rag Specialty Pulping,High Purity Grade A,86.0,110.0,260.0,1.3,Direct Feed,9
+TRF-044,Cotton Comber Noil,Paper Manufacturing,Recycled Cotton Comber Noil for Paper Application,Cotton Rag Specialty Pulping,Standard Grade B,80.8,123.2,291.2,1.22,Sorting & Decontamination,9
+TRF-045,Cotton Comber Noil,Paper Manufacturing,Recycled Cotton Comber Noil for Paper Application,Cotton Rag Specialty Pulping,Crude Grade C,74.0,140.8,332.8,1.12,Sorting & Decontamination,9
+TRF-046,Cotton Comber Noil,Textile Manufacturing,Recycled Cotton Comber Noil for Textile Application,Open-end Rotor Yarn Spinning,High Purity Grade A,90.0,150.0,310.0,1.9,Direct Feed,9
+TRF-047,Cotton Comber Noil,Textile Manufacturing,Recycled Cotton Comber Noil for Textile Application,Open-end Rotor Yarn Spinning,Standard Grade B,84.6,168.0,347.2,1.79,Sorting & Decontamination,9
+TRF-048,Cotton Comber Noil,Textile Manufacturing,Recycled Cotton Comber Noil for Textile Application,Open-end Rotor Yarn Spinning,Crude Grade C,77.4,192.0,396.8,1.63,Sorting & Decontamination,9
+TRF-049,Spent Brewers Grain,Food Processing,Recycled Spent Brewers Grain for Food Application,Flash Drying & High-fiber Flour Milling,High Purity Grade A,78.0,45.0,180.0,0.38,Direct Feed,9
+TRF-050,Spent Brewers Grain,Food Processing,Recycled Spent Brewers Grain for Food Application,Flash Drying & High-fiber Flour Milling,Standard Grade B,73.3,50.4,201.6,0.36,Sorting & Decontamination,9
+TRF-051,Spent Brewers Grain,Food Processing,Recycled Spent Brewers Grain for Food Application,Flash Drying & High-fiber Flour Milling,Crude Grade C,67.1,57.6,230.4,0.33,Sorting & Decontamination,9
+TRF-052,Spent Brewers Grain,Chemical Manufacturing,Recycled Spent Brewers Grain for Chemical Application,Anaerobic Digestion to Biomethane / Digestate,High Purity Grade A,72.0,38.0,95.0,0.42,Direct Feed,9
+TRF-053,Spent Brewers Grain,Chemical Manufacturing,Recycled Spent Brewers Grain for Chemical Application,Anaerobic Digestion to Biomethane / Digestate,Standard Grade B,67.7,42.56,106.4,0.39,Sorting & Decontamination,9
+TRF-054,Spent Brewers Grain,Chemical Manufacturing,Recycled Spent Brewers Grain for Chemical Application,Anaerobic Digestion to Biomethane / Digestate,Crude Grade C,61.9,48.64,121.6,0.36,Sorting & Decontamination,9
+TRF-055,Spent Ethanol Solvents,Chemical Manufacturing,Recycled Spent Ethanol Solvents for Chemical Application,Fractional Distillation & Azeotropic Drying,High Purity Grade A,85.0,210.0,490.0,2.1,Direct Feed,9
+TRF-056,Spent Ethanol Solvents,Chemical Manufacturing,Recycled Spent Ethanol Solvents for Chemical Application,Fractional Distillation & Azeotropic Drying,Standard Grade B,79.9,235.2,548.8,1.97,Sorting & Decontamination,9
+TRF-057,Spent Ethanol Solvents,Chemical Manufacturing,Recycled Spent Ethanol Solvents for Chemical Application,Fractional Distillation & Azeotropic Drying,Crude Grade C,73.1,268.8,627.2,1.81,Sorting & Decontamination,9

@@ -1,0 +1,401 @@
+route_id,origin_cluster,destination_cluster,transit_distance_km,transport_mode,base_freight_rate_usd_ton_km,effective_freight_rate_usd_ton_km,cargo_tonnage,total_logistics_cost_usd,trip_carbon_footprint_kg_co2,lead_time_hours,transit_reliability_score
+RT-0001,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,127.8,CNG Semi-Trailer (25T),0.102,0.114,40,582.77,265.82,3.0,0.93
+RT-0002,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,594.8,Intermodal Freight Rail,0.048,0.05,60,1784.4,856.51,14.2,0.91
+RT-0003,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,55.1,Electric Commercial Fleet (20T),0.135,0.143,15,118.19,16.12,1.5,0.96
+RT-0004,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,400.8,Electric Commercial Fleet (20T),0.135,0.148,40,2372.74,312.62,9.5,0.96
+RT-0005,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,42.5,CNG Semi-Trailer (25T),0.102,0.106,60,270.3,132.6,1.5,0.93
+RT-0006,Central Mineral & Power Belt,Western Automotive & Chem Belt,277.8,CNG Semi-Trailer (25T),0.102,0.11,60,1833.48,866.74,6.6,0.93
+RT-0007,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,276.6,Electric Commercial Fleet (20T),0.135,0.145,15,601.61,80.91,6.6,0.96
+RT-0008,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,452.2,Electric Commercial Fleet (20T),0.135,0.146,100,6602.12,881.79,10.8,0.96
+RT-0009,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,511.4,Heavy Diesel Truck (30T),0.115,0.124,40,2536.54,1391.01,12.2,0.94
+RT-0010,Central Mineral & Power Belt,Western Automotive & Chem Belt,290.5,CNG Semi-Trailer (25T),0.102,0.107,60,1865.01,906.36,6.9,0.93
+RT-0011,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,315.4,Electric Commercial Fleet (20T),0.135,0.143,25,1127.55,153.76,7.5,0.96
+RT-0012,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,506.6,Electric Commercial Fleet (20T),0.135,0.146,40,2958.54,395.15,12.1,0.96
+RT-0013,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,607.8,Electric Commercial Fleet (20T),0.135,0.146,15,1331.08,177.78,14.5,0.96
+RT-0014,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,31.2,Heavy Diesel Truck (30T),0.115,0.121,25,94.38,53.04,1.5,0.94
+RT-0015,Southern Tech & Manufacturing Hub,Gujarat Coastal Chemical Complex,245.8,CNG Semi-Trailer (25T),0.102,0.109,15,401.88,191.72,5.9,0.93
+RT-0016,North Industrial Corridor,Southern Tech & Manufacturing Hub,164.1,Intermodal Freight Rail,0.048,0.052,60,511.99,236.3,3.9,0.91
+RT-0017,North Industrial Corridor,Central Mineral & Power Belt,136.0,Electric Commercial Fleet (20T),0.135,0.15,60,1224.0,159.12,3.2,0.96
+RT-0018,Western Automotive & Chem Belt,Central Mineral & Power Belt,549.4,CNG Semi-Trailer (25T),0.102,0.112,100,6153.28,2856.88,13.1,0.93
+RT-0019,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,626.1,Electric Commercial Fleet (20T),0.135,0.143,40,3581.29,488.36,14.9,0.96
+RT-0020,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,590.3,Electric Commercial Fleet (20T),0.135,0.148,100,8736.44,1151.08,14.1,0.96
+RT-0021,Southern Tech & Manufacturing Hub,North Industrial Corridor,390.9,CNG Semi-Trailer (25T),0.102,0.111,40,1735.6,813.07,9.3,0.93
+RT-0022,Eastern Steel & Metallurgical Arc,North Industrial Corridor,234.0,Intermodal Freight Rail,0.048,0.051,100,1193.4,561.6,5.6,0.91
+RT-0023,Central Mineral & Power Belt,Western Automotive & Chem Belt,485.5,Electric Commercial Fleet (20T),0.135,0.15,100,7282.5,946.73,11.6,0.96
+RT-0024,Western Automotive & Chem Belt,Central Mineral & Power Belt,124.9,Electric Commercial Fleet (20T),0.135,0.147,25,459.01,60.89,3.0,0.96
+RT-0025,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,337.2,Heavy Diesel Truck (30T),0.115,0.127,25,1070.61,573.24,8.0,0.94
+RT-0026,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,51.1,Heavy Diesel Truck (30T),0.115,0.125,100,638.75,347.48,1.5,0.94
+RT-0027,Central Mineral & Power Belt,North Industrial Corridor,159.2,Electric Commercial Fleet (20T),0.135,0.142,15,339.1,46.57,3.8,0.96
+RT-0028,North Industrial Corridor,Eastern Steel & Metallurgical Arc,226.1,Intermodal Freight Rail,0.048,0.051,15,172.97,81.4,5.4,0.91
+RT-0029,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,239.8,Heavy Diesel Truck (30T),0.115,0.123,25,737.38,407.66,5.7,0.94
+RT-0030,North Industrial Corridor,Western Automotive & Chem Belt,240.9,CNG Semi-Trailer (25T),0.102,0.111,25,668.5,313.17,5.7,0.93
+RT-0031,Gujarat Coastal Chemical Complex,North Industrial Corridor,267.2,Heavy Diesel Truck (30T),0.115,0.125,25,835.0,454.24,6.4,0.94
+RT-0032,North Industrial Corridor,Western Automotive & Chem Belt,371.9,Electric Commercial Fleet (20T),0.135,0.143,100,5318.17,725.2,8.9,0.96
+RT-0033,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,371.3,Heavy Diesel Truck (30T),0.115,0.127,25,1178.88,631.21,8.8,0.94
+RT-0034,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,436.4,Electric Commercial Fleet (20T),0.135,0.141,60,3691.94,510.59,10.4,0.96
+RT-0035,Eastern Steel & Metallurgical Arc,Gujarat Coastal Chemical Complex,282.9,Heavy Diesel Truck (30T),0.115,0.12,15,509.22,288.56,6.7,0.94
+RT-0036,Gujarat Coastal Chemical Complex,North Industrial Corridor,464.3,Heavy Diesel Truck (30T),0.115,0.128,60,3565.82,1894.34,11.1,0.94
+RT-0037,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,553.2,Electric Commercial Fleet (20T),0.135,0.151,40,3341.33,431.5,13.2,0.96
+RT-0038,Central Mineral & Power Belt,Western Automotive & Chem Belt,248.9,Electric Commercial Fleet (20T),0.135,0.149,100,3708.61,485.36,5.9,0.96
+RT-0039,Eastern Steel & Metallurgical Arc,North Industrial Corridor,311.3,Heavy Diesel Truck (30T),0.115,0.122,60,2278.72,1270.1,7.4,0.94
+RT-0040,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,444.2,Heavy Diesel Truck (30T),0.115,0.124,15,826.21,453.08,10.6,0.94
+RT-0041,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,48.1,Heavy Diesel Truck (30T),0.115,0.121,25,145.5,81.77,1.5,0.94
+RT-0042,Central Mineral & Power Belt,Western Automotive & Chem Belt,599.3,Intermodal Freight Rail,0.048,0.05,100,2996.5,1438.32,14.3,0.91
+RT-0043,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,645.3,Heavy Diesel Truck (30T),0.115,0.128,100,8259.84,4388.04,15.4,0.94
+RT-0044,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,262.8,Heavy Diesel Truck (30T),0.115,0.121,25,794.97,446.76,6.3,0.94
+RT-0045,Western Automotive & Chem Belt,North Industrial Corridor,315.4,Heavy Diesel Truck (30T),0.115,0.12,100,3784.8,2144.72,7.5,0.94
+RT-0046,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,206.1,Heavy Diesel Truck (30T),0.115,0.125,25,644.06,350.37,4.9,0.94
+RT-0047,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,60.2,Heavy Diesel Truck (30T),0.115,0.126,60,455.11,245.62,1.5,0.94
+RT-0048,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,189.7,Heavy Diesel Truck (30T),0.115,0.128,15,364.22,193.49,4.5,0.94
+RT-0049,Western Automotive & Chem Belt,North Industrial Corridor,163.3,CNG Semi-Trailer (25T),0.102,0.111,40,725.05,339.66,3.9,0.93
+RT-0050,Western Automotive & Chem Belt,Central Mineral & Power Belt,625.5,Electric Commercial Fleet (20T),0.135,0.142,60,5329.26,731.84,14.9,0.96
+RT-0051,Eastern Steel & Metallurgical Arc,Gujarat Coastal Chemical Complex,124.3,CNG Semi-Trailer (25T),0.102,0.112,60,835.3,387.82,3.0,0.93
+RT-0052,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,169.8,CNG Semi-Trailer (25T),0.102,0.114,60,1161.43,529.78,4.0,0.93
+RT-0053,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,332.2,Electric Commercial Fleet (20T),0.135,0.151,15,752.43,97.17,7.9,0.96
+RT-0054,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,161.8,Electric Commercial Fleet (20T),0.135,0.146,40,944.91,126.2,3.9,0.96
+RT-0055,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,348.9,Heavy Diesel Truck (30T),0.115,0.121,15,633.25,355.88,8.3,0.94
+RT-0056,Central Mineral & Power Belt,Central Mineral & Power Belt,32.9,Electric Commercial Fleet (20T),0.135,0.148,40,194.77,25.66,1.5,0.96
+RT-0057,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,572.9,Intermodal Freight Rail,0.048,0.054,15,464.05,206.24,13.6,0.91
+RT-0058,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,151.9,Intermodal Freight Rail,0.048,0.053,15,120.76,54.68,3.6,0.91
+RT-0059,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,124.8,Electric Commercial Fleet (20T),0.135,0.149,15,278.93,36.5,3.0,0.96
+RT-0060,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,381.0,Electric Commercial Fleet (20T),0.135,0.146,60,3337.56,445.77,9.1,0.96
+RT-0061,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,18.7,Electric Commercial Fleet (20T),0.135,0.146,60,163.81,21.88,1.5,0.96
+RT-0062,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,375.8,Heavy Diesel Truck (30T),0.115,0.125,25,1174.38,638.86,8.9,0.94
+RT-0063,North Industrial Corridor,Gujarat Coastal Chemical Complex,352.7,Intermodal Freight Rail,0.048,0.052,15,275.11,126.97,8.4,0.91
+RT-0064,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,235.4,Intermodal Freight Rail,0.048,0.053,15,187.14,84.74,5.6,0.91
+RT-0065,North Industrial Corridor,Eastern Steel & Metallurgical Arc,597.5,CNG Semi-Trailer (25T),0.102,0.107,100,6393.25,3107.0,14.2,0.93
+RT-0066,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,612.1,Electric Commercial Fleet (20T),0.135,0.146,100,8936.66,1193.6,14.6,0.96
+RT-0067,North Industrial Corridor,North Industrial Corridor,65.8,CNG Semi-Trailer (25T),0.102,0.114,25,187.53,85.54,1.6,0.93
+RT-0068,North Industrial Corridor,Southern Tech & Manufacturing Hub,168.3,Electric Commercial Fleet (20T),0.135,0.141,25,593.26,82.05,4.0,0.96
+RT-0069,Southern Tech & Manufacturing Hub,North Industrial Corridor,340.7,Electric Commercial Fleet (20T),0.135,0.15,100,5110.5,664.37,8.1,0.96
+RT-0070,North Industrial Corridor,North Industrial Corridor,68.1,CNG Semi-Trailer (25T),0.102,0.106,15,108.28,53.12,1.6,0.93
+RT-0071,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,132.4,Electric Commercial Fleet (20T),0.135,0.141,60,1120.1,154.91,3.2,0.96
+RT-0072,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,64.9,Electric Commercial Fleet (20T),0.135,0.149,15,145.05,18.98,1.5,0.96
+RT-0073,Eastern Steel & Metallurgical Arc,North Industrial Corridor,470.9,Intermodal Freight Rail,0.048,0.052,60,1469.21,678.1,11.2,0.91
+RT-0074,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,602.7,CNG Semi-Trailer (25T),0.102,0.114,15,1030.62,470.11,14.4,0.93
+RT-0075,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,557.9,CNG Semi-Trailer (25T),0.102,0.112,100,6248.48,2901.08,13.3,0.93
+RT-0076,North Industrial Corridor,Southern Tech & Manufacturing Hub,452.7,Heavy Diesel Truck (30T),0.115,0.128,100,5794.56,3078.36,10.8,0.94
+RT-0077,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,175.1,Heavy Diesel Truck (30T),0.115,0.128,15,336.19,178.6,4.2,0.94
+RT-0078,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,56.9,Electric Commercial Fleet (20T),0.135,0.149,60,508.69,66.57,1.5,0.96
+RT-0079,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,40.0,Heavy Diesel Truck (30T),0.115,0.125,40,200.0,108.8,1.5,0.94
+RT-0080,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,414.8,Heavy Diesel Truck (30T),0.115,0.121,15,752.86,423.1,9.9,0.94
+RT-0081,Central Mineral & Power Belt,Western Automotive & Chem Belt,536.7,CNG Semi-Trailer (25T),0.102,0.11,40,2361.48,1116.34,12.8,0.93
+RT-0082,North Industrial Corridor,Eastern Steel & Metallurgical Arc,579.8,CNG Semi-Trailer (25T),0.102,0.112,15,974.06,452.24,13.8,0.93
+RT-0083,Western Automotive & Chem Belt,Western Automotive & Chem Belt,54.9,CNG Semi-Trailer (25T),0.102,0.106,40,232.78,114.19,1.5,0.93
+RT-0084,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,354.1,Electric Commercial Fleet (20T),0.135,0.145,25,1283.61,172.62,8.4,0.96
+RT-0085,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,503.4,Heavy Diesel Truck (30T),0.115,0.125,40,2517.0,1369.25,12.0,0.94
+RT-0086,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,457.9,Electric Commercial Fleet (20T),0.135,0.146,100,6685.34,892.9,10.9,0.96
+RT-0087,Central Mineral & Power Belt,Central Mineral & Power Belt,43.5,Heavy Diesel Truck (30T),0.115,0.123,100,535.05,295.8,1.5,0.94
+RT-0088,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,638.4,Electric Commercial Fleet (20T),0.135,0.147,25,2346.12,311.22,15.2,0.96
+RT-0089,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,501.4,CNG Semi-Trailer (25T),0.102,0.113,15,849.87,391.09,11.9,0.93
+RT-0090,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,596.6,Heavy Diesel Truck (30T),0.115,0.128,100,7636.48,4056.88,14.2,0.94
+RT-0091,Western Automotive & Chem Belt,Central Mineral & Power Belt,381.6,CNG Semi-Trailer (25T),0.102,0.108,100,4121.28,1984.32,9.1,0.93
+RT-0092,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,523.5,Intermodal Freight Rail,0.048,0.052,40,1088.88,502.56,12.5,0.91
+RT-0093,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,355.7,Electric Commercial Fleet (20T),0.135,0.144,60,3073.25,416.17,8.5,0.96
+RT-0094,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,180.7,Electric Commercial Fleet (20T),0.135,0.147,100,2656.29,352.36,4.3,0.96
+RT-0095,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,334.8,CNG Semi-Trailer (25T),0.102,0.109,25,912.33,435.24,8.0,0.93
+RT-0096,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,290.1,Electric Commercial Fleet (20T),0.135,0.149,40,1729.0,226.28,6.9,0.96
+RT-0097,North Industrial Corridor,Eastern Steel & Metallurgical Arc,450.6,Heavy Diesel Truck (30T),0.115,0.127,60,3433.57,1838.45,10.7,0.94
+RT-0098,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,242.8,Heavy Diesel Truck (30T),0.115,0.121,25,734.47,412.76,5.8,0.94
+RT-0099,North Industrial Corridor,Southern Tech & Manufacturing Hub,325.1,Electric Commercial Fleet (20T),0.135,0.143,40,1859.57,253.58,7.7,0.96
+RT-0100,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,224.4,Electric Commercial Fleet (20T),0.135,0.149,100,3343.56,437.58,5.3,0.96
+RT-0101,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,208.3,Electric Commercial Fleet (20T),0.135,0.143,60,1787.21,243.71,5.0,0.96
+RT-0102,North Industrial Corridor,Southern Tech & Manufacturing Hub,259.0,Intermodal Freight Rail,0.048,0.051,15,198.13,93.24,6.2,0.91
+RT-0103,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,71.6,Heavy Diesel Truck (30T),0.115,0.122,40,349.41,194.75,1.7,0.94
+RT-0104,Western Automotive & Chem Belt,North Industrial Corridor,151.8,CNG Semi-Trailer (25T),0.102,0.109,100,1654.62,789.36,3.6,0.93
+RT-0105,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,74.5,Electric Commercial Fleet (20T),0.135,0.146,40,435.08,58.11,1.8,0.96
+RT-0106,Western Automotive & Chem Belt,North Industrial Corridor,451.2,Intermodal Freight Rail,0.048,0.051,40,920.45,433.15,10.7,0.91
+RT-0107,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,383.1,Intermodal Freight Rail,0.048,0.05,100,1915.5,919.44,9.1,0.91
+RT-0108,North Industrial Corridor,North Industrial Corridor,73.7,Electric Commercial Fleet (20T),0.135,0.143,60,632.35,86.23,1.8,0.96
+RT-0109,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,203.8,Intermodal Freight Rail,0.048,0.052,40,423.9,195.65,4.9,0.91
+RT-0110,Western Automotive & Chem Belt,Central Mineral & Power Belt,432.0,CNG Semi-Trailer (25T),0.102,0.108,60,2799.36,1347.84,10.3,0.93
+RT-0111,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,284.5,CNG Semi-Trailer (25T),0.102,0.109,100,3101.05,1479.4,6.8,0.93
+RT-0112,North Industrial Corridor,Southern Tech & Manufacturing Hub,239.5,Heavy Diesel Truck (30T),0.115,0.12,40,1149.6,651.44,5.7,0.94
+RT-0113,North Industrial Corridor,Southern Tech & Manufacturing Hub,309.0,Heavy Diesel Truck (30T),0.115,0.127,25,981.08,525.3,7.4,0.94
+RT-0114,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,587.1,Electric Commercial Fleet (20T),0.135,0.15,25,2201.62,286.21,14.0,0.96
+RT-0115,North Industrial Corridor,Southern Tech & Manufacturing Hub,627.2,Electric Commercial Fleet (20T),0.135,0.143,25,2242.24,305.76,14.9,0.96
+RT-0116,North Industrial Corridor,North Industrial Corridor,58.5,Heavy Diesel Truck (30T),0.115,0.121,60,424.71,238.68,1.5,0.94
+RT-0117,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,511.1,CNG Semi-Trailer (25T),0.102,0.114,40,2330.62,1063.09,12.2,0.93
+RT-0118,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,135.6,CNG Semi-Trailer (25T),0.102,0.107,40,580.37,282.05,3.2,0.93
+RT-0119,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,117.2,Electric Commercial Fleet (20T),0.135,0.148,100,1734.56,228.54,2.8,0.96
+RT-0120,Eastern Steel & Metallurgical Arc,North Industrial Corridor,501.7,CNG Semi-Trailer (25T),0.102,0.113,100,5669.21,2608.84,11.9,0.93
+RT-0121,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,240.9,CNG Semi-Trailer (25T),0.102,0.114,100,2746.26,1252.68,5.7,0.93
+RT-0122,North Industrial Corridor,Western Automotive & Chem Belt,541.4,Heavy Diesel Truck (30T),0.115,0.124,60,4028.02,2208.91,12.9,0.94
+RT-0123,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,449.6,CNG Semi-Trailer (25T),0.102,0.109,60,2940.38,1402.75,10.7,0.93
+RT-0124,North Industrial Corridor,Southern Tech & Manufacturing Hub,346.4,Intermodal Freight Rail,0.048,0.052,15,270.19,124.7,8.2,0.91
+RT-0125,North Industrial Corridor,Western Automotive & Chem Belt,281.9,Electric Commercial Fleet (20T),0.135,0.148,25,1043.03,137.43,6.7,0.96
+RT-0126,North Industrial Corridor,Eastern Steel & Metallurgical Arc,133.8,Electric Commercial Fleet (20T),0.135,0.149,25,498.4,65.23,3.2,0.96
+RT-0127,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,411.3,CNG Semi-Trailer (25T),0.102,0.113,100,4647.69,2138.76,9.8,0.93
+RT-0128,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,182.2,Electric Commercial Fleet (20T),0.135,0.141,60,1541.41,213.17,4.3,0.96
+RT-0129,North Industrial Corridor,Southern Tech & Manufacturing Hub,513.7,Intermodal Freight Rail,0.048,0.05,15,385.28,184.93,12.2,0.91
+RT-0130,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,323.3,CNG Semi-Trailer (25T),0.102,0.111,60,2153.18,1008.7,7.7,0.93
+RT-0131,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,198.5,Heavy Diesel Truck (30T),0.115,0.126,40,1000.44,539.92,4.7,0.94
+RT-0132,North Industrial Corridor,Southern Tech & Manufacturing Hub,562.6,Electric Commercial Fleet (20T),0.135,0.143,15,1206.78,164.56,13.4,0.96
+RT-0133,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,230.3,CNG Semi-Trailer (25T),0.102,0.108,100,2487.24,1197.56,5.5,0.93
+RT-0134,Eastern Steel & Metallurgical Arc,North Industrial Corridor,497.9,Intermodal Freight Rail,0.048,0.052,25,647.27,298.74,11.9,0.91
+RT-0135,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,610.4,Intermodal Freight Rail,0.048,0.053,100,3235.12,1464.96,14.5,0.91
+RT-0136,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,636.7,CNG Semi-Trailer (25T),0.102,0.112,25,1782.76,827.71,15.2,0.93
+RT-0137,Eastern Steel & Metallurgical Arc,Gujarat Coastal Chemical Complex,523.0,Electric Commercial Fleet (20T),0.135,0.147,15,1153.21,152.98,12.5,0.96
+RT-0138,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,44.9,CNG Semi-Trailer (25T),0.102,0.11,100,493.9,233.48,1.5,0.93
+RT-0139,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,568.3,Electric Commercial Fleet (20T),0.135,0.145,60,4944.21,664.91,13.5,0.96
+RT-0140,North Industrial Corridor,Eastern Steel & Metallurgical Arc,278.4,Heavy Diesel Truck (30T),0.115,0.12,100,3340.8,1893.12,6.6,0.94
+RT-0141,Western Automotive & Chem Belt,Central Mineral & Power Belt,257.2,Heavy Diesel Truck (30T),0.115,0.122,40,1255.14,699.58,6.1,0.94
+RT-0142,Western Automotive & Chem Belt,Central Mineral & Power Belt,140.1,Heavy Diesel Truck (30T),0.115,0.123,60,1033.94,571.61,3.3,0.94
+RT-0143,Gujarat Coastal Chemical Complex,North Industrial Corridor,582.3,Intermodal Freight Rail,0.048,0.053,60,1851.71,838.51,13.9,0.91
+RT-0144,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,630.5,CNG Semi-Trailer (25T),0.102,0.112,100,7061.6,3278.6,15.0,0.93
+RT-0145,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,302.9,CNG Semi-Trailer (25T),0.102,0.114,60,2071.84,945.05,7.2,0.93
+RT-0146,North Industrial Corridor,Eastern Steel & Metallurgical Arc,286.4,Heavy Diesel Truck (30T),0.115,0.127,15,545.59,292.13,6.8,0.94
+RT-0147,North Industrial Corridor,North Industrial Corridor,45.0,Heavy Diesel Truck (30T),0.115,0.123,25,138.38,76.5,1.5,0.94
+RT-0148,Eastern Steel & Metallurgical Arc,Southern Tech & Manufacturing Hub,562.8,Intermodal Freight Rail,0.048,0.053,100,2982.84,1350.72,13.4,0.91
+RT-0149,North Industrial Corridor,Western Automotive & Chem Belt,571.5,Intermodal Freight Rail,0.048,0.052,15,445.77,205.74,13.6,0.91
+RT-0150,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,640.6,Electric Commercial Fleet (20T),0.135,0.144,40,3689.86,499.67,15.3,0.96
+RT-0151,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,195.0,Intermodal Freight Rail,0.048,0.052,60,608.4,280.8,4.6,0.91
+RT-0152,Eastern Steel & Metallurgical Arc,Gujarat Coastal Chemical Complex,620.4,Intermodal Freight Rail,0.048,0.05,60,1861.2,893.38,14.8,0.91
+RT-0153,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,607.4,Intermodal Freight Rail,0.048,0.053,40,1287.69,583.1,14.5,0.91
+RT-0154,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,372.4,Intermodal Freight Rail,0.048,0.052,40,774.59,357.5,8.9,0.91
+RT-0155,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,24.3,Heavy Diesel Truck (30T),0.115,0.121,40,117.61,66.1,1.5,0.94
+RT-0156,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,557.9,CNG Semi-Trailer (25T),0.102,0.11,100,6136.9,2901.08,13.3,0.93
+RT-0157,Gujarat Coastal Chemical Complex,North Industrial Corridor,154.4,CNG Semi-Trailer (25T),0.102,0.113,25,436.18,200.72,3.7,0.93
+RT-0158,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,428.1,Electric Commercial Fleet (20T),0.135,0.147,100,6293.07,834.8,10.2,0.96
+RT-0159,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,287.0,Electric Commercial Fleet (20T),0.135,0.143,100,4104.1,559.65,6.8,0.96
+RT-0160,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,30.3,CNG Semi-Trailer (25T),0.102,0.114,100,345.42,157.56,1.5,0.93
+RT-0161,Central Mineral & Power Belt,North Industrial Corridor,186.8,Electric Commercial Fleet (20T),0.135,0.148,40,1105.86,145.7,4.4,0.96
+RT-0162,Southern Tech & Manufacturing Hub,North Industrial Corridor,346.3,Heavy Diesel Truck (30T),0.115,0.125,15,649.31,353.23,8.2,0.94
+RT-0163,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,495.8,Electric Commercial Fleet (20T),0.135,0.144,60,4283.71,580.09,11.8,0.96
+RT-0164,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,282.7,Intermodal Freight Rail,0.048,0.051,100,1441.77,678.48,6.7,0.91
+RT-0165,Southern Tech & Manufacturing Hub,North Industrial Corridor,491.9,Electric Commercial Fleet (20T),0.135,0.148,100,7280.12,959.2,11.7,0.96
+RT-0166,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,57.3,Electric Commercial Fleet (20T),0.135,0.142,40,325.46,44.69,1.5,0.96
+RT-0167,Eastern Steel & Metallurgical Arc,North Industrial Corridor,278.6,CNG Semi-Trailer (25T),0.102,0.112,15,468.05,217.31,6.6,0.93
+RT-0168,Southern Tech & Manufacturing Hub,North Industrial Corridor,386.0,Electric Commercial Fleet (20T),0.135,0.141,25,1360.65,188.18,9.2,0.96
+RT-0169,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,588.0,Heavy Diesel Truck (30T),0.115,0.12,100,7056.0,3998.4,14.0,0.94
+RT-0170,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,377.9,CNG Semi-Trailer (25T),0.102,0.107,25,1010.88,491.27,9.0,0.93
+RT-0171,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,597.0,Electric Commercial Fleet (20T),0.135,0.148,100,8835.6,1164.15,14.2,0.96
+RT-0172,North Industrial Corridor,Southern Tech & Manufacturing Hub,165.3,Heavy Diesel Truck (30T),0.115,0.124,60,1229.83,674.42,3.9,0.94
+RT-0173,North Industrial Corridor,Western Automotive & Chem Belt,219.3,Electric Commercial Fleet (20T),0.135,0.141,40,1236.85,171.05,5.2,0.96
+RT-0174,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,20.2,CNG Semi-Trailer (25T),0.102,0.109,60,132.11,63.02,1.5,0.93
+RT-0175,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,139.3,Heavy Diesel Truck (30T),0.115,0.126,100,1755.18,947.24,3.3,0.94
+RT-0176,Western Automotive & Chem Belt,North Industrial Corridor,230.2,Heavy Diesel Truck (30T),0.115,0.126,15,435.08,234.8,5.5,0.94
+RT-0177,North Industrial Corridor,Central Mineral & Power Belt,239.8,CNG Semi-Trailer (25T),0.102,0.11,60,1582.68,748.18,5.7,0.93
+RT-0178,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,62.0,Electric Commercial Fleet (20T),0.135,0.143,60,531.96,72.54,1.5,0.96
+RT-0179,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,313.8,Intermodal Freight Rail,0.048,0.051,40,640.15,301.25,7.5,0.91
+RT-0180,Central Mineral & Power Belt,North Industrial Corridor,222.3,Heavy Diesel Truck (30T),0.115,0.125,40,1111.5,604.66,5.3,0.94
+RT-0181,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,526.6,Heavy Diesel Truck (30T),0.115,0.121,15,955.78,537.13,12.5,0.94
+RT-0182,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,447.1,Intermodal Freight Rail,0.048,0.051,25,570.05,268.26,10.6,0.91
+RT-0183,North Industrial Corridor,Central Mineral & Power Belt,443.9,Electric Commercial Fleet (20T),0.135,0.142,25,1575.84,216.4,10.6,0.96
+RT-0184,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,620.9,Heavy Diesel Truck (30T),0.115,0.121,15,1126.93,633.32,14.8,0.94
+RT-0185,Southern Tech & Manufacturing Hub,Gujarat Coastal Chemical Complex,390.8,Intermodal Freight Rail,0.048,0.053,15,310.69,140.69,9.3,0.91
+RT-0186,Eastern Steel & Metallurgical Arc,North Industrial Corridor,187.4,Intermodal Freight Rail,0.048,0.05,25,234.25,112.44,4.5,0.91
+RT-0187,Eastern Steel & Metallurgical Arc,North Industrial Corridor,318.2,Intermodal Freight Rail,0.048,0.053,40,674.58,305.47,7.6,0.91
+RT-0188,Gujarat Coastal Chemical Complex,North Industrial Corridor,513.0,Intermodal Freight Rail,0.048,0.051,100,2616.3,1231.2,12.2,0.91
+RT-0189,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,24.4,Electric Commercial Fleet (20T),0.135,0.151,100,368.44,47.58,1.5,0.96
+RT-0190,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,643.9,Electric Commercial Fleet (20T),0.135,0.145,100,9336.55,1255.61,15.3,0.96
+RT-0191,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,139.4,CNG Semi-Trailer (25T),0.102,0.108,60,903.31,434.93,3.3,0.93
+RT-0192,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,555.5,Electric Commercial Fleet (20T),0.135,0.144,15,1199.88,162.48,13.2,0.96
+RT-0193,Western Automotive & Chem Belt,Western Automotive & Chem Belt,59.4,Electric Commercial Fleet (20T),0.135,0.146,25,216.81,28.96,1.5,0.96
+RT-0194,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,61.1,Heavy Diesel Truck (30T),0.115,0.123,25,187.88,103.87,1.5,0.94
+RT-0195,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,396.6,Heavy Diesel Truck (30T),0.115,0.125,100,4957.5,2696.88,9.4,0.94
+RT-0196,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,303.4,Heavy Diesel Truck (30T),0.115,0.123,40,1492.73,825.25,7.2,0.94
+RT-0197,Central Mineral & Power Belt,Central Mineral & Power Belt,19.0,CNG Semi-Trailer (25T),0.102,0.112,40,85.12,39.52,1.5,0.93
+RT-0198,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,464.7,Intermodal Freight Rail,0.048,0.054,60,1505.63,669.17,11.1,0.91
+RT-0199,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,23.7,CNG Semi-Trailer (25T),0.102,0.106,40,100.49,49.3,1.5,0.93
+RT-0200,North Industrial Corridor,Southern Tech & Manufacturing Hub,201.7,Electric Commercial Fleet (20T),0.135,0.151,100,3045.67,393.31,4.8,0.96
+RT-0201,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,47.3,Electric Commercial Fleet (20T),0.135,0.143,15,101.46,13.84,1.5,0.96
+RT-0202,North Industrial Corridor,Central Mineral & Power Belt,427.5,CNG Semi-Trailer (25T),0.102,0.111,40,1898.1,889.2,10.2,0.93
+RT-0203,North Industrial Corridor,North Industrial Corridor,68.6,Electric Commercial Fleet (20T),0.135,0.144,15,148.18,20.07,1.6,0.96
+RT-0204,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,476.7,Electric Commercial Fleet (20T),0.135,0.145,25,1728.04,232.39,11.3,0.96
+RT-0205,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,598.0,Electric Commercial Fleet (20T),0.135,0.15,15,1345.5,174.91,14.2,0.96
+RT-0206,North Industrial Corridor,Gujarat Coastal Chemical Complex,277.2,Heavy Diesel Truck (30T),0.115,0.124,15,515.59,282.74,6.6,0.94
+RT-0207,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,240.3,CNG Semi-Trailer (25T),0.102,0.106,25,636.8,312.39,5.7,0.93
+RT-0208,North Industrial Corridor,Eastern Steel & Metallurgical Arc,162.8,Intermodal Freight Rail,0.048,0.05,60,488.4,234.43,3.9,0.91
+RT-0209,Central Mineral & Power Belt,Central Mineral & Power Belt,22.7,CNG Semi-Trailer (25T),0.102,0.112,60,152.54,70.82,1.5,0.93
+RT-0210,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,43.9,Heavy Diesel Truck (30T),0.115,0.124,40,217.74,119.41,1.5,0.94
+RT-0211,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,497.5,Electric Commercial Fleet (20T),0.135,0.15,100,7462.5,970.12,11.8,0.96
+RT-0212,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,56.2,CNG Semi-Trailer (25T),0.102,0.109,15,91.89,43.84,1.5,0.93
+RT-0213,Southern Tech & Manufacturing Hub,Gujarat Coastal Chemical Complex,138.2,Electric Commercial Fleet (20T),0.135,0.146,100,2017.72,269.49,3.3,0.96
+RT-0214,North Industrial Corridor,Southern Tech & Manufacturing Hub,303.6,CNG Semi-Trailer (25T),0.102,0.107,40,1299.41,631.49,7.2,0.93
+RT-0215,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,475.8,Heavy Diesel Truck (30T),0.115,0.128,60,3654.14,1941.26,11.3,0.94
+RT-0216,Central Mineral & Power Belt,Central Mineral & Power Belt,68.5,Heavy Diesel Truck (30T),0.115,0.125,60,513.75,279.48,1.6,0.94
+RT-0217,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,319.5,CNG Semi-Trailer (25T),0.102,0.111,40,1418.58,664.56,7.6,0.93
+RT-0218,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,279.3,CNG Semi-Trailer (25T),0.102,0.107,15,448.28,217.85,6.7,0.93
+RT-0219,Western Automotive & Chem Belt,Western Automotive & Chem Belt,50.2,Electric Commercial Fleet (20T),0.135,0.151,25,189.51,24.47,1.5,0.96
+RT-0220,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,599.4,Heavy Diesel Truck (30T),0.115,0.124,40,2973.02,1630.37,14.3,0.94
+RT-0221,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,328.2,Electric Commercial Fleet (20T),0.135,0.141,25,1156.9,160.0,7.8,0.96
+RT-0222,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,40.8,CNG Semi-Trailer (25T),0.102,0.11,40,179.52,84.86,1.5,0.93
+RT-0223,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,583.8,CNG Semi-Trailer (25T),0.102,0.111,100,6480.18,3035.76,13.9,0.93
+RT-0224,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,517.0,CNG Semi-Trailer (25T),0.102,0.112,15,868.56,403.26,12.3,0.93
+RT-0225,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,612.0,Heavy Diesel Truck (30T),0.115,0.123,60,4516.56,2496.96,14.6,0.94
+RT-0226,Gujarat Coastal Chemical Complex,North Industrial Corridor,250.3,Electric Commercial Fleet (20T),0.135,0.145,25,907.34,122.02,6.0,0.96
+RT-0227,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,549.4,Heavy Diesel Truck (30T),0.115,0.124,25,1703.14,933.98,13.1,0.94
+RT-0228,Western Automotive & Chem Belt,North Industrial Corridor,618.3,Electric Commercial Fleet (20T),0.135,0.146,60,5416.31,723.41,14.7,0.96
+RT-0229,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,523.7,Heavy Diesel Truck (30T),0.115,0.124,25,1623.47,890.29,12.5,0.94
+RT-0230,North Industrial Corridor,Central Mineral & Power Belt,158.9,CNG Semi-Trailer (25T),0.102,0.108,15,257.42,123.94,3.8,0.93
+RT-0231,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,470.4,Electric Commercial Fleet (20T),0.135,0.149,15,1051.34,137.59,11.2,0.96
+RT-0232,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,203.8,Heavy Diesel Truck (30T),0.115,0.123,40,1002.7,554.34,4.9,0.94
+RT-0233,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,27.4,CNG Semi-Trailer (25T),0.102,0.109,60,179.2,85.49,1.5,0.93
+RT-0234,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,445.0,Intermodal Freight Rail,0.048,0.051,100,2269.5,1068.0,10.6,0.91
+RT-0235,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,542.2,Heavy Diesel Truck (30T),0.115,0.127,15,1032.89,553.04,12.9,0.94
+RT-0236,Gujarat Coastal Chemical Complex,North Industrial Corridor,227.2,Electric Commercial Fleet (20T),0.135,0.146,15,497.57,66.46,5.4,0.96
+RT-0237,Western Automotive & Chem Belt,Western Automotive & Chem Belt,33.5,CNG Semi-Trailer (25T),0.102,0.108,60,217.08,104.52,1.5,0.93
+RT-0238,Southern Tech & Manufacturing Hub,Gujarat Coastal Chemical Complex,643.0,Electric Commercial Fleet (20T),0.135,0.149,40,3832.28,501.54,15.3,0.96
+RT-0239,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,501.3,Intermodal Freight Rail,0.048,0.053,15,398.53,180.47,11.9,0.91
+RT-0240,North Industrial Corridor,Central Mineral & Power Belt,388.0,Electric Commercial Fleet (20T),0.135,0.141,25,1367.7,189.15,9.2,0.96
+RT-0241,Central Mineral & Power Belt,North Industrial Corridor,480.8,CNG Semi-Trailer (25T),0.102,0.113,100,5433.04,2500.16,11.4,0.93
+RT-0242,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,469.7,CNG Semi-Trailer (25T),0.102,0.114,15,803.19,366.37,11.2,0.93
+RT-0243,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,217.9,Heavy Diesel Truck (30T),0.115,0.126,15,411.83,222.26,5.2,0.94
+RT-0244,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,381.4,Heavy Diesel Truck (30T),0.115,0.124,100,4729.36,2593.52,9.1,0.94
+RT-0245,North Industrial Corridor,Western Automotive & Chem Belt,454.3,CNG Semi-Trailer (25T),0.102,0.109,25,1237.97,590.59,10.8,0.93
+RT-0246,Eastern Steel & Metallurgical Arc,Gujarat Coastal Chemical Complex,498.8,Intermodal Freight Rail,0.048,0.052,100,2593.76,1197.12,11.9,0.91
+RT-0247,North Industrial Corridor,Gujarat Coastal Chemical Complex,243.0,CNG Semi-Trailer (25T),0.102,0.114,40,1108.08,505.44,5.8,0.93
+RT-0248,Central Mineral & Power Belt,Central Mineral & Power Belt,31.8,Heavy Diesel Truck (30T),0.115,0.121,60,230.87,129.74,1.5,0.94
+RT-0249,Central Mineral & Power Belt,North Industrial Corridor,497.2,Intermodal Freight Rail,0.048,0.054,15,402.73,178.99,11.8,0.91
+RT-0250,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,305.1,Intermodal Freight Rail,0.048,0.052,25,396.63,183.06,7.3,0.91
+RT-0251,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,21.5,Heavy Diesel Truck (30T),0.115,0.121,40,104.06,58.48,1.5,0.94
+RT-0252,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,178.1,CNG Semi-Trailer (25T),0.102,0.114,40,812.14,370.45,4.2,0.93
+RT-0253,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,64.8,CNG Semi-Trailer (25T),0.102,0.111,15,107.89,50.54,1.5,0.93
+RT-0254,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,139.4,Electric Commercial Fleet (20T),0.135,0.146,100,2035.24,271.83,3.3,0.96
+RT-0255,North Industrial Corridor,Eastern Steel & Metallurgical Arc,536.4,Electric Commercial Fleet (20T),0.135,0.148,60,4763.23,627.59,12.8,0.96
+RT-0256,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,263.4,Intermodal Freight Rail,0.048,0.053,100,1396.02,632.16,6.3,0.91
+RT-0257,North Industrial Corridor,Central Mineral & Power Belt,302.0,Electric Commercial Fleet (20T),0.135,0.146,25,1102.3,147.22,7.2,0.96
+RT-0258,North Industrial Corridor,Gujarat Coastal Chemical Complex,149.9,Heavy Diesel Truck (30T),0.115,0.122,60,1097.27,611.59,3.6,0.94
+RT-0259,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,39.8,CNG Semi-Trailer (25T),0.102,0.107,60,255.52,124.18,1.5,0.93
+RT-0260,Gujarat Coastal Chemical Complex,North Industrial Corridor,330.4,Intermodal Freight Rail,0.048,0.052,40,687.23,317.18,7.9,0.91
+RT-0261,Western Automotive & Chem Belt,Central Mineral & Power Belt,597.2,Electric Commercial Fleet (20T),0.135,0.151,60,5410.63,698.72,14.2,0.96
+RT-0262,North Industrial Corridor,Central Mineral & Power Belt,464.0,Intermodal Freight Rail,0.048,0.053,100,2459.2,1113.6,11.0,0.91
+RT-0263,Gujarat Coastal Chemical Complex,North Industrial Corridor,590.3,Electric Commercial Fleet (20T),0.135,0.146,100,8618.38,1151.08,14.1,0.96
+RT-0264,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,530.5,Electric Commercial Fleet (20T),0.135,0.148,40,3140.56,413.79,12.6,0.96
+RT-0265,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,357.3,CNG Semi-Trailer (25T),0.102,0.113,15,605.62,278.69,8.5,0.93
+RT-0266,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,606.0,CNG Semi-Trailer (25T),0.102,0.109,40,2642.16,1260.48,14.4,0.93
+RT-0267,North Industrial Corridor,Gujarat Coastal Chemical Complex,626.6,Heavy Diesel Truck (30T),0.115,0.126,100,7895.16,4260.88,14.9,0.94
+RT-0268,North Industrial Corridor,Gujarat Coastal Chemical Complex,308.5,Intermodal Freight Rail,0.048,0.053,60,981.03,444.24,7.3,0.91
+RT-0269,Central Mineral & Power Belt,Western Automotive & Chem Belt,186.5,Electric Commercial Fleet (20T),0.135,0.146,40,1089.16,145.47,4.4,0.96
+RT-0270,Central Mineral & Power Belt,Western Automotive & Chem Belt,317.2,Heavy Diesel Truck (30T),0.115,0.128,100,4060.16,2156.96,7.6,0.94
+RT-0271,Southern Tech & Manufacturing Hub,North Industrial Corridor,193.3,CNG Semi-Trailer (25T),0.102,0.106,60,1229.39,603.1,4.6,0.93
+RT-0272,North Industrial Corridor,Central Mineral & Power Belt,528.5,Electric Commercial Fleet (20T),0.135,0.145,100,7663.25,1030.58,12.6,0.96
+RT-0273,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,132.5,Electric Commercial Fleet (20T),0.135,0.142,25,470.37,64.59,3.2,0.96
+RT-0274,North Industrial Corridor,Western Automotive & Chem Belt,610.3,Electric Commercial Fleet (20T),0.135,0.146,100,8910.38,1190.08,14.5,0.96
+RT-0275,North Industrial Corridor,North Industrial Corridor,24.5,CNG Semi-Trailer (25T),0.102,0.111,60,163.17,76.44,1.5,0.93
+RT-0276,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,73.7,Electric Commercial Fleet (20T),0.135,0.142,15,156.98,21.56,1.8,0.96
+RT-0277,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,349.7,Intermodal Freight Rail,0.048,0.053,100,1853.41,839.28,8.3,0.91
+RT-0278,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,305.3,CNG Semi-Trailer (25T),0.102,0.106,15,485.43,238.13,7.3,0.93
+RT-0279,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,486.1,Intermodal Freight Rail,0.048,0.051,40,991.64,466.66,11.6,0.91
+RT-0280,Eastern Steel & Metallurgical Arc,Southern Tech & Manufacturing Hub,563.1,Electric Commercial Fleet (20T),0.135,0.147,60,4966.54,658.83,13.4,0.96
+RT-0281,Eastern Steel & Metallurgical Arc,North Industrial Corridor,281.5,CNG Semi-Trailer (25T),0.102,0.113,25,795.24,365.95,6.7,0.93
+RT-0282,Central Mineral & Power Belt,Western Automotive & Chem Belt,151.0,Intermodal Freight Rail,0.048,0.053,15,120.05,54.36,3.6,0.91
+RT-0283,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,647.1,Intermodal Freight Rail,0.048,0.054,100,3494.34,1553.04,15.4,0.91
+RT-0284,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,377.4,Electric Commercial Fleet (20T),0.135,0.148,15,837.83,110.39,9.0,0.96
+RT-0285,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,632.8,CNG Semi-Trailer (25T),0.102,0.11,15,1044.12,493.58,15.1,0.93
+RT-0286,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,224.7,Heavy Diesel Truck (30T),0.115,0.121,100,2718.87,1527.96,5.3,0.94
+RT-0287,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,563.1,CNG Semi-Trailer (25T),0.102,0.107,40,2410.07,1171.25,13.4,0.93
+RT-0288,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,593.1,Heavy Diesel Truck (30T),0.115,0.125,100,7413.75,4033.08,14.1,0.94
+RT-0289,North Industrial Corridor,Southern Tech & Manufacturing Hub,117.6,Heavy Diesel Truck (30T),0.115,0.127,60,896.11,479.81,2.8,0.94
+RT-0290,North Industrial Corridor,Southern Tech & Manufacturing Hub,438.5,CNG Semi-Trailer (25T),0.102,0.112,15,736.68,342.03,10.4,0.93
+RT-0291,North Industrial Corridor,North Industrial Corridor,19.2,CNG Semi-Trailer (25T),0.102,0.112,15,32.26,14.98,1.5,0.93
+RT-0292,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,390.3,Intermodal Freight Rail,0.048,0.051,60,1194.32,562.03,9.3,0.91
+RT-0293,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,450.6,CNG Semi-Trailer (25T),0.102,0.108,60,2919.89,1405.87,10.7,0.93
+RT-0294,Central Mineral & Power Belt,Western Automotive & Chem Belt,553.0,Heavy Diesel Truck (30T),0.115,0.125,40,2765.0,1504.16,13.2,0.94
+RT-0295,North Industrial Corridor,Western Automotive & Chem Belt,167.9,Intermodal Freight Rail,0.048,0.054,60,544.0,241.78,4.0,0.91
+RT-0296,Eastern Steel & Metallurgical Arc,North Industrial Corridor,392.8,Electric Commercial Fleet (20T),0.135,0.142,15,836.66,114.89,9.4,0.96
+RT-0297,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,22.6,CNG Semi-Trailer (25T),0.102,0.11,40,99.44,47.01,1.5,0.93
+RT-0298,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,25.5,CNG Semi-Trailer (25T),0.102,0.107,15,40.93,19.89,1.5,0.93
+RT-0299,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,132.6,Electric Commercial Fleet (20T),0.135,0.147,15,292.38,38.79,3.2,0.96
+RT-0300,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,199.7,Intermodal Freight Rail,0.048,0.05,25,249.62,119.82,4.8,0.91
+RT-0301,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,352.2,Heavy Diesel Truck (30T),0.115,0.126,25,1109.43,598.74,8.4,0.94
+RT-0302,Western Automotive & Chem Belt,Western Automotive & Chem Belt,48.5,CNG Semi-Trailer (25T),0.102,0.11,60,320.1,151.32,1.5,0.93
+RT-0303,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,66.2,Heavy Diesel Truck (30T),0.115,0.129,60,512.39,270.1,1.6,0.94
+RT-0304,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,392.7,Intermodal Freight Rail,0.048,0.053,15,312.2,141.37,9.3,0.91
+RT-0305,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,119.0,Heavy Diesel Truck (30T),0.115,0.125,60,892.5,485.52,2.8,0.94
+RT-0306,Central Mineral & Power Belt,Western Automotive & Chem Belt,398.2,Intermodal Freight Rail,0.048,0.051,25,507.7,238.92,9.5,0.91
+RT-0307,North Industrial Corridor,Central Mineral & Power Belt,164.0,Electric Commercial Fleet (20T),0.135,0.145,25,594.5,79.95,3.9,0.96
+RT-0308,Gujarat Coastal Chemical Complex,Central Mineral & Power Belt,468.8,CNG Semi-Trailer (25T),0.102,0.112,25,1312.64,609.44,11.2,0.93
+RT-0309,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,29.5,Heavy Diesel Truck (30T),0.115,0.128,60,226.56,120.36,1.5,0.94
+RT-0310,North Industrial Corridor,Southern Tech & Manufacturing Hub,614.0,Heavy Diesel Truck (30T),0.115,0.125,15,1151.25,626.28,14.6,0.94
+RT-0311,Western Automotive & Chem Belt,Western Automotive & Chem Belt,64.5,Heavy Diesel Truck (30T),0.115,0.12,60,464.4,263.16,1.5,0.94
+RT-0312,Central Mineral & Power Belt,Eastern Steel & Metallurgical Arc,140.5,Electric Commercial Fleet (20T),0.135,0.149,60,1256.07,164.38,3.3,0.96
+RT-0313,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,19.3,Heavy Diesel Truck (30T),0.115,0.129,100,248.97,131.24,1.5,0.94
+RT-0314,Central Mineral & Power Belt,Central Mineral & Power Belt,23.1,Heavy Diesel Truck (30T),0.115,0.128,15,44.35,23.56,1.5,0.94
+RT-0315,Western Automotive & Chem Belt,Central Mineral & Power Belt,633.9,CNG Semi-Trailer (25T),0.102,0.109,60,4145.71,1977.77,15.1,0.93
+RT-0316,Southern Tech & Manufacturing Hub,North Industrial Corridor,303.1,Electric Commercial Fleet (20T),0.135,0.143,15,650.15,88.66,7.2,0.96
+RT-0317,Western Automotive & Chem Belt,Eastern Steel & Metallurgical Arc,117.0,Electric Commercial Fleet (20T),0.135,0.146,60,1024.92,136.89,2.8,0.96
+RT-0318,North Industrial Corridor,Central Mineral & Power Belt,580.8,Electric Commercial Fleet (20T),0.135,0.143,100,8305.44,1132.56,13.8,0.96
+RT-0319,Eastern Steel & Metallurgical Arc,Gujarat Coastal Chemical Complex,611.6,CNG Semi-Trailer (25T),0.102,0.109,60,3999.86,1908.19,14.6,0.93
+RT-0320,North Industrial Corridor,Western Automotive & Chem Belt,608.7,Intermodal Freight Rail,0.048,0.052,60,1899.14,876.53,14.5,0.91
+RT-0321,Eastern Steel & Metallurgical Arc,Southern Tech & Manufacturing Hub,486.9,Heavy Diesel Truck (30T),0.115,0.126,40,2453.98,1324.37,11.6,0.94
+RT-0322,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,354.4,Electric Commercial Fleet (20T),0.135,0.144,40,2041.34,276.43,8.4,0.96
+RT-0323,Southern Tech & Manufacturing Hub,Gujarat Coastal Chemical Complex,547.9,Electric Commercial Fleet (20T),0.135,0.151,40,3309.32,427.36,13.0,0.96
+RT-0324,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,336.4,Heavy Diesel Truck (30T),0.115,0.126,100,4238.64,2287.52,8.0,0.94
+RT-0325,Southern Tech & Manufacturing Hub,North Industrial Corridor,521.4,Heavy Diesel Truck (30T),0.115,0.127,40,2648.71,1418.21,12.4,0.94
+RT-0326,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,367.2,Electric Commercial Fleet (20T),0.135,0.149,100,5471.28,716.04,8.7,0.96
+RT-0327,Southern Tech & Manufacturing Hub,North Industrial Corridor,282.7,CNG Semi-Trailer (25T),0.102,0.108,60,1831.9,882.02,6.7,0.93
+RT-0328,Eastern Steel & Metallurgical Arc,North Industrial Corridor,460.5,Heavy Diesel Truck (30T),0.115,0.126,100,5802.3,3131.4,11.0,0.94
+RT-0329,North Industrial Corridor,Central Mineral & Power Belt,404.1,Electric Commercial Fleet (20T),0.135,0.151,100,6101.91,788.0,9.6,0.96
+RT-0330,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,344.3,Heavy Diesel Truck (30T),0.115,0.121,60,2499.62,1404.74,8.2,0.94
+RT-0331,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,624.7,Heavy Diesel Truck (30T),0.115,0.122,40,3048.54,1699.18,14.9,0.94
+RT-0332,Gujarat Coastal Chemical Complex,Gujarat Coastal Chemical Complex,69.0,Electric Commercial Fleet (20T),0.135,0.143,25,246.67,33.64,1.6,0.96
+RT-0333,Western Automotive & Chem Belt,Central Mineral & Power Belt,422.2,Electric Commercial Fleet (20T),0.135,0.144,40,2431.87,329.32,10.1,0.96
+RT-0334,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,525.4,CNG Semi-Trailer (25T),0.102,0.106,15,835.39,409.81,12.5,0.93
+RT-0335,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,58.3,CNG Semi-Trailer (25T),0.102,0.114,25,166.16,75.79,1.5,0.93
+RT-0336,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,399.1,Heavy Diesel Truck (30T),0.115,0.127,25,1267.14,678.47,9.5,0.94
+RT-0337,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,647.5,Electric Commercial Fleet (20T),0.135,0.145,60,5633.25,757.58,15.4,0.96
+RT-0338,North Industrial Corridor,Gujarat Coastal Chemical Complex,393.7,CNG Semi-Trailer (25T),0.102,0.112,100,4409.44,2047.24,9.4,0.93
+RT-0339,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,423.2,CNG Semi-Trailer (25T),0.102,0.114,40,1929.79,880.26,10.1,0.93
+RT-0340,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,58.4,Heavy Diesel Truck (30T),0.115,0.128,25,186.88,99.28,1.5,0.94
+RT-0341,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,123.3,CNG Semi-Trailer (25T),0.102,0.111,40,547.45,256.46,2.9,0.93
+RT-0342,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,519.0,Electric Commercial Fleet (20T),0.135,0.145,15,1128.82,151.81,12.4,0.96
+RT-0343,Central Mineral & Power Belt,Western Automotive & Chem Belt,605.7,Electric Commercial Fleet (20T),0.135,0.142,100,8600.94,1181.12,14.4,0.96
+RT-0344,Southern Tech & Manufacturing Hub,North Industrial Corridor,526.8,Electric Commercial Fleet (20T),0.135,0.151,25,1988.67,256.81,12.5,0.96
+RT-0345,Western Automotive & Chem Belt,Central Mineral & Power Belt,517.0,Heavy Diesel Truck (30T),0.115,0.128,60,3970.56,2109.36,12.3,0.94
+RT-0346,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,240.0,Intermodal Freight Rail,0.048,0.053,15,190.8,86.4,5.7,0.91
+RT-0347,Central Mineral & Power Belt,Southern Tech & Manufacturing Hub,258.3,Intermodal Freight Rail,0.048,0.051,100,1317.33,619.92,6.2,0.91
+RT-0348,Central Mineral & Power Belt,Western Automotive & Chem Belt,281.9,Electric Commercial Fleet (20T),0.135,0.141,15,596.22,82.46,6.7,0.96
+RT-0349,North Industrial Corridor,Western Automotive & Chem Belt,297.5,Electric Commercial Fleet (20T),0.135,0.141,25,1048.69,145.03,7.1,0.96
+RT-0350,Central Mineral & Power Belt,Western Automotive & Chem Belt,342.8,Electric Commercial Fleet (20T),0.135,0.144,40,1974.53,267.38,8.2,0.96
+RT-0351,Central Mineral & Power Belt,North Industrial Corridor,276.5,CNG Semi-Trailer (25T),0.102,0.111,100,3069.15,1437.8,6.6,0.93
+RT-0352,Eastern Steel & Metallurgical Arc,Southern Tech & Manufacturing Hub,349.2,CNG Semi-Trailer (25T),0.102,0.113,100,3945.96,1815.84,8.3,0.93
+RT-0353,Central Mineral & Power Belt,Gujarat Coastal Chemical Complex,345.8,Electric Commercial Fleet (20T),0.135,0.141,25,1218.94,168.58,8.2,0.96
+RT-0354,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,142.2,Electric Commercial Fleet (20T),0.135,0.142,100,2019.24,277.29,3.4,0.96
+RT-0355,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,279.4,Intermodal Freight Rail,0.048,0.054,25,377.19,167.64,6.7,0.91
+RT-0356,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,318.8,Electric Commercial Fleet (20T),0.135,0.143,100,4558.84,621.66,7.6,0.96
+RT-0357,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,404.0,Electric Commercial Fleet (20T),0.135,0.146,40,2359.36,315.12,9.6,0.96
+RT-0358,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,71.0,CNG Semi-Trailer (25T),0.102,0.108,25,191.7,92.3,1.7,0.93
+RT-0359,North Industrial Corridor,Eastern Steel & Metallurgical Arc,219.3,Heavy Diesel Truck (30T),0.115,0.127,40,1114.04,596.5,5.2,0.94
+RT-0360,Eastern Steel & Metallurgical Arc,North Industrial Corridor,165.7,Electric Commercial Fleet (20T),0.135,0.149,25,617.23,80.78,3.9,0.96
+RT-0361,Central Mineral & Power Belt,North Industrial Corridor,237.2,Electric Commercial Fleet (20T),0.135,0.148,60,2106.34,277.52,5.6,0.96
+RT-0362,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,136.5,Electric Commercial Fleet (20T),0.135,0.149,60,1220.31,159.71,3.2,0.96
+RT-0363,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,153.6,Heavy Diesel Truck (30T),0.115,0.124,25,476.16,261.12,3.7,0.94
+RT-0364,Southern Tech & Manufacturing Hub,Gujarat Coastal Chemical Complex,492.0,Heavy Diesel Truck (30T),0.115,0.122,15,900.36,501.84,11.7,0.94
+RT-0365,North Industrial Corridor,Gujarat Coastal Chemical Complex,623.4,Heavy Diesel Truck (30T),0.115,0.123,25,1916.95,1059.78,14.8,0.94
+RT-0366,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,25.7,Heavy Diesel Truck (30T),0.115,0.124,40,127.47,69.9,1.5,0.94
+RT-0367,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,19.3,Heavy Diesel Truck (30T),0.115,0.125,40,96.5,52.5,1.5,0.94
+RT-0368,Eastern Steel & Metallurgical Arc,Central Mineral & Power Belt,603.4,CNG Semi-Trailer (25T),0.102,0.107,100,6456.38,3137.68,14.4,0.93
+RT-0369,Southern Tech & Manufacturing Hub,North Industrial Corridor,522.5,Heavy Diesel Truck (30T),0.115,0.125,100,6531.25,3553.0,12.4,0.94
+RT-0370,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,340.6,Heavy Diesel Truck (30T),0.115,0.123,60,2513.63,1389.65,8.1,0.94
+RT-0371,Gujarat Coastal Chemical Complex,North Industrial Corridor,509.5,Heavy Diesel Truck (30T),0.115,0.121,60,3698.97,2078.76,12.1,0.94
+RT-0372,North Industrial Corridor,Southern Tech & Manufacturing Hub,336.2,Heavy Diesel Truck (30T),0.115,0.125,60,2521.5,1371.7,8.0,0.94
+RT-0373,Southern Tech & Manufacturing Hub,Central Mineral & Power Belt,466.5,Electric Commercial Fleet (20T),0.135,0.146,100,6810.9,909.67,11.1,0.96
+RT-0374,North Industrial Corridor,Gujarat Coastal Chemical Complex,315.1,Electric Commercial Fleet (20T),0.135,0.15,40,1890.6,245.78,7.5,0.96
+RT-0375,North Industrial Corridor,North Industrial Corridor,40.0,CNG Semi-Trailer (25T),0.102,0.11,100,440.0,208.0,1.5,0.93
+RT-0376,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,74.2,Heavy Diesel Truck (30T),0.115,0.127,25,235.59,126.14,1.8,0.94
+RT-0377,North Industrial Corridor,Eastern Steel & Metallurgical Arc,298.5,Electric Commercial Fleet (20T),0.135,0.15,40,1791.0,232.83,7.1,0.96
+RT-0378,Western Automotive & Chem Belt,Western Automotive & Chem Belt,61.5,CNG Semi-Trailer (25T),0.102,0.108,40,265.68,127.92,1.5,0.93
+RT-0379,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,567.5,Heavy Diesel Truck (30T),0.115,0.124,15,1055.55,578.85,13.5,0.94
+RT-0380,Gujarat Coastal Chemical Complex,North Industrial Corridor,481.0,Electric Commercial Fleet (20T),0.135,0.147,40,2828.28,375.18,11.5,0.96
+RT-0381,North Industrial Corridor,Western Automotive & Chem Belt,241.7,Heavy Diesel Truck (30T),0.115,0.129,15,467.69,246.53,5.8,0.94
+RT-0382,Eastern Steel & Metallurgical Arc,Eastern Steel & Metallurgical Arc,41.7,Electric Commercial Fleet (20T),0.135,0.146,25,152.2,20.33,1.5,0.96
+RT-0383,Western Automotive & Chem Belt,Gujarat Coastal Chemical Complex,217.6,Heavy Diesel Truck (30T),0.115,0.124,15,404.74,221.95,5.2,0.94
+RT-0384,Southern Tech & Manufacturing Hub,Eastern Steel & Metallurgical Arc,420.5,Intermodal Freight Rail,0.048,0.051,15,321.68,151.38,10.0,0.91
+RT-0385,Western Automotive & Chem Belt,Central Mineral & Power Belt,606.3,Electric Commercial Fleet (20T),0.135,0.144,100,8730.72,1182.28,14.4,0.96
+RT-0386,Western Automotive & Chem Belt,Western Automotive & Chem Belt,15.3,Heavy Diesel Truck (30T),0.115,0.124,100,189.72,104.04,1.5,0.94
+RT-0387,North Industrial Corridor,Southern Tech & Manufacturing Hub,534.5,Electric Commercial Fleet (20T),0.135,0.141,100,7536.45,1042.28,12.7,0.96
+RT-0388,Gujarat Coastal Chemical Complex,Southern Tech & Manufacturing Hub,184.9,CNG Semi-Trailer (25T),0.102,0.113,100,2089.37,961.48,4.4,0.93
+RT-0389,North Industrial Corridor,North Industrial Corridor,73.3,Heavy Diesel Truck (30T),0.115,0.123,60,540.95,299.06,1.7,0.94
+RT-0390,Western Automotive & Chem Belt,Southern Tech & Manufacturing Hub,631.0,Intermodal Freight Rail,0.048,0.053,60,2006.58,908.64,15.0,0.91
+RT-0391,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,642.9,Electric Commercial Fleet (20T),0.135,0.143,100,9193.47,1253.65,15.3,0.96
+RT-0392,North Industrial Corridor,Western Automotive & Chem Belt,589.2,Intermodal Freight Rail,0.048,0.051,25,751.23,353.52,14.0,0.91
+RT-0393,Gujarat Coastal Chemical Complex,Western Automotive & Chem Belt,307.3,Electric Commercial Fleet (20T),0.135,0.146,100,4486.58,599.24,7.3,0.96
+RT-0394,Eastern Steel & Metallurgical Arc,Western Automotive & Chem Belt,535.7,Electric Commercial Fleet (20T),0.135,0.146,100,7821.22,1044.62,12.8,0.96
+RT-0395,Southern Tech & Manufacturing Hub,Southern Tech & Manufacturing Hub,17.8,CNG Semi-Trailer (25T),0.102,0.113,60,120.68,55.54,1.5,0.93
+RT-0396,Gujarat Coastal Chemical Complex,Eastern Steel & Metallurgical Arc,301.6,Electric Commercial Fleet (20T),0.135,0.147,100,4433.52,588.12,7.2,0.96
+RT-0397,Southern Tech & Manufacturing Hub,Western Automotive & Chem Belt,565.2,Intermodal Freight Rail,0.048,0.053,15,449.33,203.47,13.5,0.91
+RT-0398,Western Automotive & Chem Belt,Western Automotive & Chem Belt,74.1,CNG Semi-Trailer (25T),0.102,0.109,40,323.08,154.13,1.8,0.93
+RT-0399,North Industrial Corridor,Southern Tech & Manufacturing Hub,410.6,Electric Commercial Fleet (20T),0.135,0.149,100,6117.94,800.67,9.8,0.96
+RT-0400,Gujarat Coastal Chemical Complex,North Industrial Corridor,388.3,Heavy Diesel Truck (30T),0.115,0.123,15,716.41,396.07,9.2,0.94
